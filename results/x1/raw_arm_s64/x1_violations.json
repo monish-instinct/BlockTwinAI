@@ -1,0 +1,240 @@
+[
+  {
+    "method": "initial",
+    "constraint": "chiller_min_plr",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "initial",
+    "constraint": "machine_window",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "initial",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 50,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.8928571428571429
+  },
+  {
+    "method": "initial",
+    "constraint": "cooling_unmet",
+    "n_plans_violating": 26,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.4642857142857143
+  },
+  {
+    "method": "initial",
+    "constraint": "chiller_ramp",
+    "n_plans_violating": 20,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.35714285714285715
+  },
+  {
+    "method": "initial",
+    "constraint": "bat_soc_max",
+    "n_plans_violating": 8,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.14285714285714285
+  },
+  {
+    "method": "qp",
+    "constraint": "chiller_min_plr",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "qp",
+    "constraint": "machine_window",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "qp",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 49,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.875
+  },
+  {
+    "method": "qp",
+    "constraint": "cooling_unmet",
+    "n_plans_violating": 18,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.32142857142857145
+  },
+  {
+    "method": "qp",
+    "constraint": "chiller_ramp",
+    "n_plans_violating": 14,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.25
+  },
+  {
+    "method": "qp",
+    "constraint": "bat_soc_max",
+    "n_plans_violating": 8,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.14285714285714285
+  },
+  {
+    "method": "inpaint",
+    "constraint": "chiller_min_plr",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "inpaint",
+    "constraint": "machine_window",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "inpaint",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 49,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.875
+  },
+  {
+    "method": "inpaint",
+    "constraint": "chiller_ramp",
+    "n_plans_violating": 22,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.39285714285714285
+  },
+  {
+    "method": "inpaint",
+    "constraint": "cooling_unmet",
+    "n_plans_violating": 14,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.25
+  },
+  {
+    "method": "inpaint",
+    "constraint": "bat_soc_max",
+    "n_plans_violating": 8,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.14285714285714285
+  },
+  {
+    "method": "inpaint",
+    "constraint": "tes_charge_temp",
+    "n_plans_violating": 5,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.08928571428571429
+  },
+  {
+    "method": "rejection",
+    "constraint": "chiller_min_plr",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "rejection",
+    "constraint": "machine_window",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "rejection",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 50,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.8928571428571429
+  },
+  {
+    "method": "rejection",
+    "constraint": "cooling_unmet",
+    "n_plans_violating": 26,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.4642857142857143
+  },
+  {
+    "method": "rejection",
+    "constraint": "chiller_ramp",
+    "n_plans_violating": 20,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.35714285714285715
+  },
+  {
+    "method": "rejection",
+    "constraint": "bat_soc_max",
+    "n_plans_violating": 8,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.14285714285714285
+  },
+  {
+    "method": "regeneration",
+    "constraint": "chiller_min_plr",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "regeneration",
+    "constraint": "machine_window",
+    "n_plans_violating": 56,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "regeneration",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 35,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.625
+  },
+  {
+    "method": "regeneration",
+    "constraint": "chiller_ramp",
+    "n_plans_violating": 9,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.16071428571428573
+  },
+  {
+    "method": "regeneration",
+    "constraint": "bat_soc_max",
+    "n_plans_violating": 6,
+    "n_infeasible_plans": 56,
+    "frac_of_infeasible": 0.10714285714285714
+  },
+  {
+    "method": "global",
+    "constraint": "chiller_min_plr",
+    "n_plans_violating": 26,
+    "n_infeasible_plans": 40,
+    "frac_of_infeasible": 0.65
+  },
+  {
+    "method": "global",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 18,
+    "n_infeasible_plans": 40,
+    "frac_of_infeasible": 0.45
+  },
+  {
+    "method": "global",
+    "constraint": "chiller_ramp",
+    "n_plans_violating": 14,
+    "n_infeasible_plans": 40,
+    "frac_of_infeasible": 0.35
+  },
+  {
+    "method": "global",
+    "constraint": "machine_window",
+    "n_plans_violating": 1,
+    "n_infeasible_plans": 40,
+    "frac_of_infeasible": 0.025
+  }
+]

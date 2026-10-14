@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fig. 2 End-to-end flow</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+  .flow{position:relative;height:1546px;margin-top:18px}
+  .n{position:absolute;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4px 10px}
+  .n.proc{background:#fff;border:1.6px solid var(--c);border-radius:10px}
+  .n.proc b{font-size:15px;font-weight:650;color:var(--ink);line-height:1.2}
+  .n.proc small{font-size:12.8px;color:var(--body);line-height:1.25;margin-top:2px}
+  .n.term{background:var(--cbg);border:1.6px solid var(--c);border-radius:24px;font-size:15px;font-weight:650}
+  .n.tag{background:#fff;border:1.6px dashed var(--c);border-radius:8px;font-size:13.5px;font-weight:600;color:var(--body)}
+  .n.dec{padding:0 34px;font-size:14px;font-weight:650;line-height:1.2;color:var(--ink)}
+  .n.dec svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+  .flow{z-index:0}
+</style></head><body><div class="canvas">
+<div class="fig-title">Fig. 2 · End-to-end flow of one planning cycle</div>
+<div class="fig-sub">Plans that break a limit are repaired locally, not regenerated; nothing reaches the PLC without a ledger commitment; measured drift sends the cycle back to the start.</div>
+<div class="flow" id="flow"></div>
+<div class="legend">
+  <span class="t-data"><i></i>Data and twin</span>
+  <span class="t-gen"><i></i>Generative optimisation</span>
+  <span class="t-gov"><i></i>Governance</span>
+  <span class="t-ledger"><i></i>Ledger</span>
+  <span class="t-exec"><i></i>Execution and feedback</span>
+  <span class="t-phys"><i style="border-style:dashed;background:#fff"></i>Exception path</span>
+</div>
+</div>
+<script src="kit.js"></script>
+<script>
+// [id, kind, theme, cx, cy, w, h, title, sub]
+const SX = 300, RX = 645;
+const nodes = [
+  ['S',  'term','phys',  SX,  28, 200,46,'Start planning cycle'],
+  ['P1', 'proc','data',  SX, 112, 320,56,'Read sensors, sync twin state x₀','load twin version θᵥ'],
+  ['P3', 'proc','data',  SX, 196, 320,56,'Build context','schedule, tariffs, forecasts, limits'],
+  ['P4', 'proc','gen',   SX, 280, 320,56,'Generate N candidate plans','conditional generative model'],
+  ['P5', 'proc','gen',   SX, 364, 320,56,'Simulate all N in the twin','check every constraint at every step'],
+  ['D1', 'dec', 'gen',   SX, 452, 230,80,'All constraints met?'],
+  ['P6', 'proc','gen',   RX, 452, 290,56,'Attribute violations','find the actions that caused them → set R'],
+  ['P7', 'proc','gen',   RX, 536, 290,56,'Repair only actions in R','bounded change; re-run from first change'],
+  ['D2', 'dec', 'gen',   RX, 630, 230,80,'Feasible now?'],
+  ['F',  'proc','gen',   SX, 630, 320,56,'Add to feasible set F'],
+  ['D3', 'dec', 'gen',   RX, 736, 230,80,'Rounds left (< K)?'],
+  ['DX', 'tag', 'phys',  RX, 816, 170,32,'Discard candidate'],
+  ['P9', 'proc','gen',   SX, 736, 320,56,'Select plan τ*','lowest cost; safe schedule if F is empty'],
+  ['D5', 'dec', 'gov',   SX, 840, 230,80,'Authorised?<br><small style="font-weight:500">policy or human</small>'],
+  ['P10','proc','ledger',SX, 936, 320,56,'Commit to ledger','Merkle root + approver signature'],
+  ['P11','proc','exec',  SX,1020, 320,56,'Edge gate verifies','commitment, Merkle proofs, report'],
+  ['D6', 'dec', 'exec',  SX,1116, 230,80,'Gate check passes?'],
+  ['BX', 'tag', 'exec',  RX,1116, 290,44,'Block plan, stay in safe mode, alarm'],
+  ['P12','proc','exec',  SX,1212, 320,56,'Execute step on PLC','record telemetry, attest evidence to ledger'],
+  ['D7', 'dec', 'exec',  SX,1308, 230,80,'Deviation beyond tolerance?'],
+  ['RC', 'proc','data',  RX,1308, 290,56,'Recalibrate the twin','new parameters θ and version hash'],
+  ['D8', 'dec', 'exec',  SX,1412, 230,80,'End of horizon?'],
+  ['E',  'term','phys',  SX,1503, 220,46,'Re-plan: next cycle'],
+];
+const flow = document.getElementById('flow');
+for (const [id, kind, th, cx, cy, w, h, title, sub] of nodes) {
+  const d = document.createElement('div');
+  d.id = id; d.className = `n ${kind} t-${th}`;
+  Object.assign(d.style, {left: (cx - w / 2) + 'px', top: (cy - h / 2) + 'px', width: w + 'px', height: h + 'px'});
+  if (kind === 'dec') d.innerHTML = `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polygon points="${w/2},1 ${w-1},${h/2} ${w/2},${h-1} 1,${h/2}" fill="#fff" stroke="var(--c)" stroke-width="1.6"/></svg><span>${title}</span>`;
+  else if (kind === 'proc') d.innerHTML = `<b>${title}</b>${sub ? `<small>${sub}</small>` : ''}`;
+  else d.textContent = title;
+  flow.appendChild(d);
+}
+Kit.init();
+const fl = Kit.rect('flow');
+const X = x => fl.l + x;           // container x -> canvas x
+const yes = (o) => Object.assign({fs: 12, lweight: 650}, o);
+Kit.wire('S:bottom','P1:top');
+Kit.wire('P1:bottom','P3:top',{color:'data'});
+Kit.wire('P3:bottom','P4:top',{color:'gen'});
+Kit.wire('P4:bottom','P5:top',{color:'gen'});
+Kit.wire('P5:bottom','D1:top',{color:'gen'});
+Kit.wire('D1:right','P6:left',{color:'gen',label:'no',...yes()});
+Kit.wire('D1:bottom','F:top',{color:'gen',label:'yes',...yes()});
+Kit.wire('P6:bottom','P7:top',{color:'gen'});
+Kit.wire('P7:bottom','D2:top',{color:'gen'});
+Kit.wire('D2:left','F:right',{color:'gen',label:'yes',...yes()});
+Kit.wire('D2:bottom','D3:top',{color:'gen',label:'no',...yes()});
+Kit.wire('D3:right','P6:right',{color:'gen',dash:'5 4',via:[{x:X(808)}],label:'yes: next\nround',...yes({seg:0,side:'above'})});
+Kit.wire('D3:bottom','DX:top',{color:'muted',label:'no',...yes()});
+Kit.wire('F:bottom','P9:top',{color:'gen'});
+Kit.wire('P9:bottom','D5:top',{color:'gov'});
+Kit.wire('D5:bottom','P10:top',{color:'gov',label:'yes',...yes()});
+Kit.wire('D5:left','P4:left',{color:'gov',dash:'5 4',via:[{x:X(32)}],label:'no: operator\nfeedback,\nregenerate',...yes({side:'right',at:0.5})});
+Kit.wire('P10:bottom','P11:top',{color:'ledger'});
+Kit.wire('P11:bottom','D6:top',{color:'exec'});
+Kit.wire('D6:right','BX:left',{color:'exec',label:'no',...yes()});
+Kit.wire('D6:bottom','P12:top',{color:'exec',label:'yes',...yes()});
+Kit.wire('P12:bottom','D7:top',{color:'exec'});
+Kit.wire('D7:right','RC:left',{color:'exec',label:'yes',...yes()});
+Kit.wire('D7:bottom','D8:top',{color:'exec',label:'no',...yes()});
+Kit.wire('D8:left','P12:left',{color:'exec',dash:'5 4',via:[{x:X(32)}],label:'no: next\nstep',...yes({side:'right'})});
+Kit.wire('D8:bottom','E:top',{color:'exec',label:'yes',...yes()});
+Kit.wire('RC:bottom','E:right',{color:'data',label:'re-plan now',...yes({side:'right'})});
+Kit.wire('E:left','S:left',{color:'line',via:[{x:X(6)}],label:'next cycle',...yes({seg:2,side:'above'})});
+Kit.done();
+</script></body></html>

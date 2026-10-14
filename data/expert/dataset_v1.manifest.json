@@ -1,0 +1,325 @@
+{
+  "arrays": {
+    "allowed": {
+      "dtype": "bool",
+      "shape": [
+        1200,
+        3,
+        96
+      ]
+    },
+    "build_time_s": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "ctx": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        96,
+        10
+      ]
+    },
+    "ctx_actual": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        96,
+        10
+      ]
+    },
+    "date": {
+      "dtype": "<U10",
+      "shape": [
+        1200
+      ]
+    },
+    "deadline": {
+      "dtype": "int64",
+      "shape": [
+        1200,
+        3
+      ]
+    },
+    "demand_cost_inr": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "energy_cost_inr": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "feasible": {
+      "dtype": "bool",
+      "shape": [
+        1200
+      ]
+    },
+    "kind": {
+      "dtype": "<U6",
+      "shape": [
+        1200
+      ]
+    },
+    "max_margin": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "milp_optimal": {
+      "dtype": "bool",
+      "shape": [
+        1200
+      ]
+    },
+    "milp_slack_free": {
+      "dtype": "bool",
+      "shape": [
+        1200
+      ]
+    },
+    "milp_tariff_inr": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "mip_gap": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "quota": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        3
+      ]
+    },
+    "quota_scale": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        3
+      ]
+    },
+    "scenario": {
+      "dtype": "int64",
+      "shape": [
+        1200
+      ]
+    },
+    "seed": {
+      "dtype": "int64",
+      "shape": [
+        1200
+      ]
+    },
+    "solve_time_s": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "source": {
+      "dtype": "<U9",
+      "shape": [
+        1200
+      ]
+    },
+    "start_step": {
+      "dtype": "int64",
+      "shape": [
+        1200
+      ]
+    },
+    "states": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        97,
+        7
+      ]
+    },
+    "total_cost_inr": {
+      "dtype": "float64",
+      "shape": [
+        1200
+      ]
+    },
+    "u": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        96,
+        6
+      ]
+    },
+    "weights": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        7
+      ]
+    },
+    "x0": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        7
+      ]
+    },
+    "x_start": {
+      "dtype": "float64",
+      "shape": [
+        1200,
+        7
+      ]
+    },
+    "x_start_ok": {
+      "dtype": "bool",
+      "shape": [
+        1200
+      ]
+    }
+  },
+  "build_time_s": 1493.2406298749993,
+  "bytes": 6943072,
+  "config": {
+    "bat_soc_range": [
+      0.15,
+      0.85
+    ],
+    "co2_price_max": 2.0,
+    "co2_prob": 0.3,
+    "end_date": "2025-12-31",
+    "mip_gap": 0.01,
+    "n_days": 400,
+    "n_replans": 2,
+    "openmeteo_frac": 0.5,
+    "q_prev_max_frac": 0.6,
+    "q_prev_on_prob": 0.4,
+    "quota_scale_range": [
+      0.8,
+      1.1
+    ],
+    "replan_steps": [
+      8,
+      80
+    ],
+    "seed": 2025,
+    "start_date": "2025-01-01",
+    "tes_soc_range": [
+      0.25,
+      0.85
+    ],
+    "time_limit_s": 30.0,
+    "weather_cache_dir": "/Users/instinct/Documents/Patent/data/weather",
+    "weight_jitter": 1.0986122886681098
+  },
+  "created_utc": "2026-10-13T04:34:38.449987+00:00",
+  "errors": [],
+  "format": "veritwin.expert.dataset/1",
+  "n_errors": 0,
+  "n_scenarios_requested": 400,
+  "path": "data/expert/dataset_v1.npz",
+  "scenario_wall_time_s": {
+    "max": 74.3529430829949,
+    "mean": 22.043188251567408,
+    "median": 19.575842728998396,
+    "min": 2.0056090419966495,
+    "n": 400,
+    "p90": 38.29048271610664,
+    "p99": 57.60964807824666,
+    "sum": 8817.275300626963
+  },
+  "sha256": "b25e299cb8c4e2aae7e4fcf693821fb4cdc0fb80a07af6186818a06a49d1a9ef",
+  "summary": {
+    "build_time_s": {
+      "max": 0.7905211249890272,
+      "mean": 0.11375341365158723,
+      "median": 0.0678723125020042,
+      "min": 0.009432167003978975,
+      "n": 1200,
+      "p90": 0.2189376037946204,
+      "p99": 0.3536833700827264,
+      "sum": 136.50409638190467
+    },
+    "by_kind": {
+      "day": {
+        "feasibility_rate": 1.0,
+        "n_feasible": 400,
+        "n_rows": 400
+      },
+      "replan": {
+        "feasibility_rate": 0.98625,
+        "n_feasible": 789,
+        "n_rows": 800
+      }
+    },
+    "by_source": {
+      "openmeteo": {
+        "feasibility_rate": 0.9933333333333333,
+        "n_feasible": 596,
+        "n_rows": 600
+      },
+      "synthetic": {
+        "feasibility_rate": 0.9883333333333333,
+        "n_feasible": 593,
+        "n_rows": 600
+      }
+    },
+    "feasibility_rate": 0.9908333333333333,
+    "from_in_limit_state": {
+      "feasibility_rate": 1.0,
+      "n_feasible": 1154,
+      "n_rows": 1154
+    },
+    "milp_optimal_rate": 0.95,
+    "milp_slack_free_rate": 0.955,
+    "mip_gap": {
+      "max": 0.02156925902185881,
+      "mean": 0.006578223981384613,
+      "median": 0.006741723855521034,
+      "min": 0.0,
+      "n": 1200,
+      "p90": 0.00977994073443691,
+      "p99": 0.012786664479229461,
+      "sum": 7.8938687776615355
+    },
+    "n_dates": 247,
+    "n_feasible": 1189,
+    "n_rows": 1200,
+    "n_scenarios": 400,
+    "solve_time_s": {
+      "max": 30.420965874989633,
+      "mean": 7.199143531617568,
+      "median": 5.311403771003825,
+      "min": 0.08609066699864343,
+      "n": 1200,
+      "p90": 15.51494640829915,
+      "p99": 30.285169468827515,
+      "sum": 8638.972237941081
+    }
+  },
+  "twin_params": "/Users/instinct/Documents/Patent/params/twin_params_v1.json",
+  "twin_version": "c7fd1e5a5272fd784523026b74153b8ce9bd77546eef4ffa818cdde82231890b",
+  "weight_fields": [
+    "energy",
+    "demand",
+    "co2_inr_per_kg",
+    "switch_q_inr_per_kw",
+    "switch_run_inr",
+    "start_inr",
+    "bat_throughput_inr_per_kwh"
+  ],
+  "workers": 6
+}

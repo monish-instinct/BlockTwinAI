@@ -1,0 +1,261 @@
+{
+ "controller": "VeriTwinPlanner",
+ "controller_config": {
+  "class": "VeriTwinPlanner",
+  "n": 32,
+  "repair_mode": "qp",
+  "repair_kwargs": {},
+  "max_repairs": null,
+  "include_safe": true,
+  "objective": "cost",
+  "co2_weight": 0.0,
+  "model_path": "/Users/instinct/Documents/Patent/models/gen_v1.pt",
+  "safe_controller": "RuleBasedController",
+  "seed": 0
+ },
+ "days": [
+  "2025-04-14",
+  "2025-04-15"
+ ],
+ "seed": 0,
+ "ledger": true,
+ "ledger_backend": "tester",
+ "ledger_url": null,
+ "replan_every": 16,
+ "drift_replan": true,
+ "recalibrate": true,
+ "drift_cooldown": 4,
+ "on_pending": "operator",
+ "monitor_m_steps": 3,
+ "validation_window": 24,
+ "planner_information": "forecast frame only (planner_view)",
+ "weather": "openmeteo",
+ "start_date": "2025-04-14",
+ "controller_choice": "veritwin",
+ "model": "/Users/instinct/Documents/Patent/models/gen_v1.pt",
+ "gas_summary": {
+  "DecisionRegistry.close": {
+   "count": 12.0,
+   "latency_count": 12.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.15301912158489964,
+   "max_latency_s": 0.24218687500979286,
+   "mean_gas": 37365.0,
+   "max_gas": 37365.0,
+   "total_gas": 448380.0
+  },
+  "DecisionRegistry.commit": {
+   "count": 12.0,
+   "latency_count": 12.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.5296351665820112,
+   "max_latency_s": 0.8610130830056733,
+   "mean_gas": 226116.0,
+   "max_gas": 241796.0,
+   "total_gas": 2713392.0
+  },
+  "DecisionRegistry.constructor": {
+   "count": 1.0,
+   "latency_count": 1.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.6656775830051629,
+   "max_latency_s": 0.6656775830051629,
+   "mean_gas": 1904054.0,
+   "max_gas": 1904054.0,
+   "total_gas": 1904054.0
+  },
+  "DecisionRegistry.getPlan": {
+   "count": 12.0,
+   "latency_count": 12.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.021401354163875414,
+   "max_latency_s": 0.036140333002549596,
+   "mean_gas": 0.0,
+   "max_gas": 0.0,
+   "total_gas": 0.0
+  },
+  "DecisionRegistry.grantRole": {
+   "count": 3.0,
+   "latency_count": 3.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.11465113900097397,
+   "max_latency_s": 0.15512062500056345,
+   "mean_gas": 51477.0,
+   "max_gas": 51477.0,
+   "total_gas": 154431.0
+  },
+  "DecisionRegistry.hasRole": {
+   "count": 12.0,
+   "latency_count": 12.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.025423041834680287,
+   "max_latency_s": 0.10602466700947843,
+   "mean_gas": 0.0,
+   "max_gas": 0.0,
+   "total_gas": 0.0
+  },
+  "DecisionRegistry.isExecutable": {
+   "count": 204.0,
+   "latency_count": 204.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.016465167460552824,
+   "max_latency_s": 0.13075833300536033,
+   "mean_gas": 0.0,
+   "max_gas": 0.0,
+   "total_gas": 0.0
+  },
+  "DecisionRegistry.markExecuting": {
+   "count": 12.0,
+   "latency_count": 12.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.14664076383390542,
+   "max_latency_s": 0.2256087080022553,
+   "mean_gas": 37233.0,
+   "max_gas": 37233.0,
+   "total_gas": 446796.0
+  },
+  "DecisionRegistry.planStatus": {
+   "count": 24.0,
+   "latency_count": 24.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.016640156331656424,
+   "max_latency_s": 0.04076191700005438,
+   "mean_gas": 0.0,
+   "max_gas": 0.0,
+   "total_gas": 0.0
+  },
+  "DecisionRegistry.verifyStep": {
+   "count": 12.0,
+   "latency_count": 12.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.03502499666622801,
+   "max_latency_s": 0.09579366698744707,
+   "mean_gas": 0.0,
+   "max_gas": 0.0,
+   "total_gas": 0.0
+  },
+  "EvidenceRegistry.attest": {
+   "count": 48.0,
+   "latency_count": 48.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.18288951824918817,
+   "max_latency_s": 0.41639508301159367,
+   "mean_gas": 89418.25,
+   "max_gas": 102246.0,
+   "total_gas": 4292076.0
+  },
+  "EvidenceRegistry.constructor": {
+   "count": 1.0,
+   "latency_count": 1.0,
+   "pipelined_count": 0.0,
+   "mean_latency_s": 0.15641945801326074,
+   "max_latency_s": 0.15641945801326074,
+   "mean_gas": 827689.0,
+   "max_gas": 827689.0,
+   "total_gas": 827689.0
+  }
+ },
+ "final_plan_status": {
+  "0x29a29092132f3624683551bea3b74ff62d7174b0c7e1839cb02bec18f58de446": "CLOSED",
+  "0x3d37461ef2abe94fab8ae66dc4ad73bf909c6b692645f056e1665ac3ace8b93a": "CLOSED",
+  "0x0e8ca24b1a107dde7c351b810542b3382a1dde9820da52195dabfbdded6f7fe7": "CLOSED",
+  "0xd7282c53e89aa2e556126d3c54be37b14e58acf60cf23f15dcc65f4ed6f6438f": "CLOSED",
+  "0x79f2d7dd88111a8be81cce534dd6ec7d9b703197cac2b62369a70a747894ec6b": "CLOSED",
+  "0xc5fd86811553b8aabc13d552a9518464acbb12398ed9640c86330d2805fd50df": "CLOSED",
+  "0xc7efce9d831fba7f0bdd8d9adf11eb5c695701418eb37fc820314aa2c7fff37f": "CLOSED",
+  "0x4b18429ef61a7d9a80871f053808fdc93a2ac30a02fa5589023b2a6035eae3c3": "CLOSED",
+  "0x1d96656e67561ebf523bb87fde4116ab733b1fd268d9e09404dae40ca34c891a": "CLOSED",
+  "0x5b370b5fc3ea6f6ffe01e8331a28425c628a51aae5cd7efd43f140756a5e1d37": "CLOSED",
+  "0xb5581130b88dec3ab9eca343ae8bb9050e8bd2e23a0faf2901997cd830b86cc0": "CLOSED",
+  "0xa5ac56c9bf389c8f1b75d434bbb2c733032863678fe11f96685c5b66b52a2c08": "CLOSED"
+ },
+ "timings": {
+  "attest": {
+   "count": 48,
+   "total_s": 8.879603910987498,
+   "mean_s": 0.18499174814557287,
+   "max_s": 0.4200398749962915
+  },
+  "authorise": {
+   "count": 12,
+   "total_s": 0.9978355810017092,
+   "mean_s": 0.08315296508347576,
+   "max_s": 0.11765245799324475
+  },
+  "commit": {
+   "count": 12,
+   "total_s": 6.417889831980574,
+   "mean_s": 0.5348241526650478,
+   "max_s": 0.8640007919893833
+  },
+  "day_close": {
+   "count": 2,
+   "total_s": 0.48690904199611396,
+   "mean_s": 0.24345452099805698,
+   "max_s": 0.2611722919973545
+  },
+  "dispatch": {
+   "count": 192,
+   "total_s": 3.2796810779109364,
+   "mean_s": 0.017081672280786126,
+   "max_s": 0.14216608299466316
+  },
+  "estimate": {
+   "count": 194,
+   "total_s": 0.11520628297876101,
+   "mean_s": 0.0005938468194781495,
+   "max_s": 0.02703700000711251
+  },
+  "gate_load": {
+   "count": 12,
+   "total_s": 5.906902082962915,
+   "mean_s": 0.4922418402469096,
+   "max_s": 0.7117099169990979
+  },
+  "ledger_setup": {
+   "count": 1,
+   "total_s": 1.7464607499859994,
+   "mean_s": 1.7464607499859994,
+   "max_s": 1.7464607499859994
+  },
+  "monitor": {
+   "count": 192,
+   "total_s": 0.07554624408658128,
+   "mean_s": 0.0003934700212842775,
+   "max_s": 0.015013166994322091
+  },
+  "plan": {
+   "count": 12,
+   "total_s": 34.5059258339752,
+   "mean_s": 2.875493819497933,
+   "max_s": 3.2616574589919765
+  },
+  "plant_step": {
+   "count": 192,
+   "total_s": 1.9970342520391569,
+   "mean_s": 0.010401220062703942,
+   "max_s": 0.05823966700700112
+  },
+  "validate": {
+   "count": 194,
+   "total_s": 18.209263376076706,
+   "mean_s": 0.09386218235091086,
+   "max_s": 0.6283637500018813
+  }
+ },
+ "gate_stats": {
+  "loads": 12,
+  "loads_ok": 12,
+  "refusals_by_reason": {},
+  "dispatches": 192,
+  "dispatches_plan": 192,
+  "dispatches_safe": 0,
+  "alarms": 0,
+  "mean_load_s": 0.4921792395810674,
+  "max_load_s": 0.7116447910084389
+ },
+ "twin_versions": [
+  "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491"
+ ],
+ "run_wall_s": 85.68783245800296
+}

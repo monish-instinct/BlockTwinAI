@@ -1,0 +1,1671 @@
+{
+  "model": "models/gen_v1.pt",
+  "model_sha256": "d2cd0d963c86950bfe565e02d404ca3d807790705f9d5e6653f4ac61c4c36868",
+  "data": "data/expert/dataset_v1.npz",
+  "twin_params": "params/twin_params_v1.json",
+  "device": "mps",
+  "settings": {
+    "samples_per_batch": 32,
+    "ddim_steps": 20,
+    "resample": 2,
+    "tol": 1e-06,
+    "starts": [
+      0,
+      32
+    ],
+    "repair": {
+      "mode": "qp",
+      "rounds": 3,
+      "budget": 24,
+      "raw_repair_limit": 2
+    },
+    "projection": "veritwin.gen.projection.project_plans (planner default)",
+    "expert_cost": "MILP expert plan re-simulated in the twin, same context"
+  },
+  "summary_by_start_step": {
+    "0": {
+      "n_days": 20,
+      "raw_diffusion": {
+        "feasibility_rate": 0.0,
+        "days_with_a_feasible_sample": 0,
+        "best_vs_expert_mean": null,
+        "best_vs_expert_median": null,
+        "best_vs_expert_min": null,
+        "best_vs_expert_max": null
+      },
+      "projected": {
+        "feasibility_rate": 1.0,
+        "days_with_a_feasible_sample": 20,
+        "best_vs_expert_mean": 0.03017130981821433,
+        "best_vs_expert_median": 0.030807426717273545,
+        "best_vs_expert_min": 0.006064713616614759,
+        "best_vs_expert_max": 0.0551391469633189
+      },
+      "projected_then_qp_repair": {
+        "feasibility_rate": 1.0,
+        "days_with_a_feasible_sample": 20,
+        "best_vs_expert_mean": 0.03017130981821433,
+        "best_vs_expert_median": 0.030807426717273545,
+        "best_vs_expert_min": 0.006064713616614759,
+        "best_vs_expert_max": 0.0551391469633189
+      },
+      "raw_then_qp_repair": {
+        "feasibility_rate": 0.0,
+        "days_with_a_feasible_sample": 0,
+        "best_vs_expert_mean": null,
+        "best_vs_expert_median": null,
+        "best_vs_expert_min": null,
+        "best_vs_expert_max": null
+      },
+      "sample_time_s_per_batch_raw_mean": 2.4321582395990844,
+      "sample_time_s_per_batch_projected_mean": 2.444527293799183,
+      "expert_feasible_all": true,
+      "expert_roundtrip_feasible_all": true
+    },
+    "32": {
+      "n_days": 20,
+      "raw_diffusion": {
+        "feasibility_rate": 0.0,
+        "days_with_a_feasible_sample": 0,
+        "best_vs_expert_mean": null,
+        "best_vs_expert_median": null,
+        "best_vs_expert_min": null,
+        "best_vs_expert_max": null
+      },
+      "projected": {
+        "feasibility_rate": 1.0,
+        "days_with_a_feasible_sample": 20,
+        "best_vs_expert_mean": 0.028082326795872175,
+        "best_vs_expert_median": 0.028130471356844433,
+        "best_vs_expert_min": -0.0027192714355036562,
+        "best_vs_expert_max": 0.05283394670207864
+      },
+      "projected_then_qp_repair": {
+        "feasibility_rate": 1.0,
+        "days_with_a_feasible_sample": 20,
+        "best_vs_expert_mean": 0.028082326795872175,
+        "best_vs_expert_median": 0.028130471356844433,
+        "best_vs_expert_min": -0.0027192714355036562,
+        "best_vs_expert_max": 0.05283394670207864
+      },
+      "raw_then_qp_repair": {
+        "feasibility_rate": 0.0,
+        "days_with_a_feasible_sample": 0,
+        "best_vs_expert_mean": null,
+        "best_vs_expert_median": null,
+        "best_vs_expert_min": null,
+        "best_vs_expert_max": null
+      },
+      "sample_time_s_per_batch_raw_mean": 8.476687722797942,
+      "sample_time_s_per_batch_projected_mean": 8.744237327000155,
+      "expert_feasible_all": true,
+      "expert_roundtrip_feasible_all": true
+    }
+  },
+  "per_day": {
+    "0": [
+      {
+        "row": 837,
+        "date": "2025-01-01",
+        "expert_cost_inr_twin": 66997.70941410777,
+        "expert_cost_inr_dataset": 66998.12062673127,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.001258374992176,
+        "sample_time_s_projected": 2.146907332993578,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 68409.13743024696,
+          "best_vs_expert": 0.021066810022045246
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 68409.13743024696,
+          "best_vs_expert": 0.021066810022045246,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 17.648917770493426
+        }
+      },
+      {
+        "row": 660,
+        "date": "2025-01-09",
+        "expert_cost_inr_twin": 61179.57796000806,
+        "expert_cost_inr_dataset": 61179.941213664766,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.29684191699198,
+        "sample_time_s_projected": 2.136601000005612,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63319.85655558895,
+          "best_vs_expert": 0.03498354625754296
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63319.85655558895,
+          "best_vs_expert": 0.03498354625754296,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 1.9115135205065599
+        }
+      },
+      {
+        "row": 1029,
+        "date": "2025-01-26",
+        "expert_cost_inr_twin": 60542.6981334778,
+        "expert_cost_inr_dataset": 60543.07209141609,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.4205992909992347,
+        "sample_time_s_projected": 2.246671500004595,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62125.114004567695,
+          "best_vs_expert": 0.026137187800932882
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62125.114004567695,
+          "best_vs_expert": 0.026137187800932882,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 3.2205965209941496
+        }
+      },
+      {
+        "row": 258,
+        "date": "2025-02-23",
+        "expert_cost_inr_twin": 64588.14182249519,
+        "expert_cost_inr_dataset": 64588.57307210727,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.856848291994538,
+        "sample_time_s_projected": 3.074157124996418,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 66519.25448022959,
+          "best_vs_expert": 0.029898873125063563
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 66519.25448022959,
+          "best_vs_expert": 0.029898873125063563,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.4984854590002215
+        }
+      },
+      {
+        "row": 378,
+        "date": "2025-02-25",
+        "expert_cost_inr_twin": 62676.046594378626,
+        "expert_cost_inr_dataset": 62676.48435027087,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.6797186250041705,
+        "sample_time_s_projected": 2.6851397920108866,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65157.2529261721,
+          "best_vs_expert": 0.039587792571716074
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65157.2529261721,
+          "best_vs_expert": 0.039587792571716074,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.5066283129999647
+        }
+      },
+      {
+        "row": 1098,
+        "date": "2025-04-08",
+        "expert_cost_inr_twin": 62853.8645259395,
+        "expert_cost_inr_dataset": 62854.26485704468,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 3.192050832993118,
+        "sample_time_s_projected": 2.7590966249990743,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65073.02068494049,
+          "best_vs_expert": 0.035306598500163267
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65073.02068494049,
+          "best_vs_expert": 0.035306598500163267,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 4.177369249999174
+        }
+      },
+      {
+        "row": 1032,
+        "date": "2025-04-09",
+        "expert_cost_inr_twin": 58369.604802556336,
+        "expert_cost_inr_dataset": 58369.90010625856,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.06411662499886,
+        "sample_time_s_projected": 2.3769464169890853,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 59779.00366978018,
+          "best_vs_expert": 0.024146109468983656
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 59779.00366978018,
+          "best_vs_expert": 0.024146109468983656,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.4446200210004463
+        }
+      },
+      {
+        "row": 174,
+        "date": "2025-04-26",
+        "expert_cost_inr_twin": 60753.20815224844,
+        "expert_cost_inr_dataset": 60753.54086789058,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 3.091199999995297,
+        "sample_time_s_projected": 2.6087857499951497,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62897.30392808366,
+          "best_vs_expert": 0.03529189389409826
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62897.30392808366,
+          "best_vs_expert": 0.03529189389409826,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.385639103995345
+        }
+      },
+      {
+        "row": 57,
+        "date": "2025-05-10",
+        "expert_cost_inr_twin": 57690.63702640115,
+        "expert_cost_inr_dataset": 57691.082029857076,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 3.3003656250075437,
+        "sample_time_s_projected": 2.6498456669942243,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 60282.22449817243,
+          "best_vs_expert": 0.04492215037572356
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 60282.22449817243,
+          "best_vs_expert": 0.04492215037572356,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 3.096526729503239
+        }
+      },
+      {
+        "row": 285,
+        "date": "2025-05-30",
+        "expert_cost_inr_twin": 61822.28432045495,
+        "expert_cost_inr_dataset": 61822.57806734414,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.8466567499999655,
+        "sample_time_s_projected": 2.8350984580029035,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63934.77777122498,
+          "best_vs_expert": 0.034170420488184305
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63934.77777122498,
+          "best_vs_expert": 0.034170420488184305,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.7635461459940416
+        }
+      },
+      {
+        "row": 336,
+        "date": "2025-06-07",
+        "expert_cost_inr_twin": 62657.54997632876,
+        "expert_cost_inr_dataset": 62657.99764972922,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.5181599580100738,
+        "sample_time_s_projected": 2.526517457998125,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63678.11933987823,
+          "best_vs_expert": 0.016288050904240903
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63678.11933987823,
+          "best_vs_expert": 0.016288050904240903,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.2733163960074307
+        }
+      },
+      {
+        "row": 321,
+        "date": "2025-06-20",
+        "expert_cost_inr_twin": 61850.152472108275,
+        "expert_cost_inr_dataset": 61850.52302259891,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.5576408750057453,
+        "sample_time_s_projected": 1.8686111669958336,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63901.13107888286,
+          "best_vs_expert": 0.03316044544432595
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63901.13107888286,
+          "best_vs_expert": 0.03316044544432595,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 3.298245833495457
+        }
+      },
+      {
+        "row": 21,
+        "date": "2025-06-21",
+        "expert_cost_inr_twin": 65303.16505611822,
+        "expert_cost_inr_dataset": 65303.58627738605,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 3.4638719169888645,
+        "sample_time_s_projected": 3.09955266599718,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 67281.30737552948,
+          "best_vs_expert": 0.030291676026902303
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 67281.30737552948,
+          "best_vs_expert": 0.030291676026902303,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.973597416501434
+        }
+      },
+      {
+        "row": 480,
+        "date": "2025-06-23",
+        "expert_cost_inr_twin": 60977.15895890579,
+        "expert_cost_inr_dataset": 60977.403489619355,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.3297127920086496,
+        "sample_time_s_projected": 2.4611772920034127,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64339.38748814656,
+          "best_vs_expert": 0.0551391469633189
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64339.38748814656,
+          "best_vs_expert": 0.0551391469633189,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.501745125002344
+        }
+      },
+      {
+        "row": 504,
+        "date": "2025-07-21",
+        "expert_cost_inr_twin": 60617.78443843954,
+        "expert_cost_inr_dataset": 60618.11977167268,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.139709083989146,
+        "sample_time_s_projected": 1.984986374998698,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62182.38841553698,
+          "best_vs_expert": 0.025810972664076504
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62182.38841553698,
+          "best_vs_expert": 0.025810972664076504,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.3417459370029974
+        }
+      },
+      {
+        "row": 666,
+        "date": "2025-07-24",
+        "expert_cost_inr_twin": 54991.98134124033,
+        "expert_cost_inr_dataset": 54992.34656114404,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 1.61359175000689,
+        "sample_time_s_projected": 2.0735491670056945,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 57939.42726557179,
+          "best_vs_expert": 0.05359774011490415
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 57939.42726557179,
+          "best_vs_expert": 0.05359774011490415,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.425935749997734
+        }
+      },
+      {
+        "row": 747,
+        "date": "2025-09-12",
+        "expert_cost_inr_twin": 63635.28838907678,
+        "expert_cost_inr_dataset": 63635.66342880734,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.184416666990728,
+        "sample_time_s_projected": 2.204529416994774,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65628.54781667447,
+          "best_vs_expert": 0.03132317740764479
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65628.54781667447,
+          "best_vs_expert": 0.03132317740764479,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.4253489169932436
+        }
+      },
+      {
+        "row": 918,
+        "date": "2025-09-19",
+        "expert_cost_inr_twin": 63191.77611264646,
+        "expert_cost_inr_dataset": 63192.07027880104,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 2.259938167000655,
+        "sample_time_s_projected": 2.261637834002613,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64086.865153800325,
+          "best_vs_expert": 0.014164644455605613
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64086.865153800325,
+          "best_vs_expert": 0.014164644455605613,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 1.9089314994998858
+        }
+      },
+      {
+        "row": 387,
+        "date": "2025-10-21",
+        "expert_cost_inr_twin": 66858.95551357533,
+        "expert_cost_inr_dataset": 66859.25141970922,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 1.298128665992408,
+        "sample_time_s_projected": 1.4754943750012899,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 67666.22700727965,
+          "best_vs_expert": 0.012074246262198995
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 67666.22700727965,
+          "best_vs_expert": 0.012074246262198995,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 1.9870516460068757
+        }
+      },
+      {
+        "row": 135,
+        "date": "2025-10-28",
+        "expert_cost_inr_twin": 70083.13842871957,
+        "expert_cost_inr_dataset": 70083.43800587034,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 1.5283385830116458,
+        "sample_time_s_projected": 3.415240457994514,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 70508.17259264331,
+          "best_vs_expert": 0.006064713616614759
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 70508.17259264331,
+          "best_vs_expert": 0.006064713616614759,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.8623162709991448
+        }
+      }
+    ],
+    "32": [
+      {
+        "row": 837,
+        "date": "2025-01-01",
+        "expert_cost_inr_twin": 66997.70941410777,
+        "expert_cost_inr_dataset": 66998.12062673127,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 6.060582665988477,
+        "sample_time_s_projected": 8.00663291598903,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 68666.78015019631,
+          "best_vs_expert": 0.02491235522355173
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 68666.78015019631,
+          "best_vs_expert": 0.02491235522355173,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 3.654622083500726
+        }
+      },
+      {
+        "row": 660,
+        "date": "2025-01-09",
+        "expert_cost_inr_twin": 61179.57796000806,
+        "expert_cost_inr_dataset": 61179.941213664766,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 7.354320208003628,
+        "sample_time_s_projected": 8.742647667007986,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 61753.82501102714,
+          "best_vs_expert": 0.009386253880248274
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 61753.82501102714,
+          "best_vs_expert": 0.009386253880248274,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 1.791399478999665
+        }
+      },
+      {
+        "row": 1029,
+        "date": "2025-01-26",
+        "expert_cost_inr_twin": 60542.6981334778,
+        "expert_cost_inr_dataset": 60543.07209141609,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 9.351713875003043,
+        "sample_time_s_projected": 10.339162167001632,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 61916.90666293842,
+          "best_vs_expert": 0.02269817123827078
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 61916.90666293842,
+          "best_vs_expert": 0.02269817123827078,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.390761000504426
+        }
+      },
+      {
+        "row": 258,
+        "date": "2025-02-23",
+        "expert_cost_inr_twin": 64588.14182249519,
+        "expert_cost_inr_dataset": 64588.57307210727,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 10.739847582997754,
+        "sample_time_s_projected": 11.997247332998086,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 66168.72079089405,
+          "best_vs_expert": 0.02447165878750157
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 66168.72079089405,
+          "best_vs_expert": 0.02447165878750157,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 3.1314188955075224
+        }
+      },
+      {
+        "row": 378,
+        "date": "2025-02-25",
+        "expert_cost_inr_twin": 62676.046594378626,
+        "expert_cost_inr_dataset": 62676.48435027087,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 11.640955458002281,
+        "sample_time_s_projected": 10.337633832998108,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65378.3671422732,
+          "best_vs_expert": 0.04311568286020373
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65378.3671422732,
+          "best_vs_expert": 0.04311568286020373,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.1706231460048
+        }
+      },
+      {
+        "row": 1098,
+        "date": "2025-04-08",
+        "expert_cost_inr_twin": 62853.8645259395,
+        "expert_cost_inr_dataset": 62854.26485704468,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 10.183272374997614,
+        "sample_time_s_projected": 8.831134167005075,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65528.59991834896,
+          "best_vs_expert": 0.042554827974111475
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65528.59991834896,
+          "best_vs_expert": 0.042554827974111475,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.2926840630025254
+        }
+      },
+      {
+        "row": 1032,
+        "date": "2025-04-09",
+        "expert_cost_inr_twin": 58369.604802556336,
+        "expert_cost_inr_dataset": 58369.90010625856,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 8.433516499993857,
+        "sample_time_s_projected": 7.577843874998507,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 60139.74154731781,
+          "best_vs_expert": 0.030326344520392512
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 60139.74154731781,
+          "best_vs_expert": 0.030326344520392512,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 3.082714895499521
+        }
+      },
+      {
+        "row": 174,
+        "date": "2025-04-26",
+        "expert_cost_inr_twin": 60753.20815224844,
+        "expert_cost_inr_dataset": 60753.54086789058,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 8.834226457998739,
+        "sample_time_s_projected": 9.674690665997332,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62457.74207818052,
+          "best_vs_expert": 0.02805668997200117
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 62457.74207818052,
+          "best_vs_expert": 0.02805668997200117,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.2066245835012523
+        }
+      },
+      {
+        "row": 57,
+        "date": "2025-05-10",
+        "expert_cost_inr_twin": 57690.63702640115,
+        "expert_cost_inr_dataset": 57691.082029857076,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 8.490305416999036,
+        "sample_time_s_projected": 9.935472540993942,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 60173.463154417026,
+          "best_vs_expert": 0.04303689915713105
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 60173.463154417026,
+          "best_vs_expert": 0.04303689915713105,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.66474368749914
+        }
+      },
+      {
+        "row": 285,
+        "date": "2025-05-30",
+        "expert_cost_inr_twin": 61822.28432045495,
+        "expert_cost_inr_dataset": 61822.57806734414,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 8.381781124990084,
+        "sample_time_s_projected": 9.320236832994851,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64805.01958695957,
+          "best_vs_expert": 0.04824692745165571
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64805.01958695957,
+          "best_vs_expert": 0.04824692745165571,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.0883087085021543
+        }
+      },
+      {
+        "row": 336,
+        "date": "2025-06-07",
+        "expert_cost_inr_twin": 62657.54997632876,
+        "expert_cost_inr_dataset": 62657.99764972922,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 8.406234291003784,
+        "sample_time_s_projected": 9.208827374997782,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64991.45951445067,
+          "best_vs_expert": 0.03724865621148021
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64991.45951445067,
+          "best_vs_expert": 0.03724865621148021,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.1364729789929697
+        }
+      },
+      {
+        "row": 321,
+        "date": "2025-06-20",
+        "expert_cost_inr_twin": 61850.152472108275,
+        "expert_cost_inr_dataset": 61850.52302259891,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 9.406504291997408,
+        "sample_time_s_projected": 8.722075083001982,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63729.99404906803,
+          "best_vs_expert": 0.030393483311257574
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63729.99404906803,
+          "best_vs_expert": 0.030393483311257574,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.7716713124973467
+        }
+      },
+      {
+        "row": 21,
+        "date": "2025-06-21",
+        "expert_cost_inr_twin": 65303.16505611822,
+        "expert_cost_inr_dataset": 65303.58627738605,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 10.791926749996492,
+        "sample_time_s_projected": 7.903366750004352,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65824.78966746856,
+          "best_vs_expert": 0.00798773858666868
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65824.78966746856,
+          "best_vs_expert": 0.00798773858666868,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.5021137295043445
+        }
+      },
+      {
+        "row": 480,
+        "date": "2025-06-23",
+        "expert_cost_inr_twin": 60977.15895890579,
+        "expert_cost_inr_dataset": 60977.403489619355,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 7.856793333005044,
+        "sample_time_s_projected": 8.961975459009409,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63353.028446728524,
+          "best_vs_expert": 0.038963269663381705
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 63353.028446728524,
+          "best_vs_expert": 0.038963269663381705,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.2211314375017537
+        }
+      },
+      {
+        "row": 504,
+        "date": "2025-07-21",
+        "expert_cost_inr_twin": 60617.78443843954,
+        "expert_cost_inr_dataset": 60618.11977167268,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 8.283169332993566,
+        "sample_time_s_projected": 8.193217959007598,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 61483.970778597446,
+          "best_vs_expert": 0.014289310442178182
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 61483.970778597446,
+          "best_vs_expert": 0.014289310442178182,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.1398703749946435
+        }
+      },
+      {
+        "row": 666,
+        "date": "2025-07-24",
+        "expert_cost_inr_twin": 54991.98134124033,
+        "expert_cost_inr_dataset": 54992.34656114404,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 7.473773874997278,
+        "sample_time_s_projected": 7.270929958001943,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 57897.42475246512,
+          "best_vs_expert": 0.05283394670207864
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 57897.42475246512,
+          "best_vs_expert": 0.05283394670207864,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.60168820850231
+        }
+      },
+      {
+        "row": 747,
+        "date": "2025-09-12",
+        "expert_cost_inr_twin": 63635.28838907678,
+        "expert_cost_inr_dataset": 63635.66342880734,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 7.844449666998116,
+        "sample_time_s_projected": 8.265358082993771,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65430.074146092484,
+          "best_vs_expert": 0.028204252741687696
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 65430.074146092484,
+          "best_vs_expert": 0.028204252741687696,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 1.7435207914968487
+        }
+      },
+      {
+        "row": 918,
+        "date": "2025-09-19",
+        "expert_cost_inr_twin": 63191.77611264646,
+        "expert_cost_inr_dataset": 63192.07027880104,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 5.708401500000036,
+        "sample_time_s_projected": 5.975477917003445,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64945.40344829345,
+          "best_vs_expert": 0.027750879046680943
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 64945.40344829345,
+          "best_vs_expert": 0.027750879046680943,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 1.4806804795007338
+        }
+      },
+      {
+        "row": 387,
+        "date": "2025-10-21",
+        "expert_cost_inr_twin": 66858.95551357533,
+        "expert_cost_inr_dataset": 66859.25141970922,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 5.67255624999234,
+        "sample_time_s_projected": 6.011122916999739,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 67520.08759289718,
+          "best_vs_expert": 0.009888459582465536
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 67520.08759289718,
+          "best_vs_expert": 0.009888459582465536,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 1.687408604506345
+        }
+      },
+      {
+        "row": 135,
+        "date": "2025-10-28",
+        "expert_cost_inr_twin": 70083.13842871957,
+        "expert_cost_inr_dataset": 70083.43800587034,
+        "expert_feasible_twin": true,
+        "expert_scaler_roundtrip_feasible": true,
+        "sample_time_s_raw": 8.619423500000266,
+        "sample_time_s_projected": 9.609693040998536,
+        "raw": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null
+        },
+        "projected": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 69892.5633522799,
+          "best_vs_expert": -0.0027192714355036562
+        },
+        "projected_repaired": {
+          "feasible_rate": 1.0,
+          "n_feasible": 32,
+          "best_feasible_cost_inr": 69892.5633522799,
+          "best_vs_expert": -0.0027192714355036562,
+          "n_repaired_tried": 0,
+          "repair_time_s": 0.0
+        },
+        "raw_repaired": {
+          "feasible_rate": 0.0,
+          "n_feasible": 0,
+          "best_feasible_cost_inr": null,
+          "best_vs_expert": null,
+          "n_considered": 2,
+          "n_repaired_tried": 2,
+          "repair_time_s_mean": 2.030316895994474
+        }
+      }
+    ]
+  }
+}

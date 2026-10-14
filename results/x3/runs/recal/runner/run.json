@@ -1,0 +1,112 @@
+{
+ "controller": "VeriTwinPlanner",
+ "controller_config": {
+  "class": "VeriTwinPlanner",
+  "n": 8,
+  "repair_mode": "qp",
+  "repair_kwargs": {},
+  "max_repairs": 4,
+  "include_safe": true,
+  "objective": "cost",
+  "co2_weight": 0.0,
+  "model_path": "/Users/instinct/Documents/Patent/models/gen_v1.pt",
+  "safe_controller": "RuleBasedController",
+  "seed": 3
+ },
+ "days": [
+  "2025-04-07",
+  "2025-04-08",
+  "2025-04-09",
+  "2025-04-10",
+  "2025-04-11",
+  "2025-04-12",
+  "2025-04-13",
+  "2025-04-14",
+  "2025-04-15",
+  "2025-04-16",
+  "2025-04-17",
+  "2025-04-18",
+  "2025-04-19",
+  "2025-04-20"
+ ],
+ "seed": 3,
+ "ledger": false,
+ "ledger_backend": null,
+ "ledger_url": null,
+ "replan_every": 16,
+ "drift_replan": true,
+ "recalibrate": true,
+ "drift_cooldown": 4,
+ "on_pending": "operator",
+ "monitor_m_steps": 3,
+ "validation_window": 24,
+ "planner_information": "forecast frame only (planner_view)",
+ "experiment": "x3",
+ "arm": "recal",
+ "timings": {
+  "authorise": {
+   "count": 92,
+   "total_s": 7.36120328992547,
+   "mean_s": 0.08001307923832032,
+   "max_s": 1.1766220409917878
+  },
+  "dispatch": {
+   "count": 1344,
+   "total_s": 0.13026626509963535,
+   "mean_s": 9.692430438960964e-05,
+   "max_s": 0.018182291998527944
+  },
+  "estimate": {
+   "count": 1358,
+   "total_s": 2.9948592432629084,
+   "mean_s": 0.002205345539957959,
+   "max_s": 0.2991641249973327
+  },
+  "monitor": {
+   "count": 1344,
+   "total_s": 1.6974495948088588,
+   "mean_s": 0.001262983329470877,
+   "max_s": 0.09723679099988658
+  },
+  "plan": {
+   "count": 92,
+   "total_s": 859.894546918018,
+   "mean_s": 9.346679857804544,
+   "max_s": 26.65600795899809
+  },
+  "plant_step": {
+   "count": 1344,
+   "total_s": 36.30096613106434,
+   "mean_s": 0.027009647418946684,
+   "max_s": 0.3514300410024589
+  },
+  "recalibrate": {
+   "count": 11,
+   "total_s": 68.02080970600946,
+   "mean_s": 6.183709973273587,
+   "max_s": 30.030730457991012
+  },
+  "validate": {
+   "count": 1358,
+   "total_s": 441.4366495125869,
+   "mean_s": 0.3250638067102996,
+   "max_s": 10.56667929100513
+  }
+ },
+ "gate_stats": null,
+ "twin_versions": [
+  "1cddd476d84739a2fbb554820bf0ab84a37e08be18deea7ee221d9269345919a",
+  "2373af5bd5c50efb39ed1b0cda74ad6b3eb63111d8cc9289ccdc6ecaffd1da6d",
+  "42563caebc93e731ccb13c5d4544fb0b3979b2eb485831956bae858086d03cf3",
+  "705ae5ab70d3ca01989af7ceb4ccbef0544ab8c2b155b38a3ed3ab549b770f0b",
+  "732b9733346add0b424afed6885dbf0adfabac9adaf901db00177f4cfc631519",
+  "768d99ddc60477ad5b8e242f897778c9813d0c176096ad86f2ddf31245540432",
+  "79d39592de4ce214de9f1009ab774a0305f06ea52598a32423ce5de4b9c92d3b",
+  "89ee9d790158020f05f81e1347690f5ef065e88080fb9ab1b0b6eb6cf4bae870",
+  "a0848b2715e502b22ff9e8e70359e5ff990a1b26a963d3f6dd6c98ef9cf8ad8c",
+  "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491",
+  "d32af2aa541664bbc1d9ed11e0c0ad702e09acc106878e2ce33bd93dddca40fd",
+  "e1b27b7accefef08bae072cbbc4a4c3ecbd3aba46cbd438f01462b7e4665c3f7"
+ ],
+ "run_wall_s": 1435.7983010000025
+}

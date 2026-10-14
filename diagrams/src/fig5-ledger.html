@@ -1,0 +1,90 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fig. 5 Commitment, gate and conformance proof</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+  #z{position:relative;height:1010px;margin-top:14px}
+  .sec{position:absolute;left:0;width:596px;font-size:14px;font-weight:700}
+  .sec span{color:var(--muted);font-weight:500}
+  .b{position:absolute;background:#fff;border:1.6px solid color-mix(in srgb,var(--c) 75%,white);border-radius:9px;padding:6px 8px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+  .b b{font-size:13.5px;font-weight:650;line-height:1.2;color:var(--ink)}
+  .b span{font-size:12px;color:var(--body);line-height:1.28;margin-top:2px}
+  .b.leaf b{font-size:12.5px}
+  .b.leaf span{font-size:11.2px}
+  .b.hl{background:var(--cbg);border-width:2px;border-color:var(--c)}
+  .b.ex{border-style:dashed}
+  .lay{position:absolute;border-radius:14px;background:var(--cbg);border:1.5px solid color-mix(in srgb,var(--c) 38%,white)}
+  .lay .band-h{position:absolute;left:12px;top:9px;margin:0;font-size:11.5px}
+  .code{font-family:"SF Mono",Menlo,monospace;font-size:11.5px;color:var(--ink)}
+</style></head><body><div class="canvas">
+<div class="fig-title">Fig. 5 · Commitment, controller gate and conformance proof</div>
+<div class="fig-sub">One Merkle root binds the plan to the model, twin and constraint report that produced it. The controller checks that root before acting, and measured execution is committed against the same plan.</div>
+<div id="z"></div>
+<div class="legend">
+  <span class="t-gen"><i></i>Plan content</span><span class="t-data"><i></i>Versions and inputs</span><span class="t-ledger"><i></i>Ledger</span><span class="t-exec"><i></i>Edge gate and execution</span><span class="t-phys"><i style="border-style:dashed;background:#fff"></i>Exception path</span>
+</div>
+<div class="note">u = setpoint, x̂ = predicted state, band = allowed deviation, y = measured value. Full artifacts stay off-chain in a content-addressed store; only hashes and roots go on-chain.</div>
+</div>
+<script src="kit.js"></script>
+<script>
+const Z = document.getElementById('z');
+function b(id, cls, th, x, y, w, h, html) {
+  const d = document.createElement('div'); d.id = id; d.className = cls + ' t-' + th;
+  Object.assign(d.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'}); d.innerHTML = html; Z.appendChild(d); return d;
+}
+function sec(y, html) { const d = document.createElement('div'); d.className = 'sec'; d.style.top = y + 'px'; d.innerHTML = html; Z.appendChild(d); }
+// ledger column
+b('LG', 'lay', 'ledger', 630, 0, 186, 1004, '<div class="band-h">Ledger (M11)</div>');
+b('DR', 'b hl', 'ledger', 642, 30, 162, 150, '<b>DecisionRegistry</b><span class="code">commit(R, planId, validFrom, validTo, sig)</span><span>status: AUTHORISED, EXECUTING, CLOSED, REVOKED</span>');
+b('ER', 'b hl', 'ledger', 642, 792, 162, 132, '<b>EvidenceRegistry</b><span class="code">attest(planId, hour, rootE)</span><span>event DeviationDetected</span>');
+// A: plan commitment tree
+sec(0, 'A · Plan commitment, built by M10 <span>(before execution)</span>');
+const lw = 68, lg = 8, lx = i => i * (lw + lg), ly = 256, lh = 62;
+b('l1','b leaf','gen', lx(0), ly, lw, lh, '<b>Step 1</b><span>u, x̂, band</span>');
+b('l2','b leaf','gen', lx(1), ly, lw, lh, '<b>Step 2</b><span>u, x̂, band</span>');
+b('l3','b leaf','gen', lx(2), ly, lw, lh, '<b>…</b><span>steps 3–95</span>');
+b('l4','b leaf','gen', lx(3), ly, lw, lh, '<b>Step 96</b><span>u, x̂, band</span>');
+b('l5','b leaf','data', lx(4), ly, lw, lh, '<b>Model</b><span>weights hash</span>');
+b('l6','b leaf','data', lx(5), ly, lw, lh, '<b>Twin</b><span>θᵥ hash</span>');
+b('l7','b leaf','data', lx(6), ly, lw, lh, '<b>Report</b><span>margins hash</span>');
+b('l8','b leaf','data', lx(7), ly, lw, lh, '<b>Inputs</b><span>snapshot hash</span>');
+const mid = (i, j, w) => (lx(i) + lx(j) + lw) / 2 - w / 2;
+b('n1','b','gen',  mid(0,1,140), 176, 140, 40, '<b>H(1, 2)</b>');
+b('n2','b','gen',  mid(2,3,140), 176, 140, 40, '<b>H(…, 96)</b>');
+b('n3','b','data', mid(4,5,140), 176, 140, 40, '<b>H(model, twin)</b>');
+b('n4','b','data', mid(6,7,140), 176, 140, 40, '<b>H(report, inputs)</b>');
+b('n5','b','gen',  mid(0,3,150), 104, 150, 40, '<b>Steps root S</b>');
+b('n6','b','data', mid(4,7,150), 104, 150, 40, '<b>Version root V</b>');
+b('R', 'b hl','ledger', mid(0,7,190), 34, 190, 44, '<b>Plan root R = H(S, V)</b>');
+// B: gate
+sec(352, 'B · Controller gate, run by M12 <span>(before any setpoint moves)</span>');
+const gy = 404, gh = 104, gw = 137, gx = i => i * (gw + 16);
+b('g1','b','exec', gx(0), gy, gw, gh, '<b>1 · Root check</b><span>plan root R is on the ledger, AUTHORISED, in its time window</span>');
+b('g2','b','exec', gx(1), gy, gw, gh, '<b>2 · Proof check</b><span>each setpoint has a Merkle proof into R</span>');
+b('g3','b','exec', gx(2), gy, gw, gh, '<b>3 · Report check</b><span>report leaf shows every margin ≥ threshold</span>');
+b('g4','b hl','exec', gx(3), gy, gw, gh, '<b>Dispatch</b><span>setpoints to the PLC over OPC UA</span>');
+b('gx','b ex','phys', gx(0), 540, gx(2) + gw - gx(0), 40, '<b>Any check fails: block the plan, keep the safe schedule, alarm</b>');
+// C: evidence
+sec(616, 'C · Conformance proof, built by M13 <span>(during execution)</span>');
+const ey = 656, eh = 92, ew = 137, ex = i => i * (ew + 16);
+b('e0','b','exec', ex(0), ey, ew, eh, '<b>Each 15 min step</b><span>applied u, measured y from the PLC</span>');
+b('e1','b','exec', ex(1), ey, ew, eh, '<b>Evidence leaf E</b><span>H(t, u, y, x̂, |y − x̂|, pass)</span>');
+b('e2','b','exec', ex(2), ey, ew, eh, '<b>Hourly root</b><span>Merkle root over 4 evidence leaves</span>');
+b('e3','b hl','ledger', ex(3), ey, ew, eh, '<b>Attest</b><span>root linked to plan R on the ledger</span>');
+b('e4','b','exec', ex(1), 804, ew + 16 + ew, 64, '<b>|y − x̂| outside band for m steps in a row?</b><span>checked on every evidence leaf</span>');
+b('e5','b hl','data', ex(1), 920, ew + 16 + ew, 64, '<b>M14 recalibrates the twin</b><span>new θᵥ₊₁ hash, then re-plan from step 1 of Fig. 2</span>');
+Kit.init();
+const Z0 = Kit.rect('z').t;
+const g = 'gen', d = 'data', L = 'ledger', x = 'exec';
+for (const [c, p, col] of [['l1','n1',g],['l2','n1',g],['l3','n2',g],['l4','n2',g],['l5','n3',d],['l6','n3',d],['l7','n4',d],['l8','n4',d],['n1','n5',g],['n2','n5',g],['n3','n6',d],['n4','n6',d],['n5','R',g],['n6','R',d]])
+  Kit.wire(c + ':top', p + ':bottom', {color: col, width: 1.5});
+Kit.wire('R:right','DR:left:' + ((Kit.rect('R').cy - Kit.rect('DR').t) / Kit.rect('DR').h),{color:L,label:'commit with\napprover signature',fs:11.5,lweight:600});
+Kit.wire('g1:right','g2:left',{color:x}); Kit.wire('g2:right','g3:left',{color:x}); Kit.wire('g3:right','g4:left',{color:x});
+Kit.wire('DR:bottom:0.5','g1:top:0.5',{color:L,dash:'5 4',via:[{y:Z0 + 384}],label:'read status of R',fs:11.5,lweight:600,seg:1,side:'center'});
+for (const id of ['g1','g2','g3']) Kit.wire(id + ':bottom','gx:top:' + ((Kit.rect(id).cx - Kit.rect('gx').l) / Kit.rect('gx').w),{color:'muted',dash:'4 4'});
+Kit.wire('e0:right','e1:left',{color:x}); Kit.wire('e1:right','e2:left',{color:x}); Kit.wire('e2:right','e3:left',{color:x});
+Kit.wire('e3:right','ER:left:0.25',{color:L});
+Kit.wire('e1:bottom','e4:top:' + ((Kit.rect('e1').cx - Kit.rect('e4').l) / Kit.rect('e4').w),{color:x});
+Kit.wire('e4:bottom','e5:top',{color:x,label:'yes',fs:12,lweight:650});
+Kit.wire('e4:right','ER:left:0.75',{color:L,label:'emit event',fs:11.5,lweight:600});
+Kit.wire('g4:bottom','e0:top',{color:x,via:[{y:Z0 + 600},{x:Kit.rect('e0').cx}],label:'PLC executes, telemetry returns',fs:11.5,lweight:600,seg:1,side:'center'});
+Kit.done();
+</script></body></html>

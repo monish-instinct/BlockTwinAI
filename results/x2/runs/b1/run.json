@@ -1,0 +1,37 @@
+{
+  "method": "b1",
+  "label": "B1 enhanced rule-based",
+  "start_date": "2025-04-01",
+  "days": 30,
+  "seed": 0,
+  "plant_seed": "seed + day index",
+  "replan_every": 16,
+  "weather": "openmeteo 2025 (cached)",
+  "plant": "PythonPlant",
+  "inventory_cop": 3.9487179487179485,
+  "params": "params/twin_params_v1.json",
+  "status": "done",
+  "controller_config": {
+    "class": "RuleBasedController",
+    "label": "enhanced rule-based",
+    "role": "safe schedule (enhanced rule-based; not plain practice)",
+    "battery_rule": "pv_surplus+grid_rebate",
+    "chiller_model": "nameplate (spec curves, no fouling)",
+    "params": {
+      "quota_margin": 0.05,
+      "tes_margin": 0.06,
+      "tes_guard": 0.03,
+      "bat_margin": 0.05,
+      "ramp_use": 0.95,
+      "cap_use": 0.95,
+      "rate_use": 0.95,
+      "grid_use": 0.92,
+      "plr_margin": 1.1,
+      "band_k": 2.5,
+      "load_error_phi": 0.95,
+      "grid_charge": true,
+      "charge_grid_use": 0.7
+    }
+  },
+  "wall_s": 171.7713274580019
+}

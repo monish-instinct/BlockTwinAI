@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fig. 4 Attribution and bounded repair</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+  .panel{margin-top:16px}
+  .ph{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:6px}
+  .ph span{color:var(--muted);font-weight:500}
+  svg.chart text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+  .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin-top:4px}
+  .steps .card{min-height:150px}
+  .steps .card p{font-size:13.5px}
+  .mono{font-family:"SF Mono",Menlo,monospace;font-size:11px;white-space:nowrap;color:var(--ink);background:#f1f5f9;border-radius:6px;padding:4px 6px;margin-top:7px;line-height:1.45}
+  table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;margin-top:4px}
+  table.cmp th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:6px 10px;border-bottom:1.5px solid var(--grid)}
+  table.cmp td{padding:8px 10px;border-bottom:1px solid var(--grid);color:var(--body);vertical-align:top}
+  table.cmp td:first-child{font-weight:650;color:var(--ink);width:210px}
+  table.cmp tr.ours td{background:var(--gen-bg)}
+  table.cmp tr.ours td:first-child{color:var(--gen)}
+</style></head><body><div class="canvas">
+<div class="fig-title">Fig. 4 · Violation attribution and bounded repair</div>
+<div class="fig-sub">Illustrative example. A candidate plan drains the thermal storage tank below its 20 % floor at about 17:00. The cause is the heavy discharge scheduled at 13:00–15:00, so only those actions change, and only 13:00–24:00 is simulated again.</div>
+
+<div class="panel">
+  <div class="ph">A · One candidate plan before and after repair <span>(schematic values)</span></div>
+  <svg class="chart" id="chart" width="816" height="392" viewBox="0 0 816 392"></svg>
+</div>
+
+<div class="panel">
+  <div class="ph">B · The four steps applied to that plan</div>
+  <div class="steps" id="steps">
+    <div class="card t-gen" id="k1"><div class="hrow"><span class="num">1</span><h4>Detect</h4></div><p>Find the earliest violation and the constraint it breaks.</p><div class="mono">g(t*) = 20% − SOC(t*)<br>g &gt; 0 at t* = 17:00</div></div>
+    <div class="card t-gen" id="k2"><div class="hrow"><span class="num">2</span><h4>Attribute</h4></div><p>Score every earlier action by its effect on g(t*), through the twin.</p><div class="mono">a(s) = |∂g(t*)/∂u(s)|<br>for every s ≤ t*<br>R = smallest set with<br>share ρ of total a(s)</div></div>
+    <div class="card t-gen" id="k3"><div class="hrow"><span class="num">3</span><h4>Repair</h4></div><p>Change only the actions in R, by the smallest amount that restores feasibility.</p><div class="mono">min ‖u_R − u⁰_R‖²<br>s.t. g ≤ 0 for all t<br>and ‖Δu‖ ≤ δ</div></div>
+    <div class="card t-gen" id="k4"><div class="hrow"><span class="num">4</span><h4>Re-simulate</h4></div><p>Run the twin again from the first changed step; earlier states come from cache.</p><div class="mono">start: min R = 13:00<br>00:00–13:00 reused</div></div>
+  </div>
+</div>
+
+<div class="panel" style="margin-top:22px">
+  <div class="ph">C · Why it costs less than the alternatives</div>
+  <table class="cmp">
+    <tr><th>Approach</th><th>What changes</th><th>What is simulated again</th></tr>
+    <tr><td>Reject and regenerate</td><td>A whole new plan; good parts of the old one are lost</td><td>All steps of every new candidate</td></tr>
+    <tr><td>Global safety projection</td><td>Any action anywhere in the horizon may move</td><td>All steps of the projected plan</td></tr>
+    <tr class="ours"><td>Attributed bounded repair</td><td>Only the actions in R, each within ±δ</td><td>Only the suffix after the first changed step</td></tr>
+  </table>
+</div>
+</div>
+<script src="kit.js"></script>
+<script>
+const NS = 'http://www.w3.org/2000/svg', svg = document.getElementById('chart');
+const E = (n, a, txt) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (txt !== undefined) e.textContent = txt; svg.appendChild(e); return e; };
+const X = h => 64 + h * 30, Y = soc => 196 - soc * 1.5;           // top plot: SOC 0..100 %
+const UB = 352, UY = v => UB - v * 9;                               // bottom strip: discharge 0..9
+const GEN = '#6d28d9', OK = '#047857', BAD = '#be123c', ATT = '#b45309', AX = '#475569', GRID = '#e2e8f0', INK = '#0f172a', MUT = '#64748b';
+// zones: cached prefix and re-simulated suffix
+E('rect', {x: X(0), y: 26, width: X(13) - X(0), height: UB - 26, fill: '#f1f5f9'});
+E('rect', {x: X(13), y: 26, width: X(24) - X(13), height: UB - 26, fill: '#f5f3ff'});
+E('text', {x: (X(0) + X(13)) / 2, y: 18, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 650, fill: MUT}, 'cached prefix: not simulated again');
+E('text', {x: (X(13) + X(24)) / 2, y: 18, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 650, fill: GEN}, 're-simulated suffix: from min R');
+E('line', {x1: X(13), x2: X(13), y1: 24, y2: UB, stroke: GEN, 'stroke-width': 1.5, 'stroke-dasharray': '5 4'});
+// top plot axes
+for (const v of [0, 20, 50, 100]) { E('line', {x1: X(0), x2: X(24), y1: Y(v), y2: Y(v), stroke: GRID}); E('text', {x: X(0) - 8, y: Y(v) + 4, 'text-anchor': 'end', 'font-size': 11.5, fill: MUT}, v + '%'); }
+E('text', {x: 14, y: 110, 'font-size': 12, 'font-weight': 650, fill: AX, transform: 'rotate(-90 14 110)', 'text-anchor': 'middle'}, 'Tank charge');
+// violation band
+E('rect', {x: X(16.4), y: Y(20), width: X(20) - X(16.4), height: Y(0) - Y(20), fill: BAD, 'fill-opacity': 0.1});
+E('line', {x1: X(0), x2: X(24), y1: Y(20), y2: Y(20), stroke: BAD, 'stroke-width': 1.5, 'stroke-dasharray': '6 4'});
+E('text', {x: X(0) + 8, y: Y(20) - 6, 'font-size': 11.5, 'font-weight': 650, fill: BAD}, 'floor 20 %');
+const cand = [[0,60],[2,72],[4,84],[6,90],[8,86],[10,78],[12,70],[13,66],[14,52],[15,38],[16,26],[17,15],[18,13],[19,16],[20,20],[21,24],[22,30],[23,40],[24,50]];
+const rep  = [[13,66],[14,60],[15,54],[16,45],[17,36],[18,30],[19,28],[20,29],[21,32],[22,37],[23,44],[24,53]];
+const line = pts => 'M' + pts.map(([h, v]) => `${X(h)} ${Y(v)}`).join(' L');
+E('path', {d: line(cand), fill: 'none', stroke: GEN, 'stroke-width': 2.4});
+E('path', {d: line(rep), fill: 'none', stroke: OK, 'stroke-width': 2.4});
+E('circle', {cx: X(17), cy: Y(15), r: 5, fill: '#fff', stroke: BAD, 'stroke-width': 2});
+E('text', {x: X(17) + 10, y: Y(15) + 18, 'font-size': 12, 'font-weight': 700, fill: BAD}, 'violation, t* = 17:00');
+E('text', {x: X(8.6), y: Y(86) - 10, 'font-size': 12, 'font-weight': 650, fill: GEN}, 'candidate plan');
+E('text', {x: X(17.6), y: Y(47), 'font-size': 12, 'font-weight': 650, fill: OK}, 'repaired plan');
+// bottom strip: discharge command per hour
+const u0 = [0,0,0,0,0,0,0,2,3,3,3,3,3,8,8,8,4,4,4,4,3,0,0,0];
+const uR = {13: 4.5, 14: 4.5, 15: 4.5};
+const attr = {10: 0.15, 11: 0.2, 12: 0.3, 13: 0.85, 14: 1, 15: 0.9, 16: 0.35};
+E('text', {x: 14, y: 312, 'font-size': 12, 'font-weight': 650, fill: AX, transform: 'rotate(-90 14 312)', 'text-anchor': 'middle'}, 'Discharge');
+E('line', {x1: X(0), x2: X(24), y1: UB, y2: UB, stroke: AX, 'stroke-width': 1.2});
+u0.forEach((v, h) => {
+  if (!v) return;
+  const inR = h in uR;
+  E('rect', {x: X(h) + 4, y: UY(v), width: 22, height: UB - UY(v), rx: 3, fill: inR ? '#fff' : GEN, 'fill-opacity': inR ? 1 : 0.22, stroke: inR ? ATT : GEN, 'stroke-width': inR ? 2 : 1, 'stroke-dasharray': inR ? '4 3' : ''});
+  if (inR) E('rect', {x: X(h) + 4, y: UY(uR[h]), width: 22, height: UB - UY(uR[h]), rx: 3, fill: OK, 'fill-opacity': 0.35, stroke: OK, 'stroke-width': 1.5});
+});
+for (const h in attr) E('circle', {cx: X(+h) + 15, cy: 236, r: 3 + 7 * attr[h], fill: ATT, 'fill-opacity': 0.25 + 0.6 * attr[h]});
+E('text', {x: X(9.7), y: 240, 'text-anchor': 'end', 'font-size': 11.5, 'font-weight': 650, fill: ATT}, 'attribution a(s)');
+E('rect', {x: X(13) + 1, y: 252, width: X(16) - X(13) - 2, height: UB - 252 + 1, rx: 6, fill: 'none', stroke: ATT, 'stroke-width': 1.6});
+E('text', {x: X(16) + 8, y: 266, 'font-size': 12, 'font-weight': 700, fill: ATT}, 'repair set R = 13:00–15:00');
+E('text', {x: X(16) + 8, y: 282, 'font-size': 11.5, fill: MUT}, 'dashed: original, green: repaired');
+// time axis
+for (let h = 0; h <= 24; h += 3) E('text', {x: X(h), y: UB + 18, 'text-anchor': 'middle', 'font-size': 11.5, fill: MUT}, String(h).padStart(2, '0') + ':00');
+E('text', {x: X(24), y: UB + 34, 'text-anchor': 'end', 'font-size': 11.5, fill: MUT}, '24 h horizon, 96 steps of 15 min (hourly bars shown)');
+Kit.init();
+Kit.wire('k1:right','k2:left',{color:'gen'}); Kit.wire('k2:right','k3:left',{color:'gen'}); Kit.wire('k3:right','k4:left',{color:'gen'});
+Kit.done();
+</script></body></html>

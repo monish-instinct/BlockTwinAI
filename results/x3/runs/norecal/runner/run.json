@@ -1,0 +1,95 @@
+{
+ "controller": "VeriTwinPlanner",
+ "controller_config": {
+  "class": "VeriTwinPlanner",
+  "n": 8,
+  "repair_mode": "qp",
+  "repair_kwargs": {},
+  "max_repairs": 4,
+  "include_safe": true,
+  "objective": "cost",
+  "co2_weight": 0.0,
+  "model_path": "/Users/instinct/Documents/Patent/models/gen_v1.pt",
+  "safe_controller": "RuleBasedController",
+  "seed": 3
+ },
+ "days": [
+  "2025-04-07",
+  "2025-04-08",
+  "2025-04-09",
+  "2025-04-10",
+  "2025-04-11",
+  "2025-04-12",
+  "2025-04-13",
+  "2025-04-14",
+  "2025-04-15",
+  "2025-04-16",
+  "2025-04-17",
+  "2025-04-18",
+  "2025-04-19",
+  "2025-04-20"
+ ],
+ "seed": 3,
+ "ledger": false,
+ "ledger_backend": null,
+ "ledger_url": null,
+ "replan_every": 16,
+ "drift_replan": true,
+ "recalibrate": false,
+ "drift_cooldown": 4,
+ "on_pending": "operator",
+ "monitor_m_steps": 3,
+ "validation_window": 24,
+ "planner_information": "forecast frame only (planner_view)",
+ "experiment": "x3",
+ "arm": "norecal",
+ "timings": {
+  "authorise": {
+   "count": 92,
+   "total_s": 7.954781295033172,
+   "mean_s": 0.08646501407644752,
+   "max_s": 0.6002029580122326
+  },
+  "dispatch": {
+   "count": 1344,
+   "total_s": 0.1193595371732954,
+   "mean_s": 8.880917944441622e-05,
+   "max_s": 0.01797958300448954
+  },
+  "estimate": {
+   "count": 1358,
+   "total_s": 2.1943231351760915,
+   "mean_s": 0.0016158491422504355,
+   "max_s": 0.14899754199723247
+  },
+  "monitor": {
+   "count": 1344,
+   "total_s": 3.083822264932678,
+   "mean_s": 0.002294510613789195,
+   "max_s": 0.9038563749927562
+  },
+  "plan": {
+   "count": 92,
+   "total_s": 861.1533894190652,
+   "mean_s": 9.360362928468101,
+   "max_s": 24.615418042012607
+  },
+  "plant_step": {
+   "count": 1344,
+   "total_s": 39.10421048011631,
+   "mean_s": 0.02909539470246749,
+   "max_s": 0.4567271669948241
+  },
+  "validate": {
+   "count": 1358,
+   "total_s": 444.5562066592829,
+   "mean_s": 0.32736097692141597,
+   "max_s": 5.286038292004378
+  }
+ },
+ "gate_stats": null,
+ "twin_versions": [
+  "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491"
+ ],
+ "run_wall_s": 1378.0762546670012
+}

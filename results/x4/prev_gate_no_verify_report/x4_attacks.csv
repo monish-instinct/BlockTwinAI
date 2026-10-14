@@ -1,0 +1,14 @@
+attack,trials,detected,detection_rate,ci95_lo,ci95_hi,gate_refused,plant_on_safe_schedule,alarm_raised,reason_codes,expected_reason,reason_as_expected,trials_honest_loaded,detected_honest_loaded
+tampered_setpoint,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""step_proof_invalid"": 30}",step_proof_invalid,30,30,30
+wrong_root,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""root_mismatch"": 30}",root_mismatch,30,30,30
+replayed_closed_plan,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""replayed_closed_plan"": 30}",replayed_closed_plan,30,30,30
+revoked_plan,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""revoked"": 30}",revoked,30,30,30
+revoked_mid_execution,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""revoked"": 30}",revoked,30,30,30
+expired_window,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""expired_window"": 30}",expired_window,30,30,30
+swapped_model_hash,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""model_hash_mismatch"": 30}",model_hash_mismatch,30,30,30
+forged_report,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""report_hash_mismatch"": 30}",report_hash_mismatch,30,30,30
+infeasible_report,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""report_infeasible"": 30}",report_infeasible,30,30,30
+wrong_signer,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""wrong_signer"": 30}",wrong_signer,30,30,30
+out_of_bounds_lying_report,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""setpoint_out_of_bounds"": 30}",setpoint_out_of_bounds,30,30,30
+stale_revision_replay,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""superseded_plan"": 30}",superseded_plan,30,30,30
+other_day_replay,30,30,1.0,0.886486605238548,1.0,30,30,30,"{""superseded_plan"": 12, ""wrong_day"": 18}",wrong_day|superseded_plan,30,30,30

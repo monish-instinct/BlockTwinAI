@@ -1,0 +1,36 @@
+{
+ "contracts": {
+  "DecisionRegistry": {
+   "bytecode_bytes": 9512,
+   "bytecode_sha256": "45e5a180da8b56290a935cf8a10b9901fb3a385ab49174d40d193d40ed3c3d0f",
+   "deployed_bytes": 8366
+  },
+  "EvidenceRegistry": {
+   "bytecode_bytes": 3755,
+   "bytecode_sha256": "2e7285811d48793a673fcfd5a31daea1638036ca10173cca9b2434cd3ca55e49",
+   "deployed_bytes": 3581
+  }
+ },
+ "fingerprint": "0942b82bf13190637011896e3e98abf9f15af04e86da7cfb1b2c611f9c69686a",
+ "openzeppelin_version": "5.6.1",
+ "settings": {
+  "evmVersion": "cancun",
+  "optimizer": {
+   "enabled": true,
+   "runs": 200
+  },
+  "outputSelection": {
+   "*": {
+    "*": [
+     "abi",
+     "evm.bytecode.object",
+     "evm.deployedBytecode.object"
+    ]
+   }
+  },
+  "remappings": [
+   "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/"
+  ]
+ },
+ "solc_version": "0.8.28"
+}

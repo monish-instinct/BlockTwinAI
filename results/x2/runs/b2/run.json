@@ -1,0 +1,19 @@
+{
+  "method": "b2",
+  "label": "B2 MILP, perfect information (upper bound)",
+  "start_date": "2025-04-01",
+  "days": 30,
+  "seed": 0,
+  "plant_seed": "seed + day index",
+  "replan_every": 16,
+  "weather": "openmeteo 2025 (cached)",
+  "plant": "PythonPlant",
+  "inventory_cop": 3.9487179487179485,
+  "params": "params/twin_params_v1.json",
+  "status": "done",
+  "controller_config": {
+    "class": "MilpPlanner"
+  },
+  "milp_time_limit_s": 20.0,
+  "wall_s": 4047.5008844580007
+}

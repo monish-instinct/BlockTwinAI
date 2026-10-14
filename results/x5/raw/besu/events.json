@@ -1,0 +1,8786 @@
+[
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "authorise",
+    "t": 0,
+    "wall_s": 0.21620791700843256,
+    "n_step_leaves": 96,
+    "package_bytes": 71783,
+    "plan_build_s": 0.017640624995692633,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "commit",
+    "t": 0,
+    "wall_s": 4.755732458012062,
+    "gas": 241784,
+    "calldata_bytes": 388,
+    "send_s": 2.3207549159997143
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "gate_load",
+    "t": 0,
+    "wall_s": 2.9261442089919,
+    "check_s": 0.5110485829936806,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 1,
+    "gas": 37233,
+    "check_parse_s": 0.04094895800517406,
+    "check_chain_status_s": 0.2216077079938259,
+    "check_signer_s": 0.09965550000197254,
+    "check_proofs_s": 0.14748887499445118,
+    "check_report_s": 0.0013475419982569292
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 0,
+    "wall_s": 0.3929682500020135,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 0,
+    "wall_s": 0.011305457999696955
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 1,
+    "wall_s": 0.25145737499406096,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 1,
+    "wall_s": 0.0001522919919807464
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 2,
+    "wall_s": 0.040383291998296045,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 2,
+    "wall_s": 0.00013683400175068527
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 3,
+    "wall_s": 0.06469637500413228,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 3,
+    "wall_s": 0.0004167090082773939
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 3,
+    "hour": 0,
+    "wall_s": 0.9806126250041416,
+    "n_txs": 1,
+    "chain_latency_s": 0.9698135419894243,
+    "gas": 102234,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 4,
+    "wall_s": 0.019814333005342633,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 4,
+    "wall_s": 0.0004922500083921477
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 5,
+    "wall_s": 0.04856645800464321,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 5,
+    "wall_s": 0.00013170900638215244
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 6,
+    "wall_s": 0.10858366699540056,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 6,
+    "wall_s": 0.00012916699051856995
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 7,
+    "wall_s": 0.03335075000359211,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 7,
+    "wall_s": 0.00015833400539122522
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 7,
+    "hour": 1,
+    "wall_s": 1.887305500000366,
+    "n_txs": 1,
+    "chain_latency_s": 1.8634459169988986,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 8,
+    "wall_s": 0.1511304160085274,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 8,
+    "wall_s": 0.0019662089907797053
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 9,
+    "wall_s": 0.0809202089876635,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 9,
+    "wall_s": 0.00015366700245067477
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 10,
+    "wall_s": 0.028493332996731624,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 10,
+    "wall_s": 0.00012558299931697547
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 11,
+    "wall_s": 0.07103474999894388,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 11,
+    "wall_s": 0.00013349999790079892
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 11,
+    "hour": 2,
+    "wall_s": 1.908157708006911,
+    "n_txs": 1,
+    "chain_latency_s": 1.8885604579991195,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 12,
+    "wall_s": 0.18133087499882095,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 12,
+    "wall_s": 0.0006960829923627898
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 13,
+    "wall_s": 0.0780048330052523,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 13,
+    "wall_s": 0.00029191700741648674
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 14,
+    "wall_s": 0.7809291659941664,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 14,
+    "wall_s": 0.00980412500211969
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 15,
+    "wall_s": 0.4780709159967955,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 15,
+    "wall_s": 0.015320040998631157
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 15,
+    "hour": 3,
+    "wall_s": 1.8801115840033162,
+    "n_txs": 1,
+    "chain_latency_s": 1.8476923749985872,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "authorise",
+    "t": 16,
+    "wall_s": 0.06728012500389013,
+    "n_step_leaves": 80,
+    "package_bytes": 60609,
+    "plan_build_s": 0.13888524999492802,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "commit",
+    "t": 16,
+    "wall_s": 1.8517855420068372,
+    "gas": 224672,
+    "calldata_bytes": 388,
+    "send_s": 0.1736079999973299
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "gate_load",
+    "t": 16,
+    "wall_s": 6.115619290998438,
+    "check_s": 1.1096081669966225,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.02961391699500382,
+    "check_chain_status_s": 0.3038048750022426,
+    "check_signer_s": 0.15344420800101943,
+    "check_proofs_s": 0.6151539999991655,
+    "check_report_s": 0.007591166999191046
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 16,
+    "wall_s": 0.048757667012978345,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 16,
+    "wall_s": 0.0004477079928619787
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 17,
+    "wall_s": 0.07493179199809674,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 17,
+    "wall_s": 0.00013445800868794322
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 18,
+    "wall_s": 0.06949920899933204,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 18,
+    "wall_s": 0.00018350000027567148
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 19,
+    "wall_s": 0.12156920800043736,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 19,
+    "wall_s": 0.00031345900788437575
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 19,
+    "hour": 4,
+    "wall_s": 1.5242121250048513,
+    "n_txs": 1,
+    "chain_latency_s": 1.5077260419930099,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 20,
+    "wall_s": 0.17315887499717064,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 20,
+    "wall_s": 0.0011839999933727086
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 21,
+    "wall_s": 0.044032709003658965,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 21,
+    "wall_s": 0.004526624994468875
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 22,
+    "wall_s": 0.1387099169951398,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 22,
+    "wall_s": 0.0002877919905586168
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 23,
+    "wall_s": 0.16609724999580067,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 23,
+    "wall_s": 0.005561750003835186
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 23,
+    "hour": 5,
+    "wall_s": 1.2993685419933172,
+    "n_txs": 1,
+    "chain_latency_s": 1.2882059999974445,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 24,
+    "wall_s": 0.08324049999646377,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 24,
+    "wall_s": 0.0037625420081894845
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 25,
+    "wall_s": 0.2076565840106923,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 25,
+    "wall_s": 0.00016691700147930533
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 26,
+    "wall_s": 0.06549675000132993,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 26,
+    "wall_s": 0.0001965830015251413
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 27,
+    "wall_s": 0.3787286249862518,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 27,
+    "wall_s": 0.0005932920030318201
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 27,
+    "hour": 6,
+    "wall_s": 2.343510625010822,
+    "n_txs": 1,
+    "chain_latency_s": 2.32162058299582,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 28,
+    "wall_s": 0.14857608299644198,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 28,
+    "wall_s": 0.0002784999960567802
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 29,
+    "wall_s": 0.04759324999758974,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 29,
+    "wall_s": 0.0016179579979507253
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 30,
+    "wall_s": 0.8065629589982564,
+    "source": "safe"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 30,
+    "wall_s": 0.0013526250113500282
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 31,
+    "wall_s": 2.479099202901125e-05,
+    "source": "safe"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 31,
+    "wall_s": 0.0001579590025357902
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 31,
+    "hour": 7,
+    "wall_s": 1.401441750000231,
+    "n_txs": 1,
+    "chain_latency_s": 1.3602211249963148,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "authorise",
+    "t": 32,
+    "wall_s": 0.3062358329916606,
+    "n_step_leaves": 64,
+    "package_bytes": 47084,
+    "plan_build_s": 0.7433965420059394,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "commit",
+    "t": 32,
+    "wall_s": 0.880988791002892,
+    "gas": 224648,
+    "calldata_bytes": 388,
+    "send_s": 0.3475791660021059
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "gate_load",
+    "t": 32,
+    "wall_s": 2.0220911250071367,
+    "check_s": 0.3576647099980619,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 1,
+    "gas": 37221,
+    "check_parse_s": 0.016728542002965696,
+    "check_chain_status_s": 0.16711708399816416,
+    "check_signer_s": 0.09164533299917821,
+    "check_proofs_s": 0.07718129199929535,
+    "check_report_s": 0.00499245899845846
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 32,
+    "wall_s": 0.033115415993961506,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 32,
+    "wall_s": 0.0006207910046214238
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 33,
+    "wall_s": 0.04382150000310503,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 33,
+    "wall_s": 0.0002851249882951379
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 34,
+    "wall_s": 0.02533624999341555,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 34,
+    "wall_s": 0.00013354099064599723
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 35,
+    "wall_s": 0.02646366599947214,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 35,
+    "wall_s": 0.00012224999954923987
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 35,
+    "hour": 8,
+    "wall_s": 1.8213795829942683,
+    "n_txs": 1,
+    "chain_latency_s": 1.8136422500101617,
+    "gas": 102234,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 36,
+    "wall_s": 0.04889962500601541,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 36,
+    "wall_s": 0.010613083999487571
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 37,
+    "wall_s": 0.7782684580015484,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 37,
+    "wall_s": 0.0007760000007692724
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 38,
+    "wall_s": 0.3376750000024913,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 38,
+    "wall_s": 0.000629292000667192
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 39,
+    "wall_s": 0.03650829200341832,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 39,
+    "wall_s": 0.00012904198956675828
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 39,
+    "hour": 9,
+    "wall_s": 2.4733642499923008,
+    "n_txs": 1,
+    "chain_latency_s": 2.4662460000108695,
+    "gas": 85122,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 40,
+    "wall_s": 0.04559208299906459,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 40,
+    "wall_s": 0.0018199159967480227
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 41,
+    "wall_s": 0.04134579098899849,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 41,
+    "wall_s": 0.0003697079955600202
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 42,
+    "wall_s": 0.08404804198653437,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 42,
+    "wall_s": 0.00015204100054688752
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 43,
+    "wall_s": 0.05016066700045485,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 43,
+    "wall_s": 0.00012916700507048517
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 43,
+    "hour": 10,
+    "wall_s": 1.827392500010319,
+    "n_txs": 1,
+    "chain_latency_s": 1.8043203330016695,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 44,
+    "wall_s": 0.03464858299412299,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 44,
+    "wall_s": 0.0014776670141145587
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 45,
+    "wall_s": 0.031121291001909412,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 45,
+    "wall_s": 0.0005457500083139166
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 46,
+    "wall_s": 0.06440183300583158,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 46,
+    "wall_s": 0.00012233400775585324
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 47,
+    "wall_s": 0.018276666989549994,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 47,
+    "wall_s": 0.00017012500029522926
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 47,
+    "hour": 11,
+    "wall_s": 1.9889428339956794,
+    "n_txs": 1,
+    "chain_latency_s": 1.9758479590091156,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "authorise",
+    "t": 48,
+    "wall_s": 0.1498297500074841,
+    "n_step_leaves": 48,
+    "package_bytes": 35684,
+    "plan_build_s": 0.101557292000507,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "commit",
+    "t": 48,
+    "wall_s": 1.4763321670034202,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.5042055420053657
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "gate_load",
+    "t": 48,
+    "wall_s": 3.958503957997891,
+    "check_s": 0.2871403330063913,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74586,
+    "check_parse_s": 0.012913416008814238,
+    "check_chain_status_s": 0.08776837500045076,
+    "check_signer_s": 0.0566372089961078,
+    "check_proofs_s": 0.12931029200262856,
+    "check_report_s": 0.0005110409983899444
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 48,
+    "wall_s": 0.03825774999859277,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 48,
+    "wall_s": 0.000596166995819658
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 49,
+    "wall_s": 0.025300791996414773,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 49,
+    "wall_s": 0.00020416600455064327
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 50,
+    "wall_s": 0.01750408399675507,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 50,
+    "wall_s": 0.0001686670002527535
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 51,
+    "wall_s": 0.071732875003363,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 51,
+    "wall_s": 0.0023537499946542084
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 51,
+    "hour": 12,
+    "wall_s": 1.8948680840112502,
+    "n_txs": 1,
+    "chain_latency_s": 1.8834526670107152,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 52,
+    "wall_s": 0.05693925000377931,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 52,
+    "wall_s": 0.003357749999850057
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 53,
+    "wall_s": 0.0677170420094626,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 53,
+    "wall_s": 0.0001408749958500266
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 54,
+    "wall_s": 0.033529500011354685,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 54,
+    "wall_s": 0.0003911250096280128
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 55,
+    "wall_s": 0.05534616699151229,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 55,
+    "wall_s": 0.0008952079951995984
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 55,
+    "hour": 13,
+    "wall_s": 1.4862298750085756,
+    "n_txs": 1,
+    "chain_latency_s": 1.4562186249968363,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 56,
+    "wall_s": 0.07892920900485478,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 56,
+    "wall_s": 0.00040087499655783176
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 57,
+    "wall_s": 0.07277162499667611,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 57,
+    "wall_s": 0.0001381659967591986
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 58,
+    "wall_s": 0.08104429100058042,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 58,
+    "wall_s": 0.00013337499694898725
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 59,
+    "wall_s": 0.17706991599698085,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 59,
+    "wall_s": 0.0008899160020519048
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 59,
+    "hour": 14,
+    "wall_s": 1.914871332992334,
+    "n_txs": 1,
+    "chain_latency_s": 1.8866461249999702,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 60,
+    "wall_s": 0.16276358399773017,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 60,
+    "wall_s": 0.005121750000398606
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 61,
+    "wall_s": 0.06868220900651067,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 61,
+    "wall_s": 0.00024608400417491794
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 62,
+    "wall_s": 0.05171066698676441,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 62,
+    "wall_s": 0.00025520799681544304
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 63,
+    "wall_s": 0.04707720900478307,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 63,
+    "wall_s": 0.0002450829924782738
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 63,
+    "hour": 15,
+    "wall_s": 1.2388370419939747,
+    "n_txs": 1,
+    "chain_latency_s": 1.2297687089885585,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "authorise",
+    "t": 64,
+    "wall_s": 0.051936250005383044,
+    "n_step_leaves": 32,
+    "package_bytes": 24261,
+    "plan_build_s": 0.06845541700022295,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "commit",
+    "t": 64,
+    "wall_s": 2.1238916250003967,
+    "gas": 224672,
+    "calldata_bytes": 388,
+    "send_s": 0.10110050000366755
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "gate_load",
+    "t": 64,
+    "wall_s": 3.7694664999871748,
+    "check_s": 0.22999704196990933,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.007920582997030579,
+    "check_chain_status_s": 0.11327558399352711,
+    "check_signer_s": 0.03624883299926296,
+    "check_proofs_s": 0.07157995799207129,
+    "check_report_s": 0.0009720839880174026
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 64,
+    "wall_s": 0.0588372500060359,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 64,
+    "wall_s": 0.0022099170018918812
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 65,
+    "wall_s": 0.024458125000819564,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 65,
+    "wall_s": 0.00014154099335428327
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 66,
+    "wall_s": 0.025058375002117828,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 66,
+    "wall_s": 0.00013258299441076815
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 67,
+    "wall_s": 0.040421625002636574,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 67,
+    "wall_s": 0.00018079200526699424
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 67,
+    "hour": 16,
+    "wall_s": 1.8329067910090089,
+    "n_txs": 1,
+    "chain_latency_s": 1.8024212500022259,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 68,
+    "wall_s": 0.1231436669913819,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 68,
+    "wall_s": 0.003548915992723778
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 69,
+    "wall_s": 0.05951949999143835,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 69,
+    "wall_s": 0.00012837500253226608
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 70,
+    "wall_s": 0.03520287500577979,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 70,
+    "wall_s": 0.00015125000209081918
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 71,
+    "wall_s": 0.048179833000176586,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 71,
+    "wall_s": 0.00016345900075975806
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 71,
+    "hour": 17,
+    "wall_s": 1.659854165991419,
+    "n_txs": 1,
+    "chain_latency_s": 1.65361758400104,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 72,
+    "wall_s": 0.14019979200384114,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 72,
+    "wall_s": 0.002642207997268997
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 73,
+    "wall_s": 0.027730458008591086,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 73,
+    "wall_s": 0.0001486670080339536
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 74,
+    "wall_s": 0.02440645899332594,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 74,
+    "wall_s": 0.00011162500595673919
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 75,
+    "wall_s": 0.020167458002106287,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 75,
+    "wall_s": 0.00011204199108760804
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 75,
+    "hour": 18,
+    "wall_s": 1.686701583006652,
+    "n_txs": 1,
+    "chain_latency_s": 1.6834045829891693,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 76,
+    "wall_s": 0.027980665996437892,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 76,
+    "wall_s": 0.0004943750100210309
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 77,
+    "wall_s": 0.022591667002416216,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 77,
+    "wall_s": 0.00017120799748227
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 78,
+    "wall_s": 0.03871183400042355,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 78,
+    "wall_s": 0.00018487499619368464
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 79,
+    "wall_s": 0.024687165991053917,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 79,
+    "wall_s": 0.00017304100038018078
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 79,
+    "hour": 19,
+    "wall_s": 1.691199458000483,
+    "n_txs": 1,
+    "chain_latency_s": 1.6774011249945033,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "authorise",
+    "t": 80,
+    "wall_s": 0.03932512499159202,
+    "n_step_leaves": 16,
+    "package_bytes": 14027,
+    "plan_build_s": 0.05220770799496677,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "commit",
+    "t": 80,
+    "wall_s": 2.2748056659911526,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.08178545799455605
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "gate_load",
+    "t": 80,
+    "wall_s": 3.832939375002752,
+    "check_s": 0.35651470901211724,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.007352166998316534,
+    "check_chain_status_s": 0.08259983400057536,
+    "check_signer_s": 0.08243983300053515,
+    "check_proofs_s": 0.18280312500428408,
+    "check_report_s": 0.0013197500084061176
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 80,
+    "wall_s": 0.09807733300840482,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 80,
+    "wall_s": 0.0020040829986101016
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 81,
+    "wall_s": 0.020014249996165745,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 81,
+    "wall_s": 0.0001290829968638718
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 82,
+    "wall_s": 0.016263915997114964,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 82,
+    "wall_s": 0.00013116700574755669
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 83,
+    "wall_s": 0.02764391599339433,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 83,
+    "wall_s": 0.00011983299918938428
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 83,
+    "hour": 20,
+    "wall_s": 1.4777794999972684,
+    "n_txs": 1,
+    "chain_latency_s": 1.4650687910034321,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 84,
+    "wall_s": 0.08060462500725407,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 84,
+    "wall_s": 0.0025194589979946613
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 85,
+    "wall_s": 0.03445049999572802,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 85,
+    "wall_s": 0.002167041995562613
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 86,
+    "wall_s": 0.07605512499867473,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 86,
+    "wall_s": 0.00014308400568552315
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 87,
+    "wall_s": 0.04764225000690203,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 87,
+    "wall_s": 0.00015083298785611987
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 87,
+    "hour": 21,
+    "wall_s": 1.8630682499933755,
+    "n_txs": 1,
+    "chain_latency_s": 1.8482458749931538,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 88,
+    "wall_s": 0.025689957998110913,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 88,
+    "wall_s": 0.0006076669960748404
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 89,
+    "wall_s": 0.021527667006012052,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 89,
+    "wall_s": 0.00012820799020119011
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 90,
+    "wall_s": 0.10158379199856427,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 90,
+    "wall_s": 0.00018545800412539393
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 91,
+    "wall_s": 0.1685652080050204,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 91,
+    "wall_s": 0.00016608300211373717
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 91,
+    "hour": 22,
+    "wall_s": 1.454480499989586,
+    "n_txs": 1,
+    "chain_latency_s": 1.448210000002291,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 92,
+    "wall_s": 0.09433808299945667,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 92,
+    "wall_s": 0.0005133749946253374
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 93,
+    "wall_s": 0.027942417000303976,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 93,
+    "wall_s": 0.0002539999986765906
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 94,
+    "wall_s": 0.01879179100797046,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 94,
+    "wall_s": 0.0001540829980513081
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "dispatch",
+    "t": 95,
+    "wall_s": 0.12101616599829867,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "monitor_record",
+    "t": 95,
+    "wall_s": 0.0003995000006398186
+  },
+  {
+    "backend": "http",
+    "day": 0,
+    "date": "2025-05-01",
+    "kind": "attest",
+    "t": 95,
+    "hour": 23,
+    "wall_s": 1.8300365420000162,
+    "n_txs": 1,
+    "chain_latency_s": 1.8161897910031257,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "authorise",
+    "t": 0,
+    "wall_s": 0.26070804201299325,
+    "n_step_leaves": 96,
+    "package_bytes": 71782,
+    "plan_build_s": 0.059502958989469334,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "commit",
+    "t": 0,
+    "wall_s": 1.2611086659890134,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.5896732909895945
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "gate_load",
+    "t": 0,
+    "wall_s": 3.8098710000049323,
+    "check_s": 1.2186906669958262,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 1,
+    "gas": 37233,
+    "check_parse_s": 0.023872332996688783,
+    "check_chain_status_s": 0.2907960419979645,
+    "check_signer_s": 0.5582403750013327,
+    "check_proofs_s": 0.34420433299965225,
+    "check_report_s": 0.001577584000187926
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 0,
+    "wall_s": 0.026629500003764406,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 0,
+    "wall_s": 0.001038749993313104
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 1,
+    "wall_s": 0.03126708399213385,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 1,
+    "wall_s": 0.00013912499707657844
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 2,
+    "wall_s": 0.030632332985987887,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 2,
+    "wall_s": 0.00021366699365898967
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 3,
+    "wall_s": 0.15492162499867845,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 3,
+    "wall_s": 0.00018037499103229493
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 3,
+    "hour": 0,
+    "wall_s": 1.639336958003696,
+    "n_txs": 1,
+    "chain_latency_s": 1.6339340840058867,
+    "gas": 102234,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 4,
+    "wall_s": 0.08523045798938256,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 4,
+    "wall_s": 0.0019764159951591864
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 5,
+    "wall_s": 0.10060820801299997,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 5,
+    "wall_s": 0.00012974999845027924
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 6,
+    "wall_s": 0.06553858300321735,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 6,
+    "wall_s": 0.00013512499572243541
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 7,
+    "wall_s": 0.16144116700161248,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 7,
+    "wall_s": 0.0011495000071590766
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 7,
+    "hour": 1,
+    "wall_s": 1.574847416006378,
+    "n_txs": 1,
+    "chain_latency_s": 1.5614784999925178,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 8,
+    "wall_s": 0.0325736670056358,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 8,
+    "wall_s": 0.010123917003511451
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 9,
+    "wall_s": 0.0365537920006318,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 9,
+    "wall_s": 0.0006052920070942491
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 10,
+    "wall_s": 0.17256562499096617,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 10,
+    "wall_s": 0.00013795901031699032
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 11,
+    "wall_s": 0.053943958002491854,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 11,
+    "wall_s": 0.00015741700190119445
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 11,
+    "hour": 2,
+    "wall_s": 1.8401233329932438,
+    "n_txs": 1,
+    "chain_latency_s": 1.820175000000745,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 12,
+    "wall_s": 0.045451041994965635,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 12,
+    "wall_s": 0.00038462500378955156
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 13,
+    "wall_s": 0.07551537500694394,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 13,
+    "wall_s": 0.0005994590028421953
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 14,
+    "wall_s": 0.024931207997724414,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 14,
+    "wall_s": 0.00022245799482334405
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 15,
+    "wall_s": 0.027534667009604163,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 15,
+    "wall_s": 0.00019674999930430204
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 15,
+    "hour": 3,
+    "wall_s": 1.4927350420039147,
+    "n_txs": 1,
+    "chain_latency_s": 1.4840241249912651,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "authorise",
+    "t": 16,
+    "wall_s": 0.14577683300012723,
+    "n_step_leaves": 80,
+    "package_bytes": 60602,
+    "plan_build_s": 0.0890335000003688,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "commit",
+    "t": 16,
+    "wall_s": 1.6888917089963797,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.12250050000147894
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "gate_load",
+    "t": 16,
+    "wall_s": 3.9457995839911746,
+    "check_s": 0.2416930829785997,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.019617457990534604,
+    "check_chain_status_s": 0.0710607499931939,
+    "check_signer_s": 0.04238783399341628,
+    "check_proofs_s": 0.10735745799320284,
+    "check_report_s": 0.0012695830082520843
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 16,
+    "wall_s": 0.06685304200800601,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 16,
+    "wall_s": 0.001118583997595124
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 17,
+    "wall_s": 0.07821712500299327,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 17,
+    "wall_s": 0.00016783300088718534
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 18,
+    "wall_s": 0.03366891699261032,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 18,
+    "wall_s": 0.00014458301302511245
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 19,
+    "wall_s": 0.12222879100590944,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 19,
+    "wall_s": 0.00012495899864006788
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 19,
+    "hour": 4,
+    "wall_s": 1.7043373329943279,
+    "n_txs": 1,
+    "chain_latency_s": 1.7001125829992816,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 20,
+    "wall_s": 0.027291584003251046,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 20,
+    "wall_s": 0.004138792006415315
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 21,
+    "wall_s": 0.019256957995821722,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 21,
+    "wall_s": 0.0001469590060878545
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 22,
+    "wall_s": 0.022813999996287748,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 22,
+    "wall_s": 0.00012795900693163276
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 23,
+    "wall_s": 0.03277525000157766,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 23,
+    "wall_s": 0.00015550000534858555
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 23,
+    "hour": 5,
+    "wall_s": 1.804781583006843,
+    "n_txs": 1,
+    "chain_latency_s": 1.794622083005379,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 24,
+    "wall_s": 0.03630070900544524,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 24,
+    "wall_s": 0.0004654160002246499
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 25,
+    "wall_s": 0.03259841700491961,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 25,
+    "wall_s": 0.00015345799329224974
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 26,
+    "wall_s": 0.01547733400366269,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 26,
+    "wall_s": 0.00018133300181943923
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 27,
+    "wall_s": 0.02263633400434628,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 27,
+    "wall_s": 0.00013758298882748932
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 27,
+    "hour": 6,
+    "wall_s": 1.7595812910003588,
+    "n_txs": 1,
+    "chain_latency_s": 1.7396518750028918,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 28,
+    "wall_s": 0.23144858400337398,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 28,
+    "wall_s": 0.002197290988988243
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 29,
+    "wall_s": 0.13781525001104455,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 29,
+    "wall_s": 0.0011307500099064782
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 30,
+    "wall_s": 0.12965474999509752,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 30,
+    "wall_s": 0.00021824998839292675
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 31,
+    "wall_s": 0.17692416699719615,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 31,
+    "wall_s": 0.006246167002245784
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 31,
+    "hour": 7,
+    "wall_s": 1.379121749996557,
+    "n_txs": 1,
+    "chain_latency_s": 1.3591445419879165,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "authorise",
+    "t": 32,
+    "wall_s": 0.1706075419933768,
+    "n_step_leaves": 64,
+    "package_bytes": 47087,
+    "plan_build_s": 0.11486620800860692,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "commit",
+    "t": 32,
+    "wall_s": 1.6768555000016931,
+    "gas": 224672,
+    "calldata_bytes": 388,
+    "send_s": 0.22901391600316856
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "gate_load",
+    "t": 32,
+    "wall_s": 3.732394207996549,
+    "check_s": 0.7177934579958674,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.019688749991473742,
+    "check_chain_status_s": 0.18968654100899585,
+    "check_signer_s": 0.39183904200035613,
+    "check_proofs_s": 0.11361041700001806,
+    "check_report_s": 0.0029687079950235784
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 32,
+    "wall_s": 0.038187500002095476,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 32,
+    "wall_s": 0.0003896669950336218
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 33,
+    "wall_s": 0.02381858399894554,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 33,
+    "wall_s": 0.00014520800323225558
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 34,
+    "wall_s": 0.013993000000482425,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 34,
+    "wall_s": 0.0001249170018127188
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 35,
+    "wall_s": 0.015353750000940636,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 35,
+    "wall_s": 0.0001507909910287708
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 35,
+    "hour": 8,
+    "wall_s": 1.9590814170078374,
+    "n_txs": 1,
+    "chain_latency_s": 1.9561140000005253,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 36,
+    "wall_s": 0.015751625003758818,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 36,
+    "wall_s": 0.00040175000322051346
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 37,
+    "wall_s": 0.013674415997229517,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 37,
+    "wall_s": 0.00017316699086222798
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 38,
+    "wall_s": 0.01751100001274608,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 38,
+    "wall_s": 0.0001392499980283901
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 39,
+    "wall_s": 0.013502792004146613,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 39,
+    "wall_s": 0.00013854198914486915
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 39,
+    "hour": 9,
+    "wall_s": 1.9272660830029054,
+    "n_txs": 1,
+    "chain_latency_s": 1.9195104579994222,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 40,
+    "wall_s": 0.02447483300056774,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 40,
+    "wall_s": 0.00044579200039152056
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 41,
+    "wall_s": 0.031649875003495254,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 41,
+    "wall_s": 0.00014391700096894056
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 42,
+    "wall_s": 0.03098833300464321,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 42,
+    "wall_s": 0.00013137499627191573
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 43,
+    "wall_s": 0.04449045899673365,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 43,
+    "wall_s": 0.0001282500015804544
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 43,
+    "hour": 10,
+    "wall_s": 1.7146765000070445,
+    "n_txs": 1,
+    "chain_latency_s": 1.6402567910117796,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 44,
+    "wall_s": 0.043476207996718585,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 44,
+    "wall_s": 0.0004666250024456531
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 45,
+    "wall_s": 0.05597220899653621,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 45,
+    "wall_s": 0.00015725000412203372
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 46,
+    "wall_s": 0.10442800000600982,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 46,
+    "wall_s": 0.00012799999967683107
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 47,
+    "wall_s": 0.11090970800432842,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 47,
+    "wall_s": 0.0003103339986409992
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 47,
+    "hour": 11,
+    "wall_s": 1.7738200000021607,
+    "n_txs": 1,
+    "chain_latency_s": 1.7654346670024097,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "authorise",
+    "t": 48,
+    "wall_s": 0.07478233300207648,
+    "n_step_leaves": 48,
+    "package_bytes": 35685,
+    "plan_build_s": 0.1035291669977596,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "commit",
+    "t": 48,
+    "wall_s": 1.5744939160067588,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.2279480830038665
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "gate_load",
+    "t": 48,
+    "wall_s": 4.085363584003062,
+    "check_s": 0.2942577090288978,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.029087417002301663,
+    "check_chain_status_s": 0.17075600000680424,
+    "check_signer_s": 0.04225254199991468,
+    "check_proofs_s": 0.04989683300664183,
+    "check_report_s": 0.00226491701323539
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 48,
+    "wall_s": 0.041379792004590854,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 48,
+    "wall_s": 0.0005855000053998083
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 49,
+    "wall_s": 0.044233457985683344,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 49,
+    "wall_s": 0.00021433299116324633
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 50,
+    "wall_s": 0.0815177920012502,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 50,
+    "wall_s": 0.00012399999832268804
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 51,
+    "wall_s": 0.04585479199886322,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 51,
+    "wall_s": 0.0005830839945701882
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 51,
+    "hour": 12,
+    "wall_s": 1.7399857920099748,
+    "n_txs": 1,
+    "chain_latency_s": 1.733694624999771,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 52,
+    "wall_s": 0.0638349999935599,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 52,
+    "wall_s": 0.0003944580093957484
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 53,
+    "wall_s": 0.14669824999873526,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 53,
+    "wall_s": 0.0001365830103168264
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 54,
+    "wall_s": 0.043207041002460755,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 54,
+    "wall_s": 0.00015641699428670108
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 55,
+    "wall_s": 0.02892516700376291,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 55,
+    "wall_s": 0.0005750830023316666
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 55,
+    "hour": 13,
+    "wall_s": 1.5903548749920446,
+    "n_txs": 1,
+    "chain_latency_s": 1.584561334006139,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 56,
+    "wall_s": 0.02037358400411904,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 56,
+    "wall_s": 0.00046229099098127335
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 57,
+    "wall_s": 0.015438542002812028,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 57,
+    "wall_s": 0.00029504200210794806
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 58,
+    "wall_s": 0.029555500004789792,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 58,
+    "wall_s": 0.0002975839888677001
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 59,
+    "wall_s": 0.028980458999285474,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 59,
+    "wall_s": 0.0001709159987512976
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 59,
+    "hour": 14,
+    "wall_s": 1.9266145000001416,
+    "n_txs": 1,
+    "chain_latency_s": 1.9050019169953885,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 60,
+    "wall_s": 0.032306624998454936,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 60,
+    "wall_s": 0.004303624999010935
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 61,
+    "wall_s": 0.03513112499786075,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 61,
+    "wall_s": 0.004492500011110678
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 62,
+    "wall_s": 0.13577529200119898,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 62,
+    "wall_s": 0.00016995800251606852
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 63,
+    "wall_s": 0.19851058399945032,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 63,
+    "wall_s": 0.0023933329939609393
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 63,
+    "hour": 15,
+    "wall_s": 1.3987662500003353,
+    "n_txs": 1,
+    "chain_latency_s": 1.3734451250056736,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "authorise",
+    "t": 64,
+    "wall_s": 0.07549995799490716,
+    "n_step_leaves": 32,
+    "package_bytes": 24275,
+    "plan_build_s": 0.08285395900020376,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "commit",
+    "t": 64,
+    "wall_s": 1.7967290420056088,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.6560624580015428
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "gate_load",
+    "t": 64,
+    "wall_s": 4.138222915993538,
+    "check_s": 0.5641632100159768,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.019454250010312535,
+    "check_chain_status_s": 0.18476137499965262,
+    "check_signer_s": 0.12711070899968036,
+    "check_proofs_s": 0.2318258340092143,
+    "check_report_s": 0.0010110419971169904
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 64,
+    "wall_s": 0.07886645900725853,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 64,
+    "wall_s": 0.002929417008999735
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 65,
+    "wall_s": 0.03586095801438205,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 65,
+    "wall_s": 0.00015720899682492018
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 66,
+    "wall_s": 0.040085959000862204,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 66,
+    "wall_s": 0.00018079100118484348
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 67,
+    "wall_s": 0.06064454199804459,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 67,
+    "wall_s": 0.00014933299098629504
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 67,
+    "hour": 16,
+    "wall_s": 1.6478736249991925,
+    "n_txs": 1,
+    "chain_latency_s": 1.6400124579959083,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 68,
+    "wall_s": 0.11234679199696984,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 68,
+    "wall_s": 0.0027015000086976215
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 69,
+    "wall_s": 0.05367816700891126,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 69,
+    "wall_s": 0.00012454100942704827
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 70,
+    "wall_s": 0.05630737500905525,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 70,
+    "wall_s": 0.0001559169904794544
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 71,
+    "wall_s": 0.11488762499357108,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 71,
+    "wall_s": 0.00021399999968707561
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 71,
+    "hour": 17,
+    "wall_s": 1.225464125003782,
+    "n_txs": 1,
+    "chain_latency_s": 1.2150706249958603,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 72,
+    "wall_s": 0.022550666995812207,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 72,
+    "wall_s": 0.00034933400456793606
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 73,
+    "wall_s": 0.03574779200425837,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 73,
+    "wall_s": 0.0003974999999627471
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 74,
+    "wall_s": 0.02245641700574197,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 74,
+    "wall_s": 0.00011175000690855086
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 75,
+    "wall_s": 0.026196874998277053,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 75,
+    "wall_s": 0.00012495899864006788
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 75,
+    "hour": 18,
+    "wall_s": 2.0777134590025526,
+    "n_txs": 1,
+    "chain_latency_s": 2.0187135000014678,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 76,
+    "wall_s": 0.04204704200674314,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 76,
+    "wall_s": 0.0014970409974921495
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 77,
+    "wall_s": 0.03920166700845584,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 77,
+    "wall_s": 0.00013462499191518873
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 78,
+    "wall_s": 0.182753542001592,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 78,
+    "wall_s": 0.00020237499848008156
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 79,
+    "wall_s": 0.0913273749902146,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 79,
+    "wall_s": 0.0004090409929631278
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 79,
+    "hour": 19,
+    "wall_s": 1.4381458750140155,
+    "n_txs": 1,
+    "chain_latency_s": 1.4233007920120144,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "authorise",
+    "t": 80,
+    "wall_s": 0.24066670800675638,
+    "n_step_leaves": 16,
+    "package_bytes": 13982,
+    "plan_build_s": 0.27717158298764843,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "commit",
+    "t": 80,
+    "wall_s": 2.1395837500022026,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.7671805410063826
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "gate_load",
+    "t": 80,
+    "wall_s": 3.2387423749896698,
+    "check_s": 0.6834857070207363,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.009451457997784019,
+    "check_chain_status_s": 0.23025341601169202,
+    "check_signer_s": 0.3793772920034826,
+    "check_proofs_s": 0.057650750008178875,
+    "check_report_s": 0.006752790999598801
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 80,
+    "wall_s": 0.0898560420027934,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 80,
+    "wall_s": 0.0026714589912444353
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 81,
+    "wall_s": 0.05100362499069888,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 81,
+    "wall_s": 9.912499808706343e-05
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 82,
+    "wall_s": 0.1637324159964919,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 82,
+    "wall_s": 0.0001196670054923743
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 83,
+    "wall_s": 0.038664374995278195,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 83,
+    "wall_s": 0.00015808299940545112
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 83,
+    "hour": 20,
+    "wall_s": 1.5541060410032514,
+    "n_txs": 1,
+    "chain_latency_s": 1.5385270840051817,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 84,
+    "wall_s": 0.035120750006171875,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 84,
+    "wall_s": 0.0008915829967008904
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 85,
+    "wall_s": 0.06488379200163763,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 85,
+    "wall_s": 0.000174457993125543
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 86,
+    "wall_s": 0.06887858299887739,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 86,
+    "wall_s": 0.00010620799730531871
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 87,
+    "wall_s": 0.14686979199177586,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 87,
+    "wall_s": 0.00014920799003448337
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 87,
+    "hour": 21,
+    "wall_s": 1.447383874998195,
+    "n_txs": 1,
+    "chain_latency_s": 1.4345828329969663,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 88,
+    "wall_s": 0.055012374999932945,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 88,
+    "wall_s": 0.0015952079993439838
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 89,
+    "wall_s": 0.05752754199784249,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 89,
+    "wall_s": 9.12910036277026e-05
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 90,
+    "wall_s": 0.028697542002191767,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 90,
+    "wall_s": 0.00010270799975842237
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 91,
+    "wall_s": 0.1178924999985611,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 91,
+    "wall_s": 0.00042833299085032195
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 91,
+    "hour": 22,
+    "wall_s": 2.7921467919950373,
+    "n_txs": 1,
+    "chain_latency_s": 2.784228208998684,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 92,
+    "wall_s": 0.039278791009564884,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 92,
+    "wall_s": 0.00034404199686832726
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 93,
+    "wall_s": 0.02252700000826735,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 93,
+    "wall_s": 0.00013079200289212167
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 94,
+    "wall_s": 0.038435583002865314,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 94,
+    "wall_s": 0.0001568329898873344
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "dispatch",
+    "t": 95,
+    "wall_s": 0.11015187500743195,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "monitor_record",
+    "t": 95,
+    "wall_s": 0.0002519169938750565
+  },
+  {
+    "backend": "http",
+    "day": 1,
+    "date": "2025-05-02",
+    "kind": "attest",
+    "t": 95,
+    "hour": 23,
+    "wall_s": 0.6013776670006337,
+    "n_txs": 1,
+    "chain_latency_s": 0.5883617080107797,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "authorise",
+    "t": 0,
+    "wall_s": 0.11934012499114033,
+    "n_step_leaves": 96,
+    "package_bytes": 71785,
+    "plan_build_s": 0.08610779199807439,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "commit",
+    "t": 0,
+    "wall_s": 1.5041357079899171,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.4621830419928301
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "gate_load",
+    "t": 0,
+    "wall_s": 2.087820750006358,
+    "check_s": 0.54659724899102,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 1,
+    "gas": 37233,
+    "check_parse_s": 0.031015415996080264,
+    "check_chain_status_s": 0.10631266600103118,
+    "check_signer_s": 0.2500576669990551,
+    "check_proofs_s": 0.15599933399062138,
+    "check_report_s": 0.003212166004232131
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 0,
+    "wall_s": 0.026100833987584338,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 0,
+    "wall_s": 0.004691833004471846
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 1,
+    "wall_s": 0.11746883299201727,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 1,
+    "wall_s": 0.00015937499119900167
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 2,
+    "wall_s": 0.07665037500555627,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 2,
+    "wall_s": 0.00012062500172760338
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 3,
+    "wall_s": 0.03787212500174064,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 3,
+    "wall_s": 0.00018533298862166703
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 3,
+    "hour": 0,
+    "wall_s": 1.6095691249938682,
+    "n_txs": 1,
+    "chain_latency_s": 1.6000285829941276,
+    "gas": 102234,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 4,
+    "wall_s": 0.056409459008136764,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 4,
+    "wall_s": 0.015573666998534463
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 5,
+    "wall_s": 0.48163295799167827,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 5,
+    "wall_s": 0.00020799999765586108
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 6,
+    "wall_s": 0.026998791989171878,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 6,
+    "wall_s": 0.0002582080051070079
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 7,
+    "wall_s": 0.16878100000030827,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 7,
+    "wall_s": 0.000299000006634742
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 7,
+    "hour": 1,
+    "wall_s": 2.247580167007982,
+    "n_txs": 1,
+    "chain_latency_s": 2.2329686250013765,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 8,
+    "wall_s": 0.02382437499181833,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 8,
+    "wall_s": 0.0009847499895840883
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 9,
+    "wall_s": 0.021076791992527433,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 9,
+    "wall_s": 0.00014220800949260592
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 10,
+    "wall_s": 0.026311666006222367,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 10,
+    "wall_s": 0.00018412500503472984
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 11,
+    "wall_s": 0.034482749993912876,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 11,
+    "wall_s": 0.00013854099961463362
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 11,
+    "hour": 2,
+    "wall_s": 1.9066149170103017,
+    "n_txs": 1,
+    "chain_latency_s": 1.886752708000131,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 12,
+    "wall_s": 0.07311166700674221,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 12,
+    "wall_s": 0.0005422499962151051
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 13,
+    "wall_s": 0.02864133300317917,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 13,
+    "wall_s": 0.00016495899762958288
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 14,
+    "wall_s": 0.0653657920047408,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 14,
+    "wall_s": 0.00013683301222044975
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 15,
+    "wall_s": 0.03997762499784585,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 15,
+    "wall_s": 0.00012766699364874512
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 15,
+    "hour": 3,
+    "wall_s": 1.7565858750022016,
+    "n_txs": 1,
+    "chain_latency_s": 1.7265096250048373,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "authorise",
+    "t": 16,
+    "wall_s": 0.26618479199532885,
+    "n_step_leaves": 80,
+    "package_bytes": 60600,
+    "plan_build_s": 0.11075308300496545,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "commit",
+    "t": 16,
+    "wall_s": 1.6733864580019144,
+    "gas": 224660,
+    "calldata_bytes": 388,
+    "send_s": 0.3288132909947308
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "gate_load",
+    "t": 16,
+    "wall_s": 3.8176342500082683,
+    "check_s": 0.27872970899625216,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74586,
+    "check_parse_s": 0.03128854199894704,
+    "check_chain_status_s": 0.13903458300046623,
+    "check_signer_s": 0.04812662499898579,
+    "check_proofs_s": 0.05958112499502022,
+    "check_report_s": 0.0006988340028328821
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 16,
+    "wall_s": 0.09658345801290125,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 16,
+    "wall_s": 0.0008358750055776909
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 17,
+    "wall_s": 0.03146579199528787,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 17,
+    "wall_s": 0.0004662910068873316
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 18,
+    "wall_s": 0.1105366249976214,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 18,
+    "wall_s": 0.006307208997895941
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 19,
+    "wall_s": 0.058501166000496596,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 19,
+    "wall_s": 0.00027887499891221523
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 19,
+    "hour": 4,
+    "wall_s": 1.5390234579972457,
+    "n_txs": 1,
+    "chain_latency_s": 1.459005166994757,
+    "gas": 102234,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 20,
+    "wall_s": 0.16856020799605176,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 20,
+    "wall_s": 0.0005897499941056594
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 21,
+    "wall_s": 0.018772875002468936,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 21,
+    "wall_s": 0.00013258299441076815
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 22,
+    "wall_s": 0.22332637500949204,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 22,
+    "wall_s": 0.00018383300630375743
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 23,
+    "wall_s": 0.04226816700247582,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 23,
+    "wall_s": 0.006640208011958748
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 23,
+    "hour": 5,
+    "wall_s": 1.4744067499996163,
+    "n_txs": 1,
+    "chain_latency_s": 1.4667601249966538,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 24,
+    "wall_s": 0.05019291701319162,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 24,
+    "wall_s": 0.0007084169919835404
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 25,
+    "wall_s": 0.03460804199858103,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 25,
+    "wall_s": 0.00033637500018812716
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 26,
+    "wall_s": 0.06921995899756439,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 26,
+    "wall_s": 0.0001454579905839637
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 27,
+    "wall_s": 0.19931383299990557,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 27,
+    "wall_s": 0.00015466599143110216
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 27,
+    "hour": 6,
+    "wall_s": 1.5137544999888632,
+    "n_txs": 1,
+    "chain_latency_s": 1.5049451670056442,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 28,
+    "wall_s": 0.0781847909966018,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 28,
+    "wall_s": 0.0048107909969985485
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 29,
+    "wall_s": 0.06348737499502022,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 29,
+    "wall_s": 0.0001372499973513186
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 30,
+    "wall_s": 0.11755991699465085,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 30,
+    "wall_s": 0.00013412500265985727
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 31,
+    "wall_s": 0.08660883399716113,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 31,
+    "wall_s": 0.00013520900392904878
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 31,
+    "hour": 7,
+    "wall_s": 1.6159972919995198,
+    "n_txs": 1,
+    "chain_latency_s": 1.6130171669938136,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "authorise",
+    "t": 32,
+    "wall_s": 0.07301562500651926,
+    "n_step_leaves": 64,
+    "package_bytes": 47091,
+    "plan_build_s": 0.09840862499549985,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "commit",
+    "t": 32,
+    "wall_s": 1.629771209001774,
+    "gas": 224648,
+    "calldata_bytes": 388,
+    "send_s": 0.4227687090024119
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "gate_load",
+    "t": 32,
+    "wall_s": 4.033904124997207,
+    "check_s": 0.45831850000831764,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74586,
+    "check_parse_s": 0.041469458999927156,
+    "check_chain_status_s": 0.10872995801037177,
+    "check_signer_s": 0.14631499999086373,
+    "check_proofs_s": 0.15898645800189115,
+    "check_report_s": 0.002817625005263835
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 32,
+    "wall_s": 0.03206054199836217,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 32,
+    "wall_s": 0.0028811670053983107
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 33,
+    "wall_s": 0.049174999992828816,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 33,
+    "wall_s": 0.00015741700190119445
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 34,
+    "wall_s": 0.08299283299129456,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 34,
+    "wall_s": 0.00022737499966751784
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 35,
+    "wall_s": 0.017779041998437606,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 35,
+    "wall_s": 0.00019704199803527445
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 35,
+    "hour": 8,
+    "wall_s": 2.233387832995504,
+    "n_txs": 1,
+    "chain_latency_s": 2.2176006249937927,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 36,
+    "wall_s": 0.16968483399250545,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 36,
+    "wall_s": 0.05850483299582265
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 37,
+    "wall_s": 0.1995365420007147,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 37,
+    "wall_s": 0.0003324160061310977
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 38,
+    "wall_s": 0.08261591600603424,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 38,
+    "wall_s": 0.00047300000733230263
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 39,
+    "wall_s": 0.1643283750017872,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 39,
+    "wall_s": 0.000808083001174964
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 39,
+    "hour": 9,
+    "wall_s": 3.010647917006281,
+    "n_txs": 1,
+    "chain_latency_s": 2.988585042010527,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 40,
+    "wall_s": 0.14904899999964982,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 40,
+    "wall_s": 0.006432042006053962
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 41,
+    "wall_s": 0.31982816600066144,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 41,
+    "wall_s": 0.0025309170014224946
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 42,
+    "wall_s": 0.05426604099920951,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 42,
+    "wall_s": 0.00040233301115222275
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 43,
+    "wall_s": 0.1788211249950109,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 43,
+    "wall_s": 0.0001442500069970265
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 43,
+    "hour": 10,
+    "wall_s": 2.896412000001874,
+    "n_txs": 1,
+    "chain_latency_s": 2.872172582996427,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 44,
+    "wall_s": 0.171550874991226,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 44,
+    "wall_s": 0.006593042009626515
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 45,
+    "wall_s": 0.19761945800564718,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 45,
+    "wall_s": 0.0034077919990522787
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 46,
+    "wall_s": 0.2716721670003608,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 46,
+    "wall_s": 0.006024332993547432
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 47,
+    "wall_s": 0.34538400000019465,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 47,
+    "wall_s": 0.00028058399038854986
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 47,
+    "hour": 11,
+    "wall_s": 0.7444227920059348,
+    "n_txs": 1,
+    "chain_latency_s": 0.7391379589971621,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "authorise",
+    "t": 48,
+    "wall_s": 0.18435862500336953,
+    "n_step_leaves": 48,
+    "package_bytes": 35682,
+    "plan_build_s": 0.13022150000324473,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "commit",
+    "t": 48,
+    "wall_s": 1.5538671250105835,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.3378837909986032
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "gate_load",
+    "t": 48,
+    "wall_s": 3.9853042499889852,
+    "check_s": 0.521574041020358,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.009544375003315508,
+    "check_chain_status_s": 0.08189337501244154,
+    "check_signer_s": 0.13130433300102595,
+    "check_proofs_s": 0.29369162500370294,
+    "check_report_s": 0.005140332999872044
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 48,
+    "wall_s": 0.031013291998533532,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 48,
+    "wall_s": 0.0054094170045573264
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 49,
+    "wall_s": 0.07681058399612084,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 49,
+    "wall_s": 0.0001474579912610352
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 50,
+    "wall_s": 0.25346191599965096,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 50,
+    "wall_s": 0.0005326249956851825
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 51,
+    "wall_s": 0.07948954199673608,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 51,
+    "wall_s": 0.00013441700139082968
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 51,
+    "hour": 12,
+    "wall_s": 2.186145999992732,
+    "n_txs": 1,
+    "chain_latency_s": 2.169747624997399,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 52,
+    "wall_s": 0.04079629101033788,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 52,
+    "wall_s": 0.0042864999995799735
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 53,
+    "wall_s": 0.05126833300164435,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 53,
+    "wall_s": 0.00014045900024939328
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 54,
+    "wall_s": 0.060331332992063835,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 54,
+    "wall_s": 0.0001287079940084368
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 55,
+    "wall_s": 0.04081929200037848,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 55,
+    "wall_s": 0.00014708300295751542
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 55,
+    "hour": 13,
+    "wall_s": 0.7224008329940261,
+    "n_txs": 1,
+    "chain_latency_s": 0.7135918749991106,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 56,
+    "wall_s": 0.02430408301006537,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 56,
+    "wall_s": 0.0007147920114221051
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 57,
+    "wall_s": 0.02670462499372661,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 57,
+    "wall_s": 9.745798888616264e-05
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 58,
+    "wall_s": 0.033261082993703894,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 58,
+    "wall_s": 0.0001265419996343553
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 59,
+    "wall_s": 0.11158279099618085,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 59,
+    "wall_s": 0.0003899160074070096
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 59,
+    "hour": 14,
+    "wall_s": 1.8430723330093315,
+    "n_txs": 1,
+    "chain_latency_s": 1.8391893329971936,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 60,
+    "wall_s": 0.037038125010440126,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 60,
+    "wall_s": 0.00034550001146271825
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 61,
+    "wall_s": 0.03539779099810403,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 61,
+    "wall_s": 0.00013112500892020762
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 62,
+    "wall_s": 0.028379750001477078,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 62,
+    "wall_s": 0.00012266699923202395
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 63,
+    "wall_s": 0.05853741700411774,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 63,
+    "wall_s": 0.0030687079997733235
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 63,
+    "hour": 15,
+    "wall_s": 1.7709300830028951,
+    "n_txs": 1,
+    "chain_latency_s": 1.763784458002192,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "authorise",
+    "t": 64,
+    "wall_s": 0.09119824999652337,
+    "n_step_leaves": 32,
+    "package_bytes": 24269,
+    "plan_build_s": 0.10714937500597443,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "commit",
+    "t": 64,
+    "wall_s": 2.0103498340031365,
+    "gas": 224672,
+    "calldata_bytes": 388,
+    "send_s": 0.2041470840049442
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "gate_load",
+    "t": 64,
+    "wall_s": 3.7791860419965815,
+    "check_s": 0.7950162909983192,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.019956707998062484,
+    "check_chain_status_s": 0.5686974999989616,
+    "check_signer_s": 0.09801391599467024,
+    "check_proofs_s": 0.10375558299710974,
+    "check_report_s": 0.004592584009515122
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 64,
+    "wall_s": 0.19765770800586324,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 64,
+    "wall_s": 0.010227791004581377
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 65,
+    "wall_s": 0.06290820799767971,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 65,
+    "wall_s": 0.00018037500558421016
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 66,
+    "wall_s": 0.10583754199615214,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 66,
+    "wall_s": 0.0011879170051543042
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 67,
+    "wall_s": 0.10219741699984297,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 67,
+    "wall_s": 0.006205708996276371
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 67,
+    "hour": 16,
+    "wall_s": 1.3978407910035457,
+    "n_txs": 1,
+    "chain_latency_s": 1.3684051250020275,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 68,
+    "wall_s": 0.12539887499588076,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 68,
+    "wall_s": 0.0009527090005576611
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 69,
+    "wall_s": 0.17739941700710915,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 69,
+    "wall_s": 0.00025195800117217004
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 70,
+    "wall_s": 0.0910172499861801,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 70,
+    "wall_s": 0.0006070840026950464
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 71,
+    "wall_s": 0.07250416699389461,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 71,
+    "wall_s": 0.00022804200125392526
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 71,
+    "hour": 17,
+    "wall_s": 2.0822275829996215,
+    "n_txs": 1,
+    "chain_latency_s": 2.060349082996254,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 72,
+    "wall_s": 0.06571724999230355,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 72,
+    "wall_s": 0.005920666997553781
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 73,
+    "wall_s": 0.06761199999891687,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 73,
+    "wall_s": 0.00018437500693835318
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 74,
+    "wall_s": 0.05221150000579655,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 74,
+    "wall_s": 0.00017137499526143074
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 75,
+    "wall_s": 0.045276666001882404,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 75,
+    "wall_s": 0.0007339169969782233
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 75,
+    "hour": 18,
+    "wall_s": 1.7495171670016134,
+    "n_txs": 1,
+    "chain_latency_s": 1.742216875005397,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 76,
+    "wall_s": 0.1066606250096811,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 76,
+    "wall_s": 0.02081291700596921
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 77,
+    "wall_s": 0.16537079100089613,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 77,
+    "wall_s": 0.00018474999524187297
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 78,
+    "wall_s": 0.05135675000201445,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 78,
+    "wall_s": 0.00010041600035037845
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 79,
+    "wall_s": 0.02366829199308995,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 79,
+    "wall_s": 0.00011183398601133376
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 79,
+    "hour": 19,
+    "wall_s": 1.4212474999949336,
+    "n_txs": 1,
+    "chain_latency_s": 1.411278792002122,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "authorise",
+    "t": 80,
+    "wall_s": 0.08964825001021381,
+    "n_step_leaves": 16,
+    "package_bytes": 14024,
+    "plan_build_s": 0.26866929199604783,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "commit",
+    "t": 80,
+    "wall_s": 1.316576166995219,
+    "gas": 224672,
+    "calldata_bytes": 388,
+    "send_s": 0.5356509169942001
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "gate_load",
+    "t": 80,
+    "wall_s": 4.452039875002811,
+    "check_s": 0.5258658329839818,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.010744749990408309,
+    "check_chain_status_s": 0.19055200000002515,
+    "check_signer_s": 0.11127845800365321,
+    "check_proofs_s": 0.20280204199661966,
+    "check_report_s": 0.010488582993275486
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 80,
+    "wall_s": 0.09742004200234078,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 80,
+    "wall_s": 0.007144415998482145
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 81,
+    "wall_s": 0.04027699999278411,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 81,
+    "wall_s": 0.0001357910077786073
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 82,
+    "wall_s": 0.1599659579951549,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 82,
+    "wall_s": 0.00020641600713133812
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 83,
+    "wall_s": 0.03591120800410863,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 83,
+    "wall_s": 0.00013879100151825696
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 83,
+    "hour": 20,
+    "wall_s": 1.2613736250059446,
+    "n_txs": 1,
+    "chain_latency_s": 1.235258166998392,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 84,
+    "wall_s": 0.0664032920030877,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 84,
+    "wall_s": 0.00040291699406225234
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 85,
+    "wall_s": 0.05720599999767728,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 85,
+    "wall_s": 0.00012108399823773652
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 86,
+    "wall_s": 0.02957675000652671,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 86,
+    "wall_s": 0.00015175000589806587
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 87,
+    "wall_s": 0.027903957990929484,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 87,
+    "wall_s": 0.00012637500185519457
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 87,
+    "hour": 21,
+    "wall_s": 1.7512934580008732,
+    "n_txs": 1,
+    "chain_latency_s": 1.748274040990509,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 88,
+    "wall_s": 0.0994852500007255,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 88,
+    "wall_s": 0.0011024169943993911
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 89,
+    "wall_s": 0.025450290995649993,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 89,
+    "wall_s": 0.00015387500752694905
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 90,
+    "wall_s": 0.03518345899647102,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 90,
+    "wall_s": 0.00013250000483822078
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 91,
+    "wall_s": 0.15731645800406113,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 91,
+    "wall_s": 8.787499973550439e-05
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 91,
+    "hour": 22,
+    "wall_s": 1.503789708003751,
+    "n_txs": 1,
+    "chain_latency_s": 1.4982540420023724,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 92,
+    "wall_s": 0.17060216701065656,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 92,
+    "wall_s": 0.014850333012873307
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 93,
+    "wall_s": 0.06512233399553224,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 93,
+    "wall_s": 0.00012408300244715065
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 94,
+    "wall_s": 0.0850639999989653,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 94,
+    "wall_s": 0.00018737500067800283
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "dispatch",
+    "t": 95,
+    "wall_s": 0.027235166999162175,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "monitor_record",
+    "t": 95,
+    "wall_s": 0.00015845899179112166
+  },
+  {
+    "backend": "http",
+    "day": 2,
+    "date": "2025-05-03",
+    "kind": "attest",
+    "t": 95,
+    "hour": 23,
+    "wall_s": 1.5543365829944378,
+    "n_txs": 1,
+    "chain_latency_s": 1.5365524999942863,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "authorise",
+    "t": 0,
+    "wall_s": 0.0962471669918159,
+    "n_step_leaves": 96,
+    "package_bytes": 71784,
+    "plan_build_s": 0.059779416988021694,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "commit",
+    "t": 0,
+    "wall_s": 1.1421574579871958,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.2621616659889696
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "gate_load",
+    "t": 0,
+    "wall_s": 1.9294469579908764,
+    "check_s": 0.5737759180046851,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 1,
+    "gas": 37233,
+    "check_parse_s": 0.03145345899974927,
+    "check_chain_status_s": 0.12540904199704528,
+    "check_signer_s": 0.11641879200760741,
+    "check_proofs_s": 0.29863224999280646,
+    "check_report_s": 0.0018623750074766576
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 0,
+    "wall_s": 0.025102499988861382,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 0,
+    "wall_s": 0.007190832999185659
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 1,
+    "wall_s": 0.16228041700378526,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 1,
+    "wall_s": 0.0004465409874683246
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 2,
+    "wall_s": 0.07510833299602382,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 2,
+    "wall_s": 0.0002731660060817376
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 3,
+    "wall_s": 0.09880837499804329,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 3,
+    "wall_s": 0.00020458298968151212
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 3,
+    "hour": 0,
+    "wall_s": 1.5855934580031317,
+    "n_txs": 1,
+    "chain_latency_s": 1.5629389169916976,
+    "gas": 102234,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 4,
+    "wall_s": 0.05974725000851322,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 4,
+    "wall_s": 0.005979042005492374
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 5,
+    "wall_s": 0.15823483299755026,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 5,
+    "wall_s": 0.0002051250048680231
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 6,
+    "wall_s": 0.0888530000083847,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 6,
+    "wall_s": 0.00019091699505224824
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 7,
+    "wall_s": 0.14814733300590888,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 7,
+    "wall_s": 0.0005534589872695506
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 7,
+    "hour": 1,
+    "wall_s": 1.525792125001317,
+    "n_txs": 1,
+    "chain_latency_s": 1.5229225419898285,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 8,
+    "wall_s": 0.06574729199928697,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 8,
+    "wall_s": 0.0018596670124679804
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 9,
+    "wall_s": 0.03045570799440611,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 9,
+    "wall_s": 0.00013366701023187488
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 10,
+    "wall_s": 0.024848082990502007,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 10,
+    "wall_s": 0.00021275000472087413
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 11,
+    "wall_s": 0.013987874990561977,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 11,
+    "wall_s": 0.00011983299918938428
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 11,
+    "hour": 2,
+    "wall_s": 1.8573771249939455,
+    "n_txs": 1,
+    "chain_latency_s": 1.823118333995808,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 12,
+    "wall_s": 0.040966083004605025,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 12,
+    "wall_s": 0.0020705409988295287
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 13,
+    "wall_s": 0.03472566598793492,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 13,
+    "wall_s": 0.00016166700515896082
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 14,
+    "wall_s": 0.16291016699688043,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 14,
+    "wall_s": 0.00017124999430961907
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 15,
+    "wall_s": 0.035390709002967924,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 15,
+    "wall_s": 0.00015395900118164718
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 15,
+    "hour": 3,
+    "wall_s": 1.4718371249909978,
+    "n_txs": 1,
+    "chain_latency_s": 1.4607200830068905,
+    "gas": 85134,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "authorise",
+    "t": 16,
+    "wall_s": 0.12407674999849405,
+    "n_step_leaves": 80,
+    "package_bytes": 60604,
+    "plan_build_s": 0.1295923750003567,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "commit",
+    "t": 16,
+    "wall_s": 1.8069466669985559,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.2008804590004729
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "gate_load",
+    "t": 16,
+    "wall_s": 3.9727037909906358,
+    "check_s": 0.41678525001043454,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.014928792006685399,
+    "check_chain_status_s": 0.05319975000747945,
+    "check_signer_s": 0.10096529200382065,
+    "check_proofs_s": 0.24316437500237953,
+    "check_report_s": 0.0045270409900695086
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 16,
+    "wall_s": 0.03777791699394584,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 16,
+    "wall_s": 0.001663166010985151
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 17,
+    "wall_s": 0.02965533299720846,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 17,
+    "wall_s": 0.00010158300574403256
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 18,
+    "wall_s": 0.017723500001011416,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 18,
+    "wall_s": 0.00014579099661204964
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 19,
+    "wall_s": 0.12115341699973214,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 19,
+    "wall_s": 0.00025270800688304007
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 19,
+    "hour": 4,
+    "wall_s": 1.9307457090035314,
+    "n_txs": 1,
+    "chain_latency_s": 1.8963799170014681,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 20,
+    "wall_s": 0.05461395801103208,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 20,
+    "wall_s": 0.0006131249974714592
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 21,
+    "wall_s": 0.05298150000453461,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 21,
+    "wall_s": 0.0001379999885102734
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 22,
+    "wall_s": 0.07649116599350236,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 22,
+    "wall_s": 0.00016529200365766883
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 23,
+    "wall_s": 0.09947908300091513,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 23,
+    "wall_s": 0.00016995800251606852
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 23,
+    "hour": 5,
+    "wall_s": 1.370635665996815,
+    "n_txs": 1,
+    "chain_latency_s": 1.3595731249952223,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 24,
+    "wall_s": 0.06200987500778865,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 24,
+    "wall_s": 0.001393708007526584
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 25,
+    "wall_s": 0.03047375001187902,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 25,
+    "wall_s": 0.00014866699348203838
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 26,
+    "wall_s": 0.029301750008016825,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 26,
+    "wall_s": 0.00017991599452216178
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 27,
+    "wall_s": 0.026150916994083673,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 27,
+    "wall_s": 0.00010258400288876146
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 27,
+    "hour": 6,
+    "wall_s": 1.6375155409914441,
+    "n_txs": 1,
+    "chain_latency_s": 1.616080541993142,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 28,
+    "wall_s": 0.033966292001423426,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 28,
+    "wall_s": 0.0005939999973634258
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 29,
+    "wall_s": 0.03597937499580439,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 29,
+    "wall_s": 0.00012245799007359892
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 30,
+    "wall_s": 0.1565717910125386,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 30,
+    "wall_s": 0.00020033300097566098
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 31,
+    "wall_s": 0.09396783300326206,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 31,
+    "wall_s": 0.00044249999336898327
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 31,
+    "hour": 7,
+    "wall_s": 1.6519390830071643,
+    "n_txs": 1,
+    "chain_latency_s": 1.6433644170028856,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "authorise",
+    "t": 32,
+    "wall_s": 0.13588312499632593,
+    "n_step_leaves": 64,
+    "package_bytes": 47096,
+    "plan_build_s": 0.2626048340025591,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "commit",
+    "t": 32,
+    "wall_s": 1.2631561669986695,
+    "gas": 224672,
+    "calldata_bytes": 388,
+    "send_s": 0.5081931250024354
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "gate_load",
+    "t": 32,
+    "wall_s": 4.271288459000061,
+    "check_s": 0.4807633329910459,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.016590416998951696,
+    "check_chain_status_s": 0.2970180830016034,
+    "check_signer_s": 0.08518974999606144,
+    "check_proofs_s": 0.08133316600287799,
+    "check_report_s": 0.0006319169915514067
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 32,
+    "wall_s": 0.16091745800804347,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 32,
+    "wall_s": 0.00189295900054276
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 33,
+    "wall_s": 0.06542545800039079,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 33,
+    "wall_s": 0.0007877500029280782
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 34,
+    "wall_s": 0.06723087499267422,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 34,
+    "wall_s": 0.0002491249906597659
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 35,
+    "wall_s": 0.04575562498939689,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 35,
+    "wall_s": 0.00016479199985042214
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 35,
+    "hour": 8,
+    "wall_s": 1.277491500004544,
+    "n_txs": 1,
+    "chain_latency_s": 1.2679755830031354,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 36,
+    "wall_s": 0.03488645800098311,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 36,
+    "wall_s": 0.0004970419977325946
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 37,
+    "wall_s": 0.02355287500540726,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 37,
+    "wall_s": 0.0002790420112432912
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 38,
+    "wall_s": 0.07379266600764822,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 38,
+    "wall_s": 0.00011295799049548805
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 39,
+    "wall_s": 0.012966541995410807,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 39,
+    "wall_s": 0.00011591700604185462
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 39,
+    "hour": 9,
+    "wall_s": 2.07068462499592,
+    "n_txs": 1,
+    "chain_latency_s": 2.057462334007141,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 40,
+    "wall_s": 0.06145337500493042,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 40,
+    "wall_s": 0.001393375001498498
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 41,
+    "wall_s": 0.0347299160057446,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 41,
+    "wall_s": 0.00013279200356919318
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 42,
+    "wall_s": 0.024497833001078106,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 42,
+    "wall_s": 0.00020974999642930925
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 43,
+    "wall_s": 0.026450082994415425,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 43,
+    "wall_s": 0.0008235840068664402
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 43,
+    "hour": 10,
+    "wall_s": 1.7417838750116061,
+    "n_txs": 1,
+    "chain_latency_s": 1.723309374996461,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 44,
+    "wall_s": 0.10796016699168831,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 44,
+    "wall_s": 0.005974375002551824
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 45,
+    "wall_s": 0.06701549999706913,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 45,
+    "wall_s": 0.00013749999925494194
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 46,
+    "wall_s": 0.1945169579994399,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 46,
+    "wall_s": 0.0002004169946303591
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 47,
+    "wall_s": 0.14187004200357478,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 47,
+    "wall_s": 0.0011197919957339764
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 47,
+    "hour": 11,
+    "wall_s": 1.249883582990151,
+    "n_txs": 1,
+    "chain_latency_s": 1.1948867090104613,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "authorise",
+    "t": 48,
+    "wall_s": 0.15203066599497106,
+    "n_step_leaves": 48,
+    "package_bytes": 35693,
+    "plan_build_s": 0.060167666990309954,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "commit",
+    "t": 48,
+    "wall_s": 1.8136593329982134,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.3503597910021199
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "gate_load",
+    "t": 48,
+    "wall_s": 3.950107583004865,
+    "check_s": 0.39100633398629725,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.009297458993387409,
+    "check_chain_status_s": 0.04255499999271706,
+    "check_signer_s": 0.04168150000623427,
+    "check_proofs_s": 0.2927411669952562,
+    "check_report_s": 0.004731207998702303
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 48,
+    "wall_s": 0.019488334000925533,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 48,
+    "wall_s": 0.002140124997822568
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 49,
+    "wall_s": 0.021597041995846666,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 49,
+    "wall_s": 0.00014412500604521483
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 50,
+    "wall_s": 0.09608641700469889,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 50,
+    "wall_s": 0.00013333300012163818
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 51,
+    "wall_s": 0.08556729099655058,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 51,
+    "wall_s": 0.00014537500101141632
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 51,
+    "hour": 12,
+    "wall_s": 1.803305833003833,
+    "n_txs": 1,
+    "chain_latency_s": 1.7999057919951156,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 52,
+    "wall_s": 0.024089041995466687,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 52,
+    "wall_s": 0.000748124992242083
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 53,
+    "wall_s": 0.035712540993699804,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 53,
+    "wall_s": 0.017770457998267375
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 54,
+    "wall_s": 0.17554816699703224,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 54,
+    "wall_s": 0.00012062500172760338
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 55,
+    "wall_s": 0.1735091669979738,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 55,
+    "wall_s": 0.00029241600714158267
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 55,
+    "hour": 13,
+    "wall_s": 1.6201635420002276,
+    "n_txs": 1,
+    "chain_latency_s": 1.613288000007742,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 56,
+    "wall_s": 0.02359749999595806,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 56,
+    "wall_s": 0.004303666006308049
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 57,
+    "wall_s": 0.049588000008952804,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 57,
+    "wall_s": 0.0003082080074818805
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 58,
+    "wall_s": 0.037019666997366585,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 58,
+    "wall_s": 0.005825208005262539
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 59,
+    "wall_s": 0.0719191659882199,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 59,
+    "wall_s": 0.00015375000657513738
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 59,
+    "hour": 14,
+    "wall_s": 1.5090806250082096,
+    "n_txs": 1,
+    "chain_latency_s": 1.503088083001785,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 60,
+    "wall_s": 0.10065112500160467,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 60,
+    "wall_s": 0.01474479200260248
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 61,
+    "wall_s": 0.07689237500017043,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 61,
+    "wall_s": 0.0004640840052161366
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 62,
+    "wall_s": 0.14323854200483765,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 62,
+    "wall_s": 0.004517209003097378
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 63,
+    "wall_s": 0.05853824999940116,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 63,
+    "wall_s": 0.00011487500160001218
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 63,
+    "hour": 15,
+    "wall_s": 1.1110914580058306,
+    "n_txs": 1,
+    "chain_latency_s": 1.1057277910003904,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "authorise",
+    "t": 64,
+    "wall_s": 0.2701656659919536,
+    "n_step_leaves": 32,
+    "package_bytes": 24254,
+    "plan_build_s": 0.08702416700543836,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "commit",
+    "t": 64,
+    "wall_s": 1.7354736670095008,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.41844137500447687
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "gate_load",
+    "t": 64,
+    "wall_s": 5.5465708340052515,
+    "check_s": 0.2866015839827014,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.023257459004526027,
+    "check_chain_status_s": 0.14945304198772646,
+    "check_signer_s": 0.08453858300345019,
+    "check_proofs_s": 0.027965332992607728,
+    "check_report_s": 0.0013871669943910092
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 64,
+    "wall_s": 0.19766641699243337,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 64,
+    "wall_s": 0.008952417003456503
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 65,
+    "wall_s": 0.05689762499241624,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 65,
+    "wall_s": 0.00015387500752694905
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 66,
+    "wall_s": 0.2229816250037402,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 66,
+    "wall_s": 0.00016162500833161175
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 67,
+    "wall_s": 0.020218083009240218,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 67,
+    "wall_s": 0.0001645419979467988
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 67,
+    "hour": 16,
+    "wall_s": 1.5576389170018956,
+    "n_txs": 1,
+    "chain_latency_s": 1.5458737919980194,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 68,
+    "wall_s": 0.049722666008165106,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 68,
+    "wall_s": 0.00045525000314228237
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 69,
+    "wall_s": 0.01593808300094679,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 69,
+    "wall_s": 0.00011537500540725887
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 70,
+    "wall_s": 0.013033833994995803,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 70,
+    "wall_s": 0.00010016700252890587
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 71,
+    "wall_s": 0.01991112499672454,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 71,
+    "wall_s": 0.00013187500007916242
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 71,
+    "hour": 17,
+    "wall_s": 1.767418874995201,
+    "n_txs": 1,
+    "chain_latency_s": 1.7607297909999033,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 72,
+    "wall_s": 0.03113912499975413,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 72,
+    "wall_s": 0.0030702500080224127
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 73,
+    "wall_s": 0.013400332987657748,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 73,
+    "wall_s": 0.00013516600301954895
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 74,
+    "wall_s": 0.019144916004734114,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 74,
+    "wall_s": 0.00010608299635350704
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 75,
+    "wall_s": 0.014447499997913837,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 75,
+    "wall_s": 0.00031316700915340334
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 75,
+    "hour": 18,
+    "wall_s": 1.9145810000045458,
+    "n_txs": 1,
+    "chain_latency_s": 1.903959750008653,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 76,
+    "wall_s": 0.020243791994289495,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 76,
+    "wall_s": 0.00033887499012053013
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 77,
+    "wall_s": 0.017154125001979992,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 77,
+    "wall_s": 0.00010470900451764464
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 78,
+    "wall_s": 0.01615920799667947,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 78,
+    "wall_s": 9.687499550636858e-05
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 79,
+    "wall_s": 0.07162241700279992,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 79,
+    "wall_s": 0.011166707990923896
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 79,
+    "hour": 19,
+    "wall_s": 2.019352709001396,
+    "n_txs": 1,
+    "chain_latency_s": 1.9621078329946613,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "authorise",
+    "t": 80,
+    "wall_s": 0.11385800001153257,
+    "n_step_leaves": 16,
+    "package_bytes": 13982,
+    "plan_build_s": 0.25256591600191314,
+    "feasible": true
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "commit",
+    "t": 80,
+    "wall_s": 1.7094268340006238,
+    "gas": 224684,
+    "calldata_bytes": 388,
+    "send_s": 0.204606084007537
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "gate_load",
+    "t": 80,
+    "wall_s": 3.70638562500244,
+    "check_s": 0.5392948319931747,
+    "ok": true,
+    "reason": "ok",
+    "n_views": 5,
+    "n_txs": 2,
+    "gas": 74598,
+    "check_parse_s": 0.01390516699757427,
+    "check_chain_status_s": 0.3091775830107508,
+    "check_signer_s": 0.18623391599976458,
+    "check_proofs_s": 0.029493790993001312,
+    "check_report_s": 0.0004843749920837581
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 80,
+    "wall_s": 0.023883583999122493,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 80,
+    "wall_s": 0.005051416999776848
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 81,
+    "wall_s": 0.04033608299505431,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 81,
+    "wall_s": 0.005273000002489425
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 82,
+    "wall_s": 0.02275004200055264,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 82,
+    "wall_s": 0.00011870799062307924
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 83,
+    "wall_s": 0.023439917000359856,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 83,
+    "wall_s": 0.00014379099593497813
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 83,
+    "hour": 20,
+    "wall_s": 1.874830083004781,
+    "n_txs": 1,
+    "chain_latency_s": 1.8651742090005428,
+    "gas": 102246,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 84,
+    "wall_s": 0.025039707994437777,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 84,
+    "wall_s": 0.0007834159914636984
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 85,
+    "wall_s": 0.023841292000724934,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 85,
+    "wall_s": 0.00010308300261385739
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 86,
+    "wall_s": 0.02772045900928788,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 86,
+    "wall_s": 0.00021279101201798767
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 87,
+    "wall_s": 0.021719790995121002,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 87,
+    "wall_s": 0.0001849999971454963
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 87,
+    "hour": 21,
+    "wall_s": 1.9409272919874638,
+    "n_txs": 1,
+    "chain_latency_s": 1.9292490829975577,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 88,
+    "wall_s": 0.2007024589984212,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 88,
+    "wall_s": 0.00038791701081208885
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 89,
+    "wall_s": 0.17367612500675023,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 89,
+    "wall_s": 0.0006106660002842546
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 90,
+    "wall_s": 0.06130566699721385,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 90,
+    "wall_s": 0.00015420799900311977
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 91,
+    "wall_s": 0.13896554100210778,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 91,
+    "wall_s": 0.0003100000030826777
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 91,
+    "hour": 22,
+    "wall_s": 1.265883665997535,
+    "n_txs": 1,
+    "chain_latency_s": 1.2539748340059305,
+    "gas": 85146,
+    "calldata_bytes": 164
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 92,
+    "wall_s": 0.02395224999054335,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 92,
+    "wall_s": 0.00040049999370239675
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 93,
+    "wall_s": 0.018514875002438203,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 93,
+    "wall_s": 0.00013062500511296093
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 94,
+    "wall_s": 0.22759995800151955,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 94,
+    "wall_s": 0.0017161669966299087
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "dispatch",
+    "t": 95,
+    "wall_s": 0.06935266598884482,
+    "source": "plan"
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "monitor_record",
+    "t": 95,
+    "wall_s": 0.0002564590104157105
+  },
+  {
+    "backend": "http",
+    "day": 3,
+    "date": "2025-05-04",
+    "kind": "attest",
+    "t": 95,
+    "hour": 23,
+    "wall_s": 1.6280571249953937,
+    "n_txs": 1,
+    "chain_latency_s": 1.6101178749959217,
+    "gas": 85134,
+    "calldata_bytes": 164
+  }
+]

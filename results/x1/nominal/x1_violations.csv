@@ -1,0 +1,7 @@
+method,constraint,n_plans_violating,n_infeasible_plans,frac_of_infeasible
+initial,(none),0,0,
+qp,(none),0,0,
+inpaint,(none),0,0,
+rejection,(none),0,0,
+regeneration,(none),0,0,
+global,(none),0,0,

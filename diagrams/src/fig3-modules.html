@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fig. 3 Module-wise architecture</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+  #arch{position:relative;height:940px;margin-top:16px}
+  .lay{position:absolute;border-radius:14px;background:var(--cbg);border:1.5px solid color-mix(in srgb,var(--c) 38%,white)}
+  .strip{position:absolute;left:0;top:0;bottom:0;width:30px;display:flex;align-items:center;justify-content:center}
+  .strip div{transform:rotate(-90deg);white-space:nowrap;font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--c)}
+  .lay .band-h{position:absolute;left:12px;top:9px;margin:0;font-size:11.5px}
+  .m{position:absolute;background:#fff;border:1.6px solid color-mix(in srgb,var(--c) 70%,white);border-radius:10px;padding:8px 10px}
+  .m b{display:block;font-size:14px;font-weight:650;line-height:1.22}
+  .m b em{font-style:normal;color:var(--c);font-weight:750;margin-right:5px}
+  .m span{display:block;font-size:12.5px;color:var(--body);line-height:1.3;margin-top:4px}
+</style></head><body><div class="canvas">
+<div class="fig-title">Fig. 3 · Module-wise architecture</div>
+<div class="fig-sub">Fifteen online modules in five layers. The ledger is checked once per plan and once per batch of evidence, never inside the real-time loop; safety interlocks stay in the PLC.</div>
+<div id="arch"></div>
+<div class="legend">
+  <span class="t-data"><i></i>Data and twin</span><span class="t-gen"><i></i>Generative optimisation</span><span class="t-gov"><i></i>Governance</span><span class="t-ledger"><i></i>Ledger</span><span class="t-exec"><i></i>Execution and feedback</span><span class="t-phys"><i></i>Plant floor</span>
+</div>
+<div class="note">Not shown: M15, offline model training and registry, which supplies the trained model to M4 and its weight hash to M10.</div>
+</div>
+<script src="kit.js"></script>
+<script>
+const A = document.getElementById('arch');
+function box(id, cls, th, x, y, w, h, html) {
+  const d = document.createElement('div'); d.id = id; d.className = cls + ' t-' + th;
+  Object.assign(d.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'});
+  d.innerHTML = html; A.appendChild(d); return d;
+}
+const lay = (id, th, y, h, name) => box(id, 'lay', th, 24, y, 596, h, `<div class="strip"><div>${name}</div></div>`);
+const cw = 154, c1 = 58, c2 = c1 + cw + 44, c3 = c2 + cw + 44, bh = 92;
+lay('L1', 'data',  26, 124, 'Data, twin');
+lay('L2', 'gen',  184, 276, 'Generative core');
+lay('L3', 'gov',  494, 124, 'Governance');
+lay('L5', 'exec', 790, 124, 'Execution');
+box('PL', 'lay', 'phys', 676, 2, 140, 912, '<div class="band-h">Plant floor</div>');
+box('m3','m','data', c1, 42, cw, bh, '<b><em>M3</em>Context, forecasts</b><span>Schedule, tariffs, weather, load</span>');
+box('m2','m','data', c2, 42, cw, bh, '<b><em>M2</em>Digital twin</b><span>Differentiable model, state estimator, θᵥ</span>');
+box('m1','m','data', c3, 42, cw, bh, '<b><em>M1</em>Data acquisition</b><span>OPC UA / MQTT, validation, time sync</span>');
+box('m4','m','gen',  c1, 200, cw, bh, '<b><em>M4</em>Generative engine</b><span>Diffusion model proposes N plans</span>');
+box('m5','m','gen',  c2, 200, cw, bh, '<b><em>M5</em>Twin simulator</b><span>Batch roll-outs, per-step margins</span>');
+box('m8','m','gen',  c3, 200, cw, bh, '<b><em>M8</em>Selector</b><span>Cost, kWh per unit, CO₂, margin</span>');
+box('m6','m','gen',  c1, 352, cw, bh, '<b><em>M6</em>Attribution</b><span>Actions behind each violation → set R</span>');
+box('m7','m','gen',  c2, 352, cw, bh, '<b><em>M7</em>Bounded repair</b><span>Fixes only R, re-runs from first change</span>');
+box('m16','m','gov', c1, 510, cw, bh, '<b><em>M16</em>Dashboard</b><span>Approve plans, audit history</span>');
+box('m10','m','ledger', c2, 510, cw, bh, '<b><em>M10</em>Commitment builder</b><span>Merkle trees, artifact store</span>');
+box('m9','m','gov',  c3, 510, cw, bh, '<b><em>M9</em>Authorisation</b><span>Policy rules, human approval, signatures</span>');
+box('m11','m','ledger', c1, 658, c3 + cw - c1, 74, '<b><em>M11</em>Permissioned ledger · Hyperledger Besu, QBFT</b><span>DecisionRegistry: plan roots, signatures, status · EvidenceRegistry: execution roots, deviations</span>');
+box('m14','m','data', c1, 806, cw, bh, '<b><em>M14</em>Recalibration</b><span>Fits θ to evidence, triggers re-plan</span>');
+box('m13','m','exec', c2, 806, cw, bh, '<b><em>M13</em>Monitor</b><span>Telemetry vs prediction; attests evidence</span>');
+box('m12','m','exec', c3, 806, cw, bh, '<b><em>M12</em>Execution gate</b><span>Verifies commitment, then dispatches</span>');
+box('sens','m','phys', 688, 42, 116, bh, '<b>Sensors</b><span>Temperature, flow, pressure, power</span>');
+box('equip','m','phys',688, 330, 116, 170, '<b>Equipment</b><span>Chillers</span><span>Thermal storage tank</span><span>Process machines</span><span>Solar PV, battery</span>');
+box('plc','m','phys',  688, 806, 116, bh, '<b>PLC / DCS</b><span>Hard-wired safety interlocks</span>');
+
+Kit.init();
+const L = Kit.rect('m11');
+const at = id => (Kit.rect(id).cx - L.l) / L.w;
+const lab = (t, o = {}) => Object.assign({label: t, fs: 11, lweight: 600}, o);
+Kit.wire('sens:left','m1:right',{color:'phys',...lab('readings')});
+Kit.wire('m1:left','m2:right',{color:'data',...lab('clean\ndata')});
+Kit.wire('m3:bottom','m4:top',{color:'data',...lab('context c')});
+Kit.wire('m2:bottom','m5:top',{color:'data',...lab('x₀, θᵥ')});
+Kit.wire('m4:right','m5:left',{color:'gen',...lab('N\nplans')});
+Kit.wire('m5:right','m8:left',{color:'gen',...lab('set F')});
+Kit.wire('m5:bottom:0.25','m6:top:0.7',{color:'gen',...lab('violations',{seg:1,side:'above'})});
+Kit.wire('m6:right','m7:left',{color:'gen',...lab('set R')});
+Kit.wire('m7:top:0.8','m5:bottom:0.8',{color:'gen',dash:'5 4',...lab('re-sim',{side:'right'})});
+Kit.wire('m8:bottom:0.7','m9:top:0.7',{color:'gov',...lab('plan τ*,\nreport',{side:'left'})});
+const gapY = (Kit.rect('L2').b + Kit.rect('L3').t) / 2;
+Kit.wire('m16:top:0.5','m9:top:0.25',{color:'gov',via:[{y:gapY}],...lab('approve, sign',{seg:1,side:'center'})});
+Kit.wire('m9:left','m10:right',{color:'gov',...lab('signed\nτ*')});
+Kit.wire('m10:bottom','m11:top:' + at('m10'),{color:'ledger',...lab('plan root')});
+Kit.wire('m16:bottom','m11:top:' + at('m16'),{color:'muted',dash:'4 4',...lab('audit')});
+Kit.wire('m11:bottom:' + at('m12'),'m12:top',{color:'ledger',...lab('status')});
+Kit.wire('m13:top','m11:bottom:' + at('m13'),{color:'ledger',...lab('evidence root')});
+Kit.wire('m12:right:0.3','plc:left:0.3',{color:'exec',...lab('setpoints')});
+Kit.wire('plc:left:0.72','m12:right:0.72',{color:'phys',...lab('telemetry',{side:'below'})});
+Kit.wire('m12:left','m13:right',{color:'exec',...lab('u, y')});
+Kit.wire('m13:left','m14:right',{color:'exec',...lab('drift\nΔ')});
+Kit.wire('m14:bottom','m2:top:0.5',{color:'data',width:2,via:[{y:Kit.rect('L5').b + 12},{x:Kit.rect('L1').l - 16},{y:Kit.rect('L1').t - 14}],...lab('new twin version θᵥ₊₁, re-plan',{seg:3,side:'above'})});
+Kit.wire('plc:top','equip:bottom',{color:'phys',...lab('actuates',{side:'right'})});
+Kit.wire('equip:top','sens:bottom',{color:'phys',...lab('measured',{side:'right'})});
+Kit.done();
+</script></body></html>

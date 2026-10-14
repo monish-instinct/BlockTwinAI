@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fig. 6 Prior-art coverage</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+  table.m{border-collapse:separate;border-spacing:3px;margin-top:16px;width:100%;table-layout:fixed}
+  table.m th{font-size:11.2px;font-weight:650;color:var(--body);line-height:1.22;vertical-align:bottom;padding:0 2px 6px;text-align:center}
+  table.m th.e{color:var(--ink)}
+  table.m th.e b{display:block;font-size:12.5px;color:var(--ink);margin-bottom:2px}
+  table.m td{height:30px;border-radius:5px;text-align:center;font-size:11.5px;font-weight:700}
+  table.m td.ref{text-align:left;font-weight:600;font-size:12.6px;color:var(--ink);padding-left:2px;line-height:1.2}
+  table.m td.ref small{display:block;font-weight:500;font-size:11.2px;color:var(--muted)}
+  .Y{background:#334155;color:#fff}
+  .P{background:#94a3b8;color:#fff}
+  .W{background:#e2e8f0;color:#475569}
+  .N{background:#fff;border:1px solid #e2e8f0}
+  .I{background:#6d28d9;color:#fff}
+  tr.grp td{height:auto;padding:10px 2px 2px;text-align:left;font-size:11.5px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-radius:0}
+  tr.inv td.ref{color:#6d28d9}
+  .gapcol{outline:2px dashed #be123c;outline-offset:1px}
+  .key{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--body)}
+  .key span{display:inline-flex;align-items:center;gap:6px}
+  .key i{display:inline-block;width:22px;height:16px;border-radius:4px}
+</style></head><body><div class="canvas">
+<div class="fig-title">Fig. 6 · Prior-art coverage of the nine claim elements</div>
+<div class="fig-sub">Coverage is partial and scattered. No reference fully discloses local repair with suffix re-simulation (E5), the pre-execution commitment (E7) or the controller's report check (E8), and none pairs plan repair with a ledger commitment beyond a plain log.</div>
+<table class="m" id="m"></table>
+<div class="key">
+  <span><i class="Y"></i>Disclosed</span><span><i class="P"></i>Partly disclosed</span><span><i class="W"></i>Weak or analogous</span><span><i class="N"></i>Not disclosed</span><span>† disclosed only outside industry (autonomous driving)</span>
+</div>
+<div class="note">E1 twin synced to sensors · E2 several generated plans · E3 each checked in the twin · E4 violation traced to causing actions · E5 bounded local repair with suffix re-simulation · E6 selection and authorisation · E7 one commitment before execution · E8 controller checks it · E9 execution evidence drives recalibration. Marks from claim-level reading of the documents listed in section 16; WO2026031506A1 could not be retrieved and is omitted.</div>
+</div>
+<script>
+const cols = [['E1','Twin synced'],['E2','Many plans'],['E3','Twin check'],['E4','Attribution'],['E5','Local repair'],['E6','Select, authorise'],['E7','Pre-commit'],['E8','Gate check'],['E9','Evidence loop']];
+const rows = [
+  ['g','Patents cited in the INTRO DOC'],
+  ['US20240202611A1','IEMS Solution, 2024','NNNNNPPNN'],
+  ['US12632093B2','NEC, granted 2026','PNNNNPNNP'],
+  ['CN118584927B','Shanghai Haida, 2024','PNPNNPNNN'],
+  ['KR102600657B1','Kim Jong-hyun, 2023','PNPNNNNNP'],
+  ['g','Closest prior art found in this search'],
+  ['US11774925B2','Johnson Controls, 2023','PNPNNPPPP'],
+  ['US12393180B2','Rockwell Automation, 2025','PNPNNPPPP'],
+  ['US20230421392A1','Mitsubishi Electric (MERL), 2023','NNNNNPPPW'],
+  ['US11960473B2','Fisher-Rosemount, 2024','NNNNNWPNP'],
+  ['US12140915B1','B. McCarson, 2024','PPWNNPNNW'],
+  ['CN122221642A','Huadian Caofeidian, 2026','YNPNNPNNP'],
+  ['CN118536781B','State Grid Zhejiang, 2024','NNNNNPNNP'],
+  ['arXiv 2608.09029','Agentic energy scheduling, 2026','NPPPPPWNN'],
+  ['arXiv 2505.02076','LLM agents + twin, 2025','PPYWNWNNW'],
+  ['arXiv 2511.03094','ALAS planning, 2025','NPPPPPWNW'],
+  ['arXiv 2401.02253','REDriver, 2024','NNPYPNNWN'],
+  ['arXiv 2608.19804','ADAPT HVAC diffusion, 2026','PPPWNPNNN'],
+  ['arXiv 2205.09991','Diffuser, 2022','NPNNWPNNN'],
+  ['g','This invention'],
+  ['VeriTwin','all nine, in one closed loop','IIIIIIIII'],
+];
+const t = document.getElementById('m');
+let h = '<colgroup><col style="width:210px">' + cols.map(() => '<col>').join('') + '</colgroup><tr><th></th>' + cols.map(([e, n]) => `<th class="e"><b>${e}</b>${n}</th>`).join('') + '</tr>';
+for (const r of rows) {
+  if (r[0] === 'g') { h += `<tr class="grp"><td colspan="10">${r[1]}</td></tr>`; continue; }
+  const inv = r[2].startsWith('I');
+  h += `<tr class="${inv ? 'inv' : ''}"><td class="ref">${r[0]}<small>${r[1]}</small></td>`;
+  [...r[2]].forEach((c, i) => {
+    const dag = (r[0] === 'arXiv 2401.02253' && i === 3) ? '†' : '';
+    const txt = {Y: 'Yes', P: 'Part', W: 'Weak', N: '', I: 'Yes'}[c];
+    h += `<td class="${c}">${txt}${dag}</td>`;
+  });
+  h += '</tr>';
+}
+t.innerHTML = h;
+const c = document.querySelector('.canvas'), H = Math.ceil(c.getBoundingClientRect().height);
+document.body.setAttribute('data-height', H);
+const st = document.createElement('style'); st.textContent = `@page{size:880px ${H}px;margin:0}`; document.head.appendChild(st);
+</script></body></html>

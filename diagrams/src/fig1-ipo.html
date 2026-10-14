@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fig. 1 Input, process, output</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .big-arrow{height:44px}
+  #process{padding-bottom:66px}
+  .proc{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto 1fr 1fr 1fr;gap:26px 54px;margin-left:24px;margin-right:6px}
+  .stage-h{font-size:14px;font-weight:750;color:var(--c);border-bottom:2px solid var(--c);padding-bottom:5px;margin-bottom:-8px;align-self:end}
+  .step{height:100%}
+  .step h4{font-size:16px}
+  .step p{font-size:14px;margin-top:5px}
+</style></head><body><div class="canvas">
+<div class="fig-title">Fig. 1 · Input → Process → Output</div>
+<div class="fig-sub">Eight inputs feed one closed loop that proposes, verifies, commits and executes a plan, then learns from what the plant actually did.</div>
+
+<div class="band t-data" id="inputs" style="margin-top:20px">
+  <div class="band-h">Inputs</div>
+  <div class="grid2">
+    <div class="card"><h4>Plant sensor readings</h4><p>Temperatures, flows, pressures and power meters, streamed live</p></div>
+    <div class="card"><h4>Equipment parameters</h4><p>Capacities, efficiency curves, ramp rates, minimum run and stop times</p></div>
+    <div class="card"><h4>Production schedule</h4><p>Orders, quantities, deadlines and machine routing</p></div>
+    <div class="card"><h4>Energy prices and tariffs</h4><p>Time-of-day rates, demand charge, grid carbon intensity</p></div>
+    <div class="card"><h4>Forecasts</h4><p>Weather, solar output, cooling and process load for the horizon</p></div>
+    <div class="card"><h4>Digital twin state</h4><p>Synchronised state x₀ and calibrated parameters θ</p></div>
+    <div class="card"><h4>Constraints and safety limits</h4><p>Equipment, production, comfort, grid and safety bounds</p></div>
+    <div class="card"><h4>Approval policy</h4><p>Auto-approve rules, approver roles and signing keys</p></div>
+  </div>
+</div>
+<div class="big-arrow"></div>
+
+<div class="band t-phys" id="process">
+  <div class="band-h">Process · one planning cycle</div>
+  <div class="proc">
+    <div class="stage-h t-data" style="grid-column:1;grid-row:1">A · Sense and propose</div>
+    <div class="stage-h t-gen" style="grid-column:2;grid-row:1">B · Verify and repair</div>
+    <div class="stage-h t-ledger" style="grid-column:3;grid-row:1">C · Commit, execute, learn</div>
+
+    <div class="card step t-data" id="s1" style="grid-column:1;grid-row:2"><div class="hrow"><span class="num">1</span><h4>Sync the twin</h4></div><p>Sensor data updates the current plant state x₀</p></div>
+    <div class="card step t-data" id="s2" style="grid-column:1;grid-row:3"><div class="hrow"><span class="num">2</span><h4>Generate N plans</h4></div><p>Generative model proposes candidate 24 h setpoint plans</p></div>
+    <div class="card step t-data" id="s3" style="grid-column:1;grid-row:4"><div class="hrow"><span class="num">3</span><h4>Simulate each plan</h4></div><p>Twin checks every constraint at every time step</p></div>
+
+    <div class="card step t-gen" id="s4" style="grid-column:2;grid-row:4"><div class="hrow"><span class="num">4</span><h4>Attribute violations</h4></div><p>Finds the earlier actions that caused each violation</p></div>
+    <div class="card step t-gen" id="s5" style="grid-column:2;grid-row:3"><div class="hrow"><span class="num">5</span><h4>Repair, re-simulate</h4></div><p>Changes only those actions; re-runs from the first change</p></div>
+    <div class="card step t-gen" id="s6" style="grid-column:2;grid-row:2"><div class="hrow"><span class="num">6</span><h4>Select the best</h4></div><p>Lowest cost among feasible plans; widest margin breaks ties</p></div>
+
+    <div class="card step t-ledger" id="s7" style="grid-column:3;grid-row:2"><div class="hrow"><span class="num">7</span><h4>Authorise, commit</h4></div><p>Approver signs; one Merkle root goes on the ledger</p></div>
+    <div class="card step t-ledger" id="s8" style="grid-column:3;grid-row:3"><div class="hrow"><span class="num">8</span><h4>Verify, execute</h4></div><p>Controller checks the commitment, then sends setpoints</p></div>
+    <div class="card step t-ledger" id="s9" style="grid-column:3;grid-row:4"><div class="hrow"><span class="num">9</span><h4>Monitor, recalibrate</h4></div><p>Telemetry vs plan is recorded; drift updates the twin</p></div>
+  </div>
+</div>
+<div class="big-arrow"></div>
+
+<div class="band t-ledger" id="outputs">
+  <div class="band-h">Outputs</div>
+  <div class="grid2">
+    <div class="card"><h4>Optimised operating plan</h4><p>Setpoints for every asset, every 15 min for 24 h</p></div>
+    <div class="card"><h4>Predicted energy and savings</h4><p>kWh, cost, kWh per unit, peak demand and CO₂ against baseline</p></div>
+    <div class="card"><h4>Constraint-validation report</h4><p>Margin of every constraint at every step, plus repairs made</p></div>
+    <div class="card"><h4>Approved control setpoints</h4><p>Signed commands that passed the controller gate</p></div>
+    <div class="card"><h4>Verifiable decision record</h4><p>On-chain commitment to plan, model, twin, report and approver</p></div>
+    <div class="card"><h4>Execution conformance proof</h4><p>Per-step telemetry against the plan, with deviations flagged</p></div>
+    <div class="card"><h4>Recalibrated twin version</h4><p>Updated parameters θ and their hash after drift</p></div>
+    <div class="card"><h4>Audit trail</h4><p>Any past plan can be re-verified from its hashes</p></div>
+  </div>
+</div>
+</div>
+<script src="kit.js"></script>
+<script>
+Kit.init();
+const P = Kit.rect('process'), S1 = Kit.rect('s1'), S9 = Kit.rect('s9'), S5 = Kit.rect('s5'), S4 = Kit.rect('s4');
+Kit.wire('inputs:bottom', 'process:top', {width: 2.4});
+Kit.wire('process:bottom', 'outputs:top', {width: 2.4});
+Kit.wire('s1:bottom', 's2:top', {color: 'data'});
+Kit.wire('s2:bottom', 's3:top', {color: 'data'});
+Kit.wire('s3:right', 's4:left', {color: 'gen'});
+Kit.wire('s4:top', 's5:bottom', {color: 'gen'});
+Kit.wire('s5:top', 's6:bottom', {color: 'gen'});
+Kit.wire('s6:right', 's7:left', {color: 'ledger'});
+Kit.wire('s7:bottom', 's8:top', {color: 'ledger'});
+Kit.wire('s8:bottom', 's9:top', {color: 'ledger'});
+// inner repair loop: 5 back to 4 while violations remain
+Kit.wire('s5:right:0.5', 's4:right:0.5', {color: 'gen', dash: '5 4', via: [{x: S5.r + 16}], label: 'repeat\n≤ K', side: 'right', fs: 12});
+// outer loop: 9 back to 1
+Kit.wire('s9:bottom', 's1:left', {color: 'line', via: [{y: S9.b + 26}, {x: S1.l - 14}], label: 'next cycle, or at once when drift is detected', seg: 1, side: 'below', fs: 12.5});
+Kit.done();
+</script></body></html>

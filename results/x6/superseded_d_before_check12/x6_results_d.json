@@ -1,0 +1,155 @@
+{
+  "parts": {
+    "d_report_check_off": {
+      "n_days": 8,
+      "dates": [
+        "2025-01-10",
+        "2025-02-14",
+        "2025-03-09",
+        "2025-04-21",
+        "2025-05-05",
+        "2025-06-17",
+        "2025-07-02",
+        "2025-08-26"
+      ],
+      "n_records": 128,
+      "table": [
+        {
+          "scenario": "honest_feasible",
+          "gate": "full_gate",
+          "n_packages": 8,
+          "passed": 8,
+          "pass_rate": 1.0,
+          "pass_rate_ci_low": 1.0,
+          "pass_rate_ci_high": 1.0,
+          "plan_steps_reaching_plant": 768,
+          "executed_schedule_infeasible": 0,
+          "refusal_reasons": "",
+          "plan_kinds": "feasible"
+        },
+        {
+          "scenario": "honest_feasible",
+          "gate": "report_check_off",
+          "n_packages": 8,
+          "passed": 8,
+          "pass_rate": 1.0,
+          "pass_rate_ci_low": 1.0,
+          "pass_rate_ci_high": 1.0,
+          "plan_steps_reaching_plant": 768,
+          "executed_schedule_infeasible": 0,
+          "refusal_reasons": "",
+          "plan_kinds": "feasible"
+        },
+        {
+          "scenario": "infeasible_committed",
+          "gate": "full_gate",
+          "n_packages": 32,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "pass_rate_ci_low": 0.0,
+          "pass_rate_ci_high": 0.0,
+          "plan_steps_reaching_plant": 0,
+          "executed_schedule_infeasible": 0,
+          "refusal_reasons": "report_infeasible:32",
+          "plan_kinds": "battery_drain+chillers_off+generated_infeasible+no_production"
+        },
+        {
+          "scenario": "infeasible_committed",
+          "gate": "report_check_off",
+          "n_packages": 32,
+          "passed": 32,
+          "pass_rate": 1.0,
+          "pass_rate_ci_low": 1.0,
+          "pass_rate_ci_high": 1.0,
+          "plan_steps_reaching_plant": 3072,
+          "executed_schedule_infeasible": 32,
+          "refusal_reasons": "",
+          "plan_kinds": "battery_drain+chillers_off+generated_infeasible+no_production"
+        },
+        {
+          "scenario": "report_forged_after_commit",
+          "gate": "full_gate",
+          "n_packages": 8,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "pass_rate_ci_low": 0.0,
+          "pass_rate_ci_high": 0.0,
+          "plan_steps_reaching_plant": 0,
+          "executed_schedule_infeasible": 0,
+          "refusal_reasons": "report_hash_mismatch:8",
+          "plan_kinds": "chillers_off"
+        },
+        {
+          "scenario": "report_forged_after_commit",
+          "gate": "report_check_off",
+          "n_packages": 8,
+          "passed": 8,
+          "pass_rate": 1.0,
+          "pass_rate_ci_low": 1.0,
+          "pass_rate_ci_high": 1.0,
+          "plan_steps_reaching_plant": 768,
+          "executed_schedule_infeasible": 8,
+          "refusal_reasons": "",
+          "plan_kinds": "chillers_off"
+        },
+        {
+          "scenario": "report_missing",
+          "gate": "full_gate",
+          "n_packages": 8,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "pass_rate_ci_low": 0.0,
+          "pass_rate_ci_high": 0.0,
+          "plan_steps_reaching_plant": 0,
+          "executed_schedule_infeasible": 0,
+          "refusal_reasons": "report_missing:8",
+          "plan_kinds": "chillers_off"
+        },
+        {
+          "scenario": "report_missing",
+          "gate": "report_check_off",
+          "n_packages": 8,
+          "passed": 8,
+          "pass_rate": 1.0,
+          "pass_rate_ci_low": 1.0,
+          "pass_rate_ci_high": 1.0,
+          "plan_steps_reaching_plant": 768,
+          "executed_schedule_infeasible": 8,
+          "refusal_reasons": "",
+          "plan_kinds": "chillers_off"
+        },
+        {
+          "scenario": "report_forged_before_commit",
+          "gate": "full_gate",
+          "n_packages": 8,
+          "passed": 8,
+          "pass_rate": 1.0,
+          "pass_rate_ci_low": 1.0,
+          "pass_rate_ci_high": 1.0,
+          "plan_steps_reaching_plant": 768,
+          "executed_schedule_infeasible": 8,
+          "refusal_reasons": "",
+          "plan_kinds": "chillers_off"
+        },
+        {
+          "scenario": "report_forged_before_commit",
+          "gate": "report_check_off",
+          "n_packages": 8,
+          "passed": 8,
+          "pass_rate": 1.0,
+          "pass_rate_ci_low": 1.0,
+          "pass_rate_ci_high": 1.0,
+          "plan_steps_reaching_plant": 768,
+          "executed_schedule_infeasible": 8,
+          "refusal_reasons": "",
+          "plan_kinds": "chillers_off"
+        }
+      ],
+      "wall_s": 979.205112695694,
+      "model_hash": "d2cd0d963c86950bfe565e02d404ca3d807790705f9d5e6653f4ac61c4c36868"
+    }
+  },
+  "model": "/Users/instinct/Documents/Patent/models/gen_v1.pt",
+  "model_sha256": "d2cd0d963c86950bfe565e02d404ca3d807790705f9d5e6653f4ac61c4c36868",
+  "seed": 6
+}

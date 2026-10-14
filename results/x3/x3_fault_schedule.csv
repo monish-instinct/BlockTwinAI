@@ -1,0 +1,7 @@
+fid,kind,target,day,start_step,end_step,magnitude
+fouling_ch1,chiller_fouling,chiller1,1,0,768,1.0
+fouling_ch2,chiller_fouling,chiller2,1,0,768,1.0
+breakdown_m1,machine_breakdown,m1,5,36,52,0.0
+breakdown_m3,machine_breakdown,m3,10,40,60,0.0
+pv_error_1,pv_derate,pv,7,28,72,0.6
+pv_error_2,pv_derate,pv,12,28,72,0.45

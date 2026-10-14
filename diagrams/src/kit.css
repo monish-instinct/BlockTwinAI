@@ -1,0 +1,39 @@
+/* Shared look for all VeriTwin figures. Colour = layer, used the same way in every figure. */
+:root{
+  --ink:#0f172a; --body:#334155; --muted:#64748b; --line:#475569; --grid:#e2e8f0;
+  --phys:#475569; --phys-bg:#f8fafc;
+  --data:#0e7490; --data-bg:#ecfeff;
+  --gen:#6d28d9;  --gen-bg:#f5f3ff;
+  --gov:#b45309;  --gov-bg:#fffbeb;
+  --ledger:#047857; --ledger-bg:#ecfdf5;
+  --exec:#be123c; --exec-bg:#fff1f2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+body{background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.canvas{position:relative;width:880px;padding:28px 32px 30px}
+.fig-title{font-size:25px;font-weight:700;letter-spacing:-0.01em}
+.fig-sub{font-size:15.5px;color:var(--body);margin-top:6px;line-height:1.4;max-width:800px}
+
+.t-phys{--c:var(--phys);--cbg:var(--phys-bg)}
+.t-data{--c:var(--data);--cbg:var(--data-bg)}
+.t-gen{--c:var(--gen);--cbg:var(--gen-bg)}
+.t-gov{--c:var(--gov);--cbg:var(--gov-bg)}
+.t-ledger{--c:var(--ledger);--cbg:var(--ledger-bg)}
+.t-exec{--c:var(--exec);--cbg:var(--exec-bg)}
+
+.band{position:relative;border-radius:14px;padding:14px 16px 16px;background:var(--cbg);border:1.5px solid color-mix(in srgb,var(--c) 38%,white)}
+.band-h{font-size:12.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--c);margin-bottom:10px}
+.card{position:relative;background:#fff;border:1.5px solid color-mix(in srgb,var(--c,var(--line)) 55%,white);border-radius:10px;padding:9px 12px 10px}
+.card h4{font-size:16px;font-weight:650;line-height:1.25;color:var(--ink)}
+.card p{font-size:14px;color:var(--body);line-height:1.35;margin-top:3px}
+.card .tag{font-size:12px;font-weight:700;color:var(--c);letter-spacing:.04em}
+.num{display:inline-flex;align-items:center;justify-content:center;min-width:23px;height:23px;border-radius:12px;font-size:12.5px;font-weight:750;color:#fff;background:var(--c);margin-right:8px;flex:none}
+.hrow{display:flex;align-items:center}
+.dashed{border-style:dashed}
+.wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.wires text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:13px;color:var(--body)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--cbg);border:1.5px solid var(--c)}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.4}

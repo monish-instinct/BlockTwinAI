@@ -1,0 +1,44 @@
+[
+  {
+    "method": "initial",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 5,
+    "n_infeasible_plans": 5,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "qp",
+    "constraint": "chiller_min_plr",
+    "n_plans_violating": 1,
+    "n_infeasible_plans": 1,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "inpaint",
+    "constraint": "(none)",
+    "n_plans_violating": 0,
+    "n_infeasible_plans": 0,
+    "frac_of_infeasible": null
+  },
+  {
+    "method": "rejection",
+    "constraint": "tes_soc_min",
+    "n_plans_violating": 5,
+    "n_infeasible_plans": 5,
+    "frac_of_infeasible": 1.0
+  },
+  {
+    "method": "regeneration",
+    "constraint": "(none)",
+    "n_plans_violating": 0,
+    "n_infeasible_plans": 0,
+    "frac_of_infeasible": null
+  },
+  {
+    "method": "global",
+    "constraint": "(none)",
+    "n_plans_violating": 0,
+    "n_infeasible_plans": 0,
+    "frac_of_infeasible": null
+  }
+]

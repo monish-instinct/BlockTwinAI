@@ -1,0 +1,2686 @@
+{
+  "date": "2025-01-11",
+  "day_idx": 1,
+  "start": 0,
+  "n": 32,
+  "settings": {
+    "model": "models/gen_v1.pt",
+    "n": 32,
+    "seed": 2026,
+    "params": "/Users/instinct/Documents/Patent/params/twin_params_v1.json",
+    "n_inpaint": 8,
+    "regen_batch": 8,
+    "methods": [
+      "qp",
+      "inpaint",
+      "rejection",
+      "regeneration",
+      "global"
+    ],
+    "arm": "actual",
+    "project": true,
+    "code_hash": "fb923629ad131ca4b19dbb1f9ccc357a927cfb97d8659d799da3b226bd8aff23"
+  },
+  "model_hash": "d2cd0d963c86950bfe565e02d404ca3d807790705f9d5e6653f4ac61c4c36868",
+  "x0": [
+    0.299527689436322,
+    0.4736703317115444,
+    0.0,
+    0.0,
+    0.0,
+    290.7447404109238,
+    0.0
+  ],
+  "hist_feasible": true,
+  "arm": "actual",
+  "mismatch": null,
+  "n_initially_feasible": 1,
+  "initial_violated": [
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ],
+    [
+      "tes_soc_min"
+    ]
+  ],
+  "initial_best_cost_inr": 70630.32440727785,
+  "shared_step_evals": 3072,
+  "gen_wall_s": 0.6730540419957833,
+  "rate_wall_s": 0.0028032499976688996,
+  "methods": {
+    "qp": {
+      "n_feasible": 2,
+      "yield": 0.0625,
+      "n_repaired": 1,
+      "method_step_evals": 52236,
+      "total_step_evals": 55308,
+      "method_wall_s": 6.247305332988617,
+      "total_wall_s": 6.923162624982069,
+      "step_evals_per_feasible": 27654.0,
+      "wall_s_per_feasible": 3.4615813124910346,
+      "best_cost_inr": 70485.53331758002,
+      "selected": 22,
+      "smooth_selected": 0.042293866137678354,
+      "smooth_mean_feasible": 0.03993028576036957,
+      "candidates": [
+        {
+          "cand": 0,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1418,
+          "jac_step_evals": 1021,
+          "wall_s": 0.07367737499589566,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.999270613672264,
+          "total_cost_inr": 70317.47016635533,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.999270613672264
+        },
+        {
+          "cand": 1,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2287,
+          "jac_step_evals": 1793,
+          "wall_s": 0.14417250000406057,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.0299911464401794,
+          "total_cost_inr": 72520.10344221468,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -2.0299911464401794
+        },
+        {
+          "cand": 2,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1230,
+          "jac_step_evals": 849,
+          "wall_s": 0.15951545900315978,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.8798862157845324,
+          "total_cost_inr": 71898.35967261155,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.8798862157845324
+        },
+        {
+          "cand": 3,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 795,
+          "jac_step_evals": 429,
+          "wall_s": 0.154446625005221,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.9733781770519776,
+          "total_cost_inr": 70794.65566059497,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.9733781770519776
+        },
+        {
+          "cand": 4,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2084,
+          "jac_step_evals": 1611,
+          "wall_s": 0.2112456249888055,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.0123227665851506,
+          "total_cost_inr": 71037.90895054761,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -2.0123227665851506
+        },
+        {
+          "cand": 5,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 635,
+          "jac_step_evals": 261,
+          "wall_s": 0.1305357919918606,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.679598029024075,
+          "total_cost_inr": 71290.64995358486,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.679598029024075
+        },
+        {
+          "cand": 6,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2526,
+          "jac_step_evals": 2016,
+          "wall_s": 0.152804165991256,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.7779004361931008,
+          "total_cost_inr": 72826.07032852176,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.7779004361931008
+        },
+        {
+          "cand": 7,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2495,
+          "jac_step_evals": 1989,
+          "wall_s": 0.22274824998748954,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.1044864111216874,
+          "total_cost_inr": 72657.77538352148,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.1044864111216874
+        },
+        {
+          "cand": 8,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1854,
+          "jac_step_evals": 1399,
+          "wall_s": 0.18636183300986886,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.9779002728319588,
+          "total_cost_inr": 69244.95451341118,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.9779002728319588
+        },
+        {
+          "cand": 9,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1404,
+          "jac_step_evals": 990,
+          "wall_s": 0.1470885000017006,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.881105308869143,
+          "total_cost_inr": 72136.01182035398,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.881105308869143
+        },
+        {
+          "cand": 10,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 457,
+          "jac_step_evals": 101,
+          "wall_s": 0.13337187499564607,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.22562594064910343,
+          "total_cost_inr": 69517.22171047647,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.22562594064910343
+        },
+        {
+          "cand": 11,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1997,
+          "jac_step_evals": 1533,
+          "wall_s": 0.1487326250062324,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.931728319616173,
+          "total_cost_inr": 72484.10160291413,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.931728319616173
+        },
+        {
+          "cand": 12,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 585,
+          "jac_step_evals": 226,
+          "wall_s": 0.07810708301258273,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.1504975651070366,
+          "total_cost_inr": 71355.41115167254,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.1504975651070366
+        },
+        {
+          "cand": 13,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1222,
+          "jac_step_evals": 835,
+          "wall_s": 0.11122520800563507,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.981317590662999,
+          "total_cost_inr": 71042.36444926664,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.981317590662999
+        },
+        {
+          "cand": 14,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 893,
+          "jac_step_evals": 515,
+          "wall_s": 0.15943745900585782,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.8086809194281899,
+          "total_cost_inr": 71142.16495562738,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.8086809194281899
+        },
+        {
+          "cand": 15,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1051,
+          "jac_step_evals": 673,
+          "wall_s": 0.15983704199607018,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.4360499560669158,
+          "total_cost_inr": 70470.04848075048,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.4360499560669158
+        },
+        {
+          "cand": 16,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2106,
+          "jac_step_evals": 1624,
+          "wall_s": 0.18480320800154004,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.8962894155210617,
+          "total_cost_inr": 72097.94293872669,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.8962894155210617
+        },
+        {
+          "cand": 17,
+          "feasible": true,
+          "initially_feasible": true,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0,
+          "rounds": 0,
+          "max_draws": 0,
+          "total_cost_inr": 70630.32440727785,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 18,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2421,
+          "jac_step_evals": 1929,
+          "wall_s": 0.2813153329916531,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.976989111283342,
+          "total_cost_inr": 69641.9808476376,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.976989111283342
+        },
+        {
+          "cand": 19,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 956,
+          "jac_step_evals": 586,
+          "wall_s": 0.1639887500059558,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.004033688177505,
+          "total_cost_inr": 69877.15636481562,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -2.004033688177505
+        },
+        {
+          "cand": 20,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1377,
+          "jac_step_evals": 991,
+          "wall_s": 0.13662825000938028,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.9503370125840231,
+          "total_cost_inr": 70605.55663934915,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.9503370125840231
+        },
+        {
+          "cand": 21,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2496,
+          "jac_step_evals": 2000,
+          "wall_s": 0.31287158399936743,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.0142051120953486,
+          "total_cost_inr": 71481.03993700241,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -2.0142051120953486
+        },
+        {
+          "cand": 22,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1321,
+          "jac_step_evals": 1176,
+          "wall_s": 0.12434804199438076,
+          "rounds": 1,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 70485.53331758002,
+          "violated": [],
+          "min_slack": 0.02000000000000335
+        },
+        {
+          "cand": 23,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 972,
+          "jac_step_evals": 573,
+          "wall_s": 0.16042354099045042,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.9913702325915905,
+          "total_cost_inr": 71500.22982505146,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.9913702325915905
+        },
+        {
+          "cand": 24,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1561,
+          "jac_step_evals": 1177,
+          "wall_s": 0.20569666699157096,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.14182209417084313,
+          "total_cost_inr": 68957.99445792352,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -0.14182209417084313
+        },
+        {
+          "cand": 25,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2613,
+          "jac_step_evals": 2097,
+          "wall_s": 0.3176841249951394,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.8832913311439845,
+          "total_cost_inr": 71881.16023353672,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.8832913311439845
+        },
+        {
+          "cand": 26,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2503,
+          "jac_step_evals": 1993,
+          "wall_s": 0.4085101249947911,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.0374615228334583,
+          "total_cost_inr": 72093.06207554562,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -2.0374615228334583
+        },
+        {
+          "cand": 27,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2664,
+          "jac_step_evals": 2131,
+          "wall_s": 0.37180841600638814,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.5511860931899384,
+          "total_cost_inr": 71834.99119959232,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.5511860931899384
+        },
+        {
+          "cand": 28,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2556,
+          "jac_step_evals": 2045,
+          "wall_s": 0.29240770800970495,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.9418361474603452,
+          "total_cost_inr": 71882.52153018305,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.9418361474603452
+        },
+        {
+          "cand": 29,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 845,
+          "jac_step_evals": 467,
+          "wall_s": 0.16470516700064763,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.9197562603355476,
+          "total_cost_inr": 72498.40954179001,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.9197562603355476
+        },
+        {
+          "cand": 30,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2521,
+          "jac_step_evals": 2015,
+          "wall_s": 0.46135137499368284,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.5494941919429033,
+          "total_cost_inr": 72133.18741125416,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.5494941919429033
+        },
+        {
+          "cand": 31,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2391,
+          "jac_step_evals": 1891,
+          "wall_s": 0.2874556250026217,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.0316636242561854,
+          "total_cost_inr": 71161.4156620314,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -2.0316636242561854
+        }
+      ]
+    },
+    "inpaint": {
+      "n_feasible": 9,
+      "yield": 0.28125,
+      "n_repaired": 8,
+      "method_step_evals": 71979,
+      "total_step_evals": 75051,
+      "method_wall_s": 70.99861374896136,
+      "total_wall_s": 71.67447104095481,
+      "step_evals_per_feasible": 8339.0,
+      "wall_s_per_feasible": 7.963830115661646,
+      "best_cost_inr": 69292.66850929259,
+      "selected": 24,
+      "smooth_selected": 0.048333544765682405,
+      "smooth_mean_feasible": 0.04492688796570675,
+      "candidates": [
+        {
+          "cand": 0,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1992,
+          "jac_step_evals": 732,
+          "wall_s": 2.3211815829999978,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.4762388747750972,
+          "total_cost_inr": 70406.29749470054,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.4762388747750972
+        },
+        {
+          "cand": 1,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 3600,
+          "jac_step_evals": 1449,
+          "wall_s": 2.602044957995531,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.9404053103503845,
+          "total_cost_inr": 72450.72289869467,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.9404053103503845
+        },
+        {
+          "cand": 2,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 432,
+          "jac_step_evals": 0,
+          "wall_s": 0.8548774999944726,
+          "rounds": 1,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 71670.27394901366,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 3,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1401,
+          "jac_step_evals": 357,
+          "wall_s": 2.5464458339993143,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.0400594148462796,
+          "total_cost_inr": 70778.22409530861,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.0400594148462796
+        },
+        {
+          "cand": 4,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 592,
+          "jac_step_evals": 0,
+          "wall_s": 0.7917896669969196,
+          "rounds": 1,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 70482.92147559862,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 5,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1323,
+          "jac_step_evals": 261,
+          "wall_s": 2.5289322919998085,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.5953652873288633,
+          "total_cost_inr": 71301.54258656567,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.5953652873288633
+        },
+        {
+          "cand": 6,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4322,
+          "jac_step_evals": 2018,
+          "wall_s": 2.4800927079922985,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.165146458038785,
+          "total_cost_inr": 72787.9442520696,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.165146458038785
+        },
+        {
+          "cand": 7,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 3690,
+          "jac_step_evals": 1449,
+          "wall_s": 2.591470624989597,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.3990347500216939,
+          "total_cost_inr": 72572.00091485395,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.3990347500216939
+        },
+        {
+          "cand": 8,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 544,
+          "jac_step_evals": 0,
+          "wall_s": 0.8030499580054311,
+          "rounds": 1,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 70133.53114205893,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 9,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1964,
+          "jac_step_evals": 686,
+          "wall_s": 2.5854907920002006,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.3475998424129284,
+          "total_cost_inr": 72243.9414327697,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.3475998424129284
+        },
+        {
+          "cand": 10,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1011,
+          "jac_step_evals": 102,
+          "wall_s": 2.580486708000535,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.11218837995171142,
+          "total_cost_inr": 69511.8707565576,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.11218837995171142
+        },
+        {
+          "cand": 11,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2825,
+          "jac_step_evals": 944,
+          "wall_s": 2.432487875004881,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.59746740638321,
+          "total_cost_inr": 72450.0682405635,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.59746740638321
+        },
+        {
+          "cand": 12,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1036,
+          "jac_step_evals": 136,
+          "wall_s": 2.37456604099134,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.6639704270278292,
+          "total_cost_inr": 71346.03409334875,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.6639704270278292
+        },
+        {
+          "cand": 13,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1866,
+          "jac_step_evals": 696,
+          "wall_s": 2.5563051250064746,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.6981596525029906,
+          "total_cost_inr": 71673.57353122233,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.6981596525029906
+        },
+        {
+          "cand": 14,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 416,
+          "jac_step_evals": 0,
+          "wall_s": 0.905451875005383,
+          "rounds": 1,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 70899.81547336053,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 15,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1631,
+          "jac_step_evals": 560,
+          "wall_s": 2.745070749995648,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.9637966682349753,
+          "total_cost_inr": 70487.41330915916,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.9637966682349753
+        },
+        {
+          "cand": 16,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 616,
+          "jac_step_evals": 0,
+          "wall_s": 0.811189583997475,
+          "rounds": 1,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 71485.73516764479,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 17,
+          "feasible": true,
+          "initially_feasible": true,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0,
+          "rounds": 0,
+          "max_draws": 0,
+          "total_cost_inr": 70630.32440727785,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 18,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4103,
+          "jac_step_evals": 1934,
+          "wall_s": 2.7955880420049652,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.0775741063185764,
+          "total_cost_inr": 69829.9315583348,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -2.0775741063185764
+        },
+        {
+          "cand": 19,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1489,
+          "jac_step_evals": 553,
+          "wall_s": 2.598016916992492,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.903955030908027,
+          "total_cost_inr": 69802.79191029852,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.903955030908027
+        },
+        {
+          "cand": 20,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1277,
+          "jac_step_evals": 470,
+          "wall_s": 2.852738625006168,
+          "rounds": 2,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 71093.1553573902,
+          "violated": [],
+          "min_slack": 0.0018430766575749935
+        },
+        {
+          "cand": 21,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4103,
+          "jac_step_evals": 1934,
+          "wall_s": 2.406221249999362,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.6929953560266635,
+          "total_cost_inr": 71479.93791574807,
+          "violated": [
+            "chiller_min_plr",
+            "tes_charge_temp"
+          ],
+          "min_slack": -1.6929953560266635
+        },
+        {
+          "cand": 22,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1821,
+          "jac_step_evals": 980,
+          "wall_s": 1.818441499999608,
+          "rounds": 2,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 70507.39864781567,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 23,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2086,
+          "jac_step_evals": 898,
+          "wall_s": 2.6064202499983367,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 2.13979766025678,
+          "total_cost_inr": 70910.82800660974,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.13979766025678
+        },
+        {
+          "cand": 24,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 754,
+          "jac_step_evals": 235,
+          "wall_s": 0.8233759169961559,
+          "rounds": 1,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 69292.66850929259,
+          "violated": [],
+          "min_slack": 0.019999999999997242
+        },
+        {
+          "cand": 25,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4362,
+          "jac_step_evals": 2022,
+          "wall_s": 2.8244643329962855,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.8625608489957092,
+          "total_cost_inr": 71827.95081175736,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.8625608489957092
+        },
+        {
+          "cand": 26,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4289,
+          "jac_step_evals": 1994,
+          "wall_s": 2.7684976250020554,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.5648594376230756,
+          "total_cost_inr": 72113.04548472379,
+          "violated": [
+            "chiller_min_plr",
+            "tes_charge_temp"
+          ],
+          "min_slack": -1.5648594376230756
+        },
+        {
+          "cand": 27,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4634,
+          "jac_step_evals": 2132,
+          "wall_s": 2.9746391660009976,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.5517816523470256,
+          "total_cost_inr": 71836.35072396796,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.5517816523470256
+        },
+        {
+          "cand": 28,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4256,
+          "jac_step_evals": 1970,
+          "wall_s": 2.6891142499953276,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.783374113542837,
+          "total_cost_inr": 71868.23823285387,
+          "violated": [
+            "chiller_min_plr",
+            "tes_charge_temp"
+          ],
+          "min_slack": -1.783374113542837
+        },
+        {
+          "cand": 29,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1284,
+          "jac_step_evals": 240,
+          "wall_s": 3.6062255409924546,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.2817054561104386,
+          "total_cost_inr": 72506.13282694809,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.2817054561104386
+        },
+        {
+          "cand": 30,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4163,
+          "jac_step_evals": 1940,
+          "wall_s": 2.930306082998868,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.8096359281498114,
+          "total_cost_inr": 72102.11462536971,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.8096359281498114
+        },
+        {
+          "cand": 31,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4097,
+          "jac_step_evals": 1892,
+          "wall_s": 2.7936303750029765,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 1.2903894756756087,
+          "total_cost_inr": 71111.85644284962,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -1.2903894756756087
+        }
+      ]
+    },
+    "rejection": {
+      "n_feasible": 1,
+      "yield": 0.03125,
+      "n_repaired": 0,
+      "method_step_evals": 0,
+      "total_step_evals": 3072,
+      "method_wall_s": 0.01110899900959339,
+      "total_wall_s": 0.6869662910030456,
+      "step_evals_per_feasible": 3072.0,
+      "wall_s_per_feasible": 0.6869662910030456,
+      "best_cost_inr": 70630.32440727785,
+      "selected": 17,
+      "smooth_selected": 0.03756670538306079,
+      "smooth_mean_feasible": 0.03756670538306079,
+      "candidates": [
+        {
+          "cand": 0,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00012783400597982109,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1481272260568147,
+          "total_cost_inr": 69711.59945790777,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1481272260568147
+        },
+        {
+          "cand": 1,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0004078330093761906,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1805166382243413,
+          "total_cost_inr": 71227.18372749572,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1805166382243413
+        },
+        {
+          "cand": 2,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00028175000625196844,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.0222573233838883,
+          "total_cost_inr": 71431.93356945271,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.0222573233838883
+        },
+        {
+          "cand": 3,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002574579993961379,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1208281942316916,
+          "total_cost_inr": 69951.76610020071,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1208281942316916
+        },
+        {
+          "cand": 4,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002125000028172508,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1618884314227116,
+          "total_cost_inr": 70184.19416319217,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1618884314227116
+        },
+        {
+          "cand": 5,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00014525000005960464,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.811088569173788,
+          "total_cost_inr": 70360.7177445672,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.811088569173788
+        },
+        {
+          "cand": 6,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00027600000612437725,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.9147312112761097,
+          "total_cost_inr": 71278.41654277238,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.9147312112761097
+        },
+        {
+          "cand": 7,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002462499978719279,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.2047342661641425,
+          "total_cost_inr": 71225.97197371145,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.2047342661641425
+        },
+        {
+          "cand": 8,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00023587500618305057,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.125595950871375,
+          "total_cost_inr": 68453.33863576183,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.125595950871375
+        },
+        {
+          "cand": 9,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002243329945486039,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.023542643162891,
+          "total_cost_inr": 71431.72268933749,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.023542643162891
+        },
+        {
+          "cand": 10,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0001931669976329431,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 0.2781300880746962,
+          "total_cost_inr": 68942.84124700078,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -0.2781300880746962
+        },
+        {
+          "cand": 11,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00015020799764897674,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.076915726651833,
+          "total_cost_inr": 71997.22911912925,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.076915726651833
+        },
+        {
+          "cand": 12,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00019058299949392676,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.2532449558059422,
+          "total_cost_inr": 70621.7207997647,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.2532449558059422
+        },
+        {
+          "cand": 13,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.000246291994699277,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1291989129870768,
+          "total_cost_inr": 70262.61006078974,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1291989129870768
+        },
+        {
+          "cand": 14,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002616660058265552,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.9471838306935123,
+          "total_cost_inr": 69912.64311571073,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.9471838306935123
+        },
+        {
+          "cand": 15,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0003251249872846529,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.5543098545202698,
+          "total_cost_inr": 69941.01592329574,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.5543098545202698
+        },
+        {
+          "cand": 16,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002410000015515834,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.03955161971483,
+          "total_cost_inr": 71076.19590404053,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.03955161971483
+        },
+        {
+          "cand": 17,
+          "feasible": true,
+          "initially_feasible": true,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0,
+          "rounds": 0,
+          "max_draws": 0,
+          "total_cost_inr": 70630.32440727785,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 18,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002835000050254166,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1246352908733113,
+          "total_cost_inr": 68317.99243534017,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1246352908733113
+        },
+        {
+          "cand": 19,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002691669942578301,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1531490524847725,
+          "total_cost_inr": 69181.99409826464,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1531490524847725
+        },
+        {
+          "cand": 20,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0014048329903744161,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.096535328661605,
+          "total_cost_inr": 70105.2694876764,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.096535328661605
+        },
+        {
+          "cand": 21,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00027966700145043433,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1638730345229296,
+          "total_cost_inr": 70157.50708707761,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1638730345229296
+        },
+        {
+          "cand": 22,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002608330105431378,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.2378873633754046,
+          "total_cost_inr": 70104.11843243943,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.2378873633754046
+        },
+        {
+          "cand": 23,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0004697499971371144,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.13979766025678,
+          "total_cost_inr": 70910.82800660974,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.13979766025678
+        },
+        {
+          "cand": 24,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0002552499936427921,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.9610257565330351,
+          "total_cost_inr": 68568.79171667837,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.9610257565330351
+        },
+        {
+          "cand": 25,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0010995420016115531,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.025847420134115,
+          "total_cost_inr": 70414.08451965236,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.025847420134115
+        },
+        {
+          "cand": 26,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00030833299388177693,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.1883928395219057,
+          "total_cost_inr": 70485.6219001135,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.1883928395219057
+        },
+        {
+          "cand": 27,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.00030241700005717576,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.675700711535268,
+          "total_cost_inr": 70626.45383213794,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.675700711535268
+        },
+        {
+          "cand": 28,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0004007500101579353,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.08757265778765,
+          "total_cost_inr": 70288.35522456419,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.08757265778765
+        },
+        {
+          "cand": 29,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0005172910023247823,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.0642932905286138,
+          "total_cost_inr": 71428.17448404044,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.0642932905286138
+        },
+        {
+          "cand": 30,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0003495419950922951,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 1.6739168984988544,
+          "total_cost_inr": 70513.8156646181,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.6739168984988544
+        },
+        {
+          "cand": 31,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0008850000012898818,
+          "rounds": 0,
+          "max_draws": 0,
+          "max_margin": 2.182279972660399,
+          "total_cost_inr": 69737.53255823208,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -2.182279972660399
+        }
+      ]
+    },
+    "regeneration": {
+      "n_feasible": 27,
+      "yield": 0.84375,
+      "n_repaired": 26,
+      "method_step_evals": 39456,
+      "total_step_evals": 42528,
+      "method_wall_s": 15.272502252002596,
+      "total_wall_s": 15.948359543996048,
+      "step_evals_per_feasible": 1575.111111111111,
+      "wall_s_per_feasible": 0.5906799831109647,
+      "best_cost_inr": 68556.85765955053,
+      "selected": 16,
+      "smooth_selected": 0.03784379928725217,
+      "smooth_mean_feasible": 0.046819755694912576,
+      "candidates": [
+        {
+          "cand": 0,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.23776929201267194,
+          "rounds": 1,
+          "max_draws": 21,
+          "max_margin": 0.0,
+          "total_cost_inr": 73227.4356469707,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 1,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 3648,
+          "jac_step_evals": 0,
+          "wall_s": 1.9216860000015004,
+          "rounds": 5,
+          "max_draws": 38,
+          "max_margin": 0.0,
+          "total_cost_inr": 71079.61086049263,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 2,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1248,
+          "jac_step_evals": 0,
+          "wall_s": 0.951098457997432,
+          "rounds": 2,
+          "max_draws": 13,
+          "max_margin": 1.2872367627805226,
+          "total_cost_inr": 70381.36470002944,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.2872367627805226
+        },
+        {
+          "cand": 3,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.21790062499349006,
+          "rounds": 1,
+          "max_draws": 15,
+          "max_margin": 0.0,
+          "total_cost_inr": 70335.65639774178,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 4,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.27572150000196416,
+          "rounds": 1,
+          "max_draws": 22,
+          "max_margin": 0.0,
+          "total_cost_inr": 71000.68969538505,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 5,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.23565087500901427,
+          "rounds": 1,
+          "max_draws": 14,
+          "max_margin": 0.0,
+          "total_cost_inr": 71514.17079618707,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 6,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.2380014999944251,
+          "rounds": 1,
+          "max_draws": 46,
+          "max_margin": 0.0,
+          "total_cost_inr": 71803.62102777937,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 7,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.21345433399255853,
+          "rounds": 1,
+          "max_draws": 39,
+          "max_margin": 0.0,
+          "total_cost_inr": 69945.3739307314,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 8,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1536,
+          "jac_step_evals": 0,
+          "wall_s": 0.45839487499324605,
+          "rounds": 2,
+          "max_draws": 20,
+          "max_margin": 0.0,
+          "total_cost_inr": 71804.360142623,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 9,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.18733741600590292,
+          "rounds": 1,
+          "max_draws": 21,
+          "max_margin": 0.0,
+          "total_cost_inr": 70128.00991908513,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 10,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1056,
+          "jac_step_evals": 0,
+          "wall_s": 0.44914866700128186,
+          "rounds": 2,
+          "max_draws": 11,
+          "max_margin": 0.2781300880746962,
+          "total_cost_inr": 68942.84124700078,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -0.2781300880746962
+        },
+        {
+          "cand": 11,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1536,
+          "jac_step_evals": 0,
+          "wall_s": 0.47523408400593325,
+          "rounds": 2,
+          "max_draws": 30,
+          "max_margin": 0.0,
+          "total_cost_inr": 70451.41223159365,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 12,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.24491599999601021,
+          "rounds": 1,
+          "max_draws": 11,
+          "max_margin": 0.0,
+          "total_cost_inr": 70655.4507102648,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 13,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1920,
+          "jac_step_evals": 0,
+          "wall_s": 0.8595390830014367,
+          "rounds": 3,
+          "max_draws": 20,
+          "max_margin": 0.10788896299539108,
+          "total_cost_inr": 70121.08505709622,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -0.10788896299539108
+        },
+        {
+          "cand": 14,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 960,
+          "jac_step_evals": 0,
+          "wall_s": 0.4181764170061797,
+          "rounds": 2,
+          "max_draws": 10,
+          "max_margin": 1.3142486063711467,
+          "total_cost_inr": 69856.33377516134,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -1.3142486063711467
+        },
+        {
+          "cand": 15,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 1632,
+          "jac_step_evals": 0,
+          "wall_s": 1.1240184159978526,
+          "rounds": 3,
+          "max_draws": 17,
+          "max_margin": 0.37088393909353645,
+          "total_cost_inr": 68997.00002069674,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -0.37088393909353645
+        },
+        {
+          "cand": 16,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.23662116599734873,
+          "rounds": 1,
+          "max_draws": 22,
+          "max_margin": 0.0,
+          "total_cost_inr": 68556.85765955053,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 17,
+          "feasible": true,
+          "initially_feasible": true,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0,
+          "rounds": 0,
+          "max_draws": 0,
+          "total_cost_inr": 70630.32440727785,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 18,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1536,
+          "jac_step_evals": 0,
+          "wall_s": 0.4730974169942783,
+          "rounds": 2,
+          "max_draws": 43,
+          "max_margin": 0.0,
+          "total_cost_inr": 71627.20421184748,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 19,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.24462529199081473,
+          "rounds": 1,
+          "max_draws": 16,
+          "max_margin": 0.0,
+          "total_cost_inr": 73420.6184048474,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 20,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.7804636250075419,
+          "rounds": 1,
+          "max_draws": 15,
+          "max_margin": 0.0,
+          "total_cost_inr": 71380.72494821183,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 21,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.226848374994006,
+          "rounds": 1,
+          "max_draws": 43,
+          "max_margin": 0.0,
+          "total_cost_inr": 72428.69441784134,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 22,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.2554285840014927,
+          "rounds": 1,
+          "max_draws": 19,
+          "max_margin": 0.0,
+          "total_cost_inr": 72305.76268728935,
+          "violated": [],
+          "min_slack": 0.02929669107709612
+        },
+        {
+          "cand": 23,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.222654875004082,
+          "rounds": 1,
+          "max_draws": 22,
+          "max_margin": 0.0,
+          "total_cost_inr": 69828.90207917892,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 24,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1536,
+          "jac_step_evals": 0,
+          "wall_s": 0.47806787501031067,
+          "rounds": 2,
+          "max_draws": 17,
+          "max_margin": 0.0,
+          "total_cost_inr": 74200.3075470089,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 25,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.22966862500470597,
+          "rounds": 1,
+          "max_draws": 46,
+          "max_margin": 0.0,
+          "total_cost_inr": 70928.62859908243,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 26,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 3072,
+          "jac_step_evals": 0,
+          "wall_s": 0.9792988339904696,
+          "rounds": 4,
+          "max_draws": 45,
+          "max_margin": 0.0,
+          "total_cost_inr": 70532.80148377623,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 27,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 3072,
+          "jac_step_evals": 0,
+          "wall_s": 0.966551374993287,
+          "rounds": 4,
+          "max_draws": 49,
+          "max_margin": 0.0,
+          "total_cost_inr": 70154.69646492068,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 28,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 2304,
+          "jac_step_evals": 0,
+          "wall_s": 0.6781942079978762,
+          "rounds": 3,
+          "max_draws": 45,
+          "max_margin": 0.0,
+          "total_cost_inr": 70553.26205859776,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 29,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 1344,
+          "jac_step_evals": 0,
+          "wall_s": 0.5469097919994965,
+          "rounds": 2,
+          "max_draws": 14,
+          "max_margin": 0.0,
+          "total_cost_inr": 73945.55205509055,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 30,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.23765916700358503,
+          "rounds": 1,
+          "max_draws": 44,
+          "max_margin": 0.0,
+          "total_cost_inr": 72036.58637630203,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 31,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 768,
+          "jac_step_evals": 0,
+          "wall_s": 0.20836550000240095,
+          "rounds": 1,
+          "max_draws": 43,
+          "max_margin": 0.0,
+          "total_cost_inr": 70253.27809909992,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        }
+      ]
+    },
+    "global": {
+      "n_feasible": 10,
+      "yield": 0.3125,
+      "n_repaired": 9,
+      "method_step_evals": 212160,
+      "total_step_evals": 215232,
+      "method_wall_s": 12.641163001972018,
+      "total_wall_s": 13.31702029396547,
+      "step_evals_per_feasible": 21523.2,
+      "wall_s_per_feasible": 1.331702029396547,
+      "best_cost_inr": 70138.56417084711,
+      "selected": 10,
+      "smooth_selected": 0.02644002902675372,
+      "smooth_mean_feasible": 0.0434053334236973,
+      "candidates": [
+        {
+          "cand": 0,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 5088,
+          "jac_step_evals": 4800,
+          "wall_s": 0.16310833299939986,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.11222906757724796,
+          "total_cost_inr": 71710.97078008244,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.11222906757724796
+        },
+        {
+          "cand": 1,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 7008,
+          "jac_step_evals": 6720,
+          "wall_s": 0.3790315840014955,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.1344938655498546,
+          "total_cost_inr": 73294.53993467898,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.1344938655498546
+        },
+        {
+          "cand": 2,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 5280,
+          "jac_step_evals": 4992,
+          "wall_s": 0.2483352920098696,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.1414955860689072,
+          "total_cost_inr": 73300.09316477408,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.1414955860689072
+        },
+        {
+          "cand": 3,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 5472,
+          "jac_step_evals": 5184,
+          "wall_s": 0.16560933299479075,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.03245896639710801,
+          "total_cost_inr": 71935.02337829469,
+          "violated": [
+            "chiller_ramp"
+          ],
+          "min_slack": -0.03245896639710801
+        },
+        {
+          "cand": 4,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 8352,
+          "jac_step_evals": 8064,
+          "wall_s": 0.7748474589898251,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 71930.80654768227,
+          "violated": [],
+          "min_slack": 0.019999999999994467
+        },
+        {
+          "cand": 5,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 2880,
+          "jac_step_evals": 2592,
+          "wall_s": 0.06202429199765902,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.07553920387879826,
+          "total_cost_inr": 71921.38429100074,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.07553920387879826
+        },
+        {
+          "cand": 6,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 10080,
+          "jac_step_evals": 9792,
+          "wall_s": 0.2716727499937406,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.17728773748971957,
+          "total_cost_inr": 73141.74485374891,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.17728773748971957
+        },
+        {
+          "cand": 7,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 6336,
+          "jac_step_evals": 6048,
+          "wall_s": 1.0798697080026614,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.05870980089202743,
+          "total_cost_inr": 73264.93745828385,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.05870980089202743
+        },
+        {
+          "cand": 8,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 7872,
+          "jac_step_evals": 7584,
+          "wall_s": 0.4414913750078995,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.03217945317226745,
+          "total_cost_inr": 70927.24134490787,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -0.03217945317226745
+        },
+        {
+          "cand": 9,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 6336,
+          "jac_step_evals": 6048,
+          "wall_s": 0.2095944589964347,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 73309.71134934682,
+          "violated": [],
+          "min_slack": 0.019999999999999674
+        },
+        {
+          "cand": 10,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 2400,
+          "jac_step_evals": 2208,
+          "wall_s": 0.11840695900900755,
+          "rounds": 2,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 70138.56417084711,
+          "violated": [],
+          "min_slack": 0.020000000000000004
+        },
+        {
+          "cand": 11,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 6432,
+          "jac_step_evals": 6144,
+          "wall_s": 0.11438099999213591,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.09525523825946325,
+          "total_cost_inr": 73658.84514366828,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.09525523825946325
+        },
+        {
+          "cand": 12,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 3456,
+          "jac_step_evals": 3168,
+          "wall_s": 0.09551195800304413,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.06627493674576575,
+          "total_cost_inr": 73205.5995321681,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.06627493674576575
+        },
+        {
+          "cand": 13,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 7680,
+          "jac_step_evals": 7392,
+          "wall_s": 0.22786258399719372,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 72024.999928236,
+          "violated": [],
+          "min_slack": 0.019999999999993356
+        },
+        {
+          "cand": 14,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 6528,
+          "jac_step_evals": 6240,
+          "wall_s": 0.19678116599970963,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 72285.19594144914,
+          "violated": [],
+          "min_slack": 0.019999999999995577
+        },
+        {
+          "cand": 15,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 6336,
+          "jac_step_evals": 6048,
+          "wall_s": 0.25459279101050925,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 71857.89828944679,
+          "violated": [],
+          "min_slack": 0.019999999999999674
+        },
+        {
+          "cand": 16,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 6144,
+          "jac_step_evals": 5856,
+          "wall_s": 0.2708089590014424,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.12141549534545122,
+          "total_cost_inr": 73391.36283103884,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.12141549534545122
+        },
+        {
+          "cand": 17,
+          "feasible": true,
+          "initially_feasible": true,
+          "step_evals": 0,
+          "jac_step_evals": 0,
+          "wall_s": 0.0,
+          "rounds": 0,
+          "max_draws": 0,
+          "total_cost_inr": 70630.32440727785,
+          "violated": [],
+          "min_slack": 0.05714285714285714
+        },
+        {
+          "cand": 18,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 11712,
+          "jac_step_evals": 11424,
+          "wall_s": 0.7024152079975465,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.036189533732916904,
+          "total_cost_inr": 70468.8452596297,
+          "violated": [
+            "chiller_ramp"
+          ],
+          "min_slack": -0.036189533732916904
+        },
+        {
+          "cand": 19,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4224,
+          "jac_step_evals": 3936,
+          "wall_s": 0.15496195800369605,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.14811624998554168,
+          "total_cost_inr": 71634.92794194038,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.14811624998554168
+        },
+        {
+          "cand": 20,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 7776,
+          "jac_step_evals": 7488,
+          "wall_s": 0.8965679169923533,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 72239.72942023873,
+          "violated": [],
+          "min_slack": 0.019999999999996687
+        },
+        {
+          "cand": 21,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 11520,
+          "jac_step_evals": 11232,
+          "wall_s": 0.6018816669966327,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.07409608632827615,
+          "total_cost_inr": 72281.99149497077,
+          "violated": [
+            "chiller_ramp"
+          ],
+          "min_slack": -0.07409608632827615
+        },
+        {
+          "cand": 22,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 8256,
+          "jac_step_evals": 7968,
+          "wall_s": 0.23278766599833034,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0004231229376805423,
+          "total_cost_inr": 72716.33620779483,
+          "violated": [
+            "tes_soc_min"
+          ],
+          "min_slack": -0.0004231229376805423
+        },
+        {
+          "cand": 23,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 3264,
+          "jac_step_evals": 2976,
+          "wall_s": 0.17046308299177326,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.09141035448229842,
+          "total_cost_inr": 72403.11943311682,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.09141035448229842
+        },
+        {
+          "cand": 24,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 4896,
+          "jac_step_evals": 4608,
+          "wall_s": 0.44452008299413137,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.038527924923575874,
+          "total_cost_inr": 71047.58860292335,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.038527924923575874
+        },
+        {
+          "cand": 25,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 9984,
+          "jac_step_evals": 9696,
+          "wall_s": 1.2986719999898924,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.1681296769191142,
+          "total_cost_inr": 72460.82276431868,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.1681296769191142
+        },
+        {
+          "cand": 26,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 9408,
+          "jac_step_evals": 9120,
+          "wall_s": 0.3570902089995798,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.11475618351314211,
+          "total_cost_inr": 72562.93665465043,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.11475618351314211
+        },
+        {
+          "cand": 27,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 7200,
+          "jac_step_evals": 6912,
+          "wall_s": 0.7863754169957247,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.16392717122859418,
+          "total_cost_inr": 71929.92247898533,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.16392717122859418
+        },
+        {
+          "cand": 28,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 9408,
+          "jac_step_evals": 9120,
+          "wall_s": 0.6183676670043496,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 72583.21169718001,
+          "violated": [],
+          "min_slack": 0.019999999999999674
+        },
+        {
+          "cand": 29,
+          "feasible": true,
+          "initially_feasible": false,
+          "step_evals": 3744,
+          "jac_step_evals": 3456,
+          "wall_s": 0.2503697909996845,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.0,
+          "total_cost_inr": 73339.79764711835,
+          "violated": [],
+          "min_slack": 0.0076181182535728365
+        },
+        {
+          "cand": 30,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 9504,
+          "jac_step_evals": 9216,
+          "wall_s": 0.54681304199039,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.18188896085622577,
+          "total_cost_inr": 72604.24515380703,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.18188896085622577
+        },
+        {
+          "cand": 31,
+          "feasible": false,
+          "initially_feasible": false,
+          "step_evals": 7584,
+          "jac_step_evals": 7296,
+          "wall_s": 0.5059472920111148,
+          "rounds": 3,
+          "max_draws": 0,
+          "max_margin": 0.15929771408206683,
+          "total_cost_inr": 72127.61457650526,
+          "violated": [
+            "chiller_min_plr"
+          ],
+          "min_slack": -0.15929771408206683
+        }
+      ]
+    }
+  },
+  "instance_wall_s": 105.92940537500544
+}

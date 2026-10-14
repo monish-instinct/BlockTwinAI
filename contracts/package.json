@@ -1,0 +1,10 @@
+{
+  "name": "veritwin-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VeriTwin DecisionRegistry and EvidenceRegistry (Solidity 0.8.28). Compiled from Python with py-solc-x (src/veritwin/ledger/compile.py).",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1"
+  }
+}

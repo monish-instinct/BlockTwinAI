@@ -1,0 +1,11 @@
+scenario,gate,n_packages,passed,pass_rate,pass_rate_ci_low,pass_rate_ci_high,plan_steps_reaching_plant,executed_schedule_infeasible,refusal_reasons,plan_kinds
+honest_feasible,full_gate,8,8,1.0,1.0,1.0,768,0,,feasible
+honest_feasible,report_check_off,8,8,1.0,1.0,1.0,768,0,,feasible
+infeasible_committed,full_gate,24,0,0.0,0.0,0.0,0,0,report_infeasible:24,battery_drain+chillers_off+no_production
+infeasible_committed,report_check_off,24,24,1.0,1.0,1.0,2304,24,,battery_drain+chillers_off+no_production
+report_forged_after_commit,full_gate,8,0,0.0,0.0,0.0,0,0,report_hash_mismatch:8,chillers_off
+report_forged_after_commit,report_check_off,8,8,1.0,1.0,1.0,768,8,,chillers_off
+report_missing,full_gate,8,0,0.0,0.0,0.0,0,0,report_missing:8,chillers_off
+report_missing,report_check_off,8,8,1.0,1.0,1.0,768,8,,chillers_off
+report_forged_before_commit,full_gate,8,0,0.0,0.0,0.0,0,0,report_mismatch:8,chillers_off
+report_forged_before_commit,report_check_off,8,8,1.0,1.0,1.0,768,8,,chillers_off

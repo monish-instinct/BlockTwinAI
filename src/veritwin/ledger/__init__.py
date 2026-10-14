@@ -1,0 +1,133 @@
+"""Ledger layer: commitment encoding (M10) and contracts/chain access (M11).
+
+This package exports the offline M10 pieces, which need no blockchain:
+
+- :mod:`.merkle`: keccak Merkle trees and proofs compatible with OpenZeppelin ``MerkleProof``.
+- :mod:`.encoding`: fixed point, step/meta/evidence leaves, plan ids, :class:`PlanCommitment`
+  and :class:`ObservableReference` (the root-bound references of the evidence check).
+- :mod:`.artifacts`: canonical JSON and the content-addressed :class:`ArtifactStore`.
+- :mod:`.signing`: EIP-712 ``PlanApproval`` signatures and test-only development keys.
+
+The chain modules (``veritwin.ledger.chain`` and ``veritwin.ledger.compile``) are imported
+explicitly by the code that needs them, because they pull in web3 and the Solidity compiler.
+"""
+
+from veritwin.ledger.artifacts import (
+    ArtifactStore,
+    canonical_json,
+    canonicalize,
+    json_sha256,
+    normalise_digest,
+    sha256_hex,
+)
+from veritwin.ledger.encoding import (
+    BAND_VARS,
+    D_BAND,
+    FIXED_POINT,
+    HORIZON_STEPS,
+    META_KEYS,
+    META_TAGS,
+    REPORT_GRID_KEY,
+    STEPS_PER_HOUR,
+    EvidenceLeaf,
+    MetaLeaf,
+    MetaValues,
+    ObservableReference,
+    PlanCommitment,
+    PlanLayout,
+    StepLeaf,
+    build_plan_commitment,
+    committed_report,
+    evidence_root,
+    evidence_tree,
+    from_fixed,
+    normalise_date,
+    plan_id,
+    steps_of_hour,
+    to_bytes32,
+    to_fixed,
+    to_fixed_array,
+    with_grid_prediction,
+)
+from veritwin.ledger.merkle import (
+    MerkleTree,
+    hash_pair,
+    keccak256,
+    leaf_hash,
+    merkle_root,
+    process_proof,
+    verify,
+)
+from veritwin.ledger.signing import (
+    DEFAULT_DEV_KEYS_PATH,
+    PLAN_APPROVAL_TYPEHASH,
+    DevKey,
+    DevKeys,
+    PlanApproval,
+    approval_digest,
+    domain_separator,
+    ensure_dev_keys,
+    generate_dev_keys,
+    load_dev_keys,
+    make_dev_keys,
+    recover_approver,
+    sign_approval,
+    verify_approval,
+)
+
+__all__ = [
+    "BAND_VARS",
+    "DEFAULT_DEV_KEYS_PATH",
+    "D_BAND",
+    "FIXED_POINT",
+    "HORIZON_STEPS",
+    "META_KEYS",
+    "META_TAGS",
+    "PLAN_APPROVAL_TYPEHASH",
+    "REPORT_GRID_KEY",
+    "STEPS_PER_HOUR",
+    "ArtifactStore",
+    "DevKey",
+    "DevKeys",
+    "EvidenceLeaf",
+    "MerkleTree",
+    "MetaLeaf",
+    "MetaValues",
+    "ObservableReference",
+    "PlanApproval",
+    "PlanCommitment",
+    "PlanLayout",
+    "StepLeaf",
+    "approval_digest",
+    "build_plan_commitment",
+    "canonical_json",
+    "canonicalize",
+    "committed_report",
+    "domain_separator",
+    "ensure_dev_keys",
+    "evidence_root",
+    "evidence_tree",
+    "from_fixed",
+    "generate_dev_keys",
+    "hash_pair",
+    "json_sha256",
+    "keccak256",
+    "leaf_hash",
+    "load_dev_keys",
+    "make_dev_keys",
+    "merkle_root",
+    "normalise_date",
+    "normalise_digest",
+    "plan_id",
+    "process_proof",
+    "recover_approver",
+    "sha256_hex",
+    "sign_approval",
+    "steps_of_hour",
+    "to_bytes32",
+    "to_fixed",
+    "to_fixed_array",
+    "verify",
+    "verify_approval",
+    "with_grid_prediction",
+]

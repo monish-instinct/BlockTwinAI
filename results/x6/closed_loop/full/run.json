@@ -1,0 +1,84 @@
+{
+ "controller": "VeriTwinPlanner",
+ "controller_config": {
+  "class": "VeriTwinPlanner",
+  "n": 16,
+  "repair_mode": "qp",
+  "repair_kwargs": {},
+  "max_repairs": null,
+  "include_safe": true,
+  "objective": "cost",
+  "co2_weight": 0.0,
+  "model_path": null,
+  "safe_controller": "RuleBasedController",
+  "seed": 6
+ },
+ "days": [
+  "2025-04-07",
+  "2025-04-08",
+  "2025-04-09",
+  "2025-04-10",
+  "2025-04-11"
+ ],
+ "seed": 6,
+ "ledger": false,
+ "ledger_backend": null,
+ "ledger_url": null,
+ "replan_every": 16,
+ "drift_replan": true,
+ "recalibrate": true,
+ "drift_cooldown": 4,
+ "on_pending": "operator",
+ "monitor_m_steps": 3,
+ "validation_window": 24,
+ "planner_information": "forecast frame only (planner_view)",
+ "timings": {
+  "authorise": {
+   "count": 30,
+   "total_s": 3.334704919005162,
+   "mean_s": 0.1111568306335054,
+   "max_s": 0.3744985000084853
+  },
+  "dispatch": {
+   "count": 480,
+   "total_s": 0.1024251730996184,
+   "mean_s": 0.00021338577729087169,
+   "max_s": 0.019564083995646797
+  },
+  "estimate": {
+   "count": 485,
+   "total_s": 1.2175153688149294,
+   "mean_s": 0.0025103409666287204,
+   "max_s": 0.09982225000567269
+  },
+  "monitor": {
+   "count": 480,
+   "total_s": 1.0539287960709771,
+   "mean_s": 0.0021956849918145357,
+   "max_s": 0.14157612499548122
+  },
+  "plan": {
+   "count": 30,
+   "total_s": 311.65228874905733,
+   "mean_s": 10.388409624968578,
+   "max_s": 90.36147604200232
+  },
+  "plant_step": {
+   "count": 480,
+   "total_s": 21.697235806306708,
+   "mean_s": 0.045202574596472304,
+   "max_s": 0.551674667003681
+  },
+  "validate": {
+   "count": 485,
+   "total_s": 235.24998693903035,
+   "mean_s": 0.48505151946191827,
+   "max_s": 5.715637250003056
+  }
+ },
+ "gate_stats": null,
+ "twin_versions": [
+  "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491"
+ ],
+ "run_wall_s": 587.2964752919943
+}

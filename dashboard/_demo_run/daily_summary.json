@@ -1,0 +1,38 @@
+{
+ "run": {
+  "name": "_demo_run_new",
+  "controller": "veritwin (dashboard demo)",
+  "weather": "synthetic",
+  "start_date": "2025-05-01",
+  "days": 1,
+  "ledger": true
+ },
+ "days": [
+  {
+   "day": 0,
+   "date": "2025-05-01",
+   "grid_kwh": 7626.875425038719,
+   "pv_used_kwh": 1692.1230982218374,
+   "chillers_kwh": 1202.8887841874007,
+   "units_total": 1725.6103778750553,
+   "grid_kwh_per_unit": 4.419813141382806,
+   "energy_inr": 61973.4743386342,
+   "demand_inr": 11794.682473204648,
+   "total_inr": 73768.15681183885,
+   "inr_per_unit": 42.749022466287066,
+   "peak_kw": 552.8757409314678,
+   "co2_kg": 5415.081551777489,
+   "unmet_cooling_kwh_th": 3.32724736144598e-14,
+   "units_m1": 960.4907725365202,
+   "units_m2": 324.9003072200547,
+   "units_m3": 440.2192981184804,
+   "quota_m1": 900.0,
+   "quota_met_m1": true,
+   "quota_m2": 300.0,
+   "quota_met_m2": true,
+   "quota_m3": 400.0,
+   "quota_met_m3": true,
+   "out_of_band_steps": 0
+  }
+ ]
+}

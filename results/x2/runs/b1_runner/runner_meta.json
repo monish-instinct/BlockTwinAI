@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "controller": "RuleBasedController",
+    "controller_config": {
+      "class": "RuleBasedController",
+      "label": "enhanced rule-based",
+      "role": "safe schedule (enhanced rule-based; not plain practice)",
+      "battery_rule": "pv_surplus+grid_rebate",
+      "chiller_model": "nameplate (spec curves, no fouling)",
+      "params": {
+        "quota_margin": 0.05,
+        "tes_margin": 0.06,
+        "tes_guard": 0.03,
+        "bat_margin": 0.05,
+        "ramp_use": 0.95,
+        "cap_use": 0.95,
+        "rate_use": 0.95,
+        "grid_use": 0.92,
+        "plr_margin": 1.1,
+        "band_k": 2.5,
+        "load_error_phi": 0.95,
+        "grid_charge": true,
+        "charge_grid_use": 0.7
+      }
+    },
+    "days": [
+      "2025-04-01",
+      "2025-04-02",
+      "2025-04-03",
+      "2025-04-04",
+      "2025-04-05",
+      "2025-04-06",
+      "2025-04-07",
+      "2025-04-08",
+      "2025-04-09",
+      "2025-04-10",
+      "2025-04-11",
+      "2025-04-12",
+      "2025-04-13",
+      "2025-04-14",
+      "2025-04-15",
+      "2025-04-16",
+      "2025-04-17",
+      "2025-04-18",
+      "2025-04-19",
+      "2025-04-20",
+      "2025-04-21",
+      "2025-04-22",
+      "2025-04-23",
+      "2025-04-24",
+      "2025-04-25",
+      "2025-04-26",
+      "2025-04-27",
+      "2025-04-28",
+      "2025-04-29",
+      "2025-04-30"
+    ],
+    "seed": 0,
+    "ledger": false,
+    "ledger_backend": null,
+    "ledger_url": null,
+    "replan_every": 16,
+    "drift_replan": true,
+    "recalibrate": true,
+    "drift_cooldown": 4,
+    "on_pending": "operator",
+    "monitor_m_steps": 3,
+    "validation_window": 24,
+    "planner_information": "forecast frame only (planner_view)",
+    "timings": {
+      "authorise": {
+        "count": 185,
+        "total_s": 5.197063419051119,
+        "mean_s": 0.028092234697573618,
+        "max_s": 0.12013524999201763
+      },
+      "dispatch": {
+        "count": 2880,
+        "total_s": 0.036391892994288355,
+        "mean_s": 1.2636073956350124e-05,
+        "max_s": 0.003156958002364263
+      },
+      "estimate": {
+        "count": 2910,
+        "total_s": 1.421503261619364,
+        "mean_s": 0.0004884890933399876,
+        "max_s": 0.015763250004965812
+      },
+      "monitor": {
+        "count": 2880,
+        "total_s": 0.8141081153153209,
+        "mean_s": 0.0002826764289289309,
+        "max_s": 0.01371708299848251
+      },
+      "plan": {
+        "count": 185,
+        "total_s": 6.790836700092768,
+        "mean_s": 0.03670722540590685,
+        "max_s": 0.12601362499117386
+      },
+      "plant_step": {
+        "count": 2880,
+        "total_s": 32.57826487744751,
+        "mean_s": 0.011311897526891497,
+        "max_s": 0.14784099999815226
+      },
+      "recalibrate": {
+        "count": 6,
+        "total_s": 22.508480539981974,
+        "mean_s": 3.751413423330329,
+        "max_s": 12.637733540992485
+      },
+      "validate": {
+        "count": 2910,
+        "total_s": 301.50253360059287,
+        "mean_s": 0.10360911807580511,
+        "max_s": 1.639123874992947
+      }
+    },
+    "gate_stats": null,
+    "twin_versions": [
+      "2a6de1e271368b637ad822f2b53c4823f0bf30b6a526d23d1e6c29e6af0908a5",
+      "43221b7c649295549a4f8af9f38d2895e7c0887ee25bcb457e8a89e7002a2582",
+      "48daf8577a805e5b505fba1ee2c0787b26fd3fff7c112b94621a6d1e6f6774c7",
+      "92a963436ea4b7cb0fca00661071a12a897c351c3601c6628c81bd43695e423c",
+      "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491",
+      "cd8f10eee9e1ca9931038ae4a3bcd03f69273b4d1b9e06254e28d7f7302648df",
+      "d9be5f533067ed84799a5e51c0b16d39cd54cca5662d405afce6785afc08ae64"
+    ],
+    "run_wall_s": 389.97189700001036
+  },
+  "gate_stats": null,
+  "n_alarms": 0,
+  "controller_config": {
+    "class": "RuleBasedController",
+    "label": "enhanced rule-based",
+    "role": "safe schedule (enhanced rule-based; not plain practice)",
+    "battery_rule": "pv_surplus+grid_rebate",
+    "chiller_model": "nameplate (spec curves, no fouling)",
+    "params": {
+      "quota_margin": 0.05,
+      "tes_margin": 0.06,
+      "tes_guard": 0.03,
+      "bat_margin": 0.05,
+      "ramp_use": 0.95,
+      "cap_use": 0.95,
+      "rate_use": 0.95,
+      "grid_use": 0.92,
+      "plr_margin": 1.1,
+      "band_k": 2.5,
+      "load_error_phi": 0.95,
+      "grid_charge": true,
+      "charge_grid_use": 0.7
+    }
+  },
+  "runner_kwargs": {
+    "ledger": "False",
+    "replan_every": "16",
+    "drift_replan": "True",
+    "recalibrate": "True",
+    "seed": "0",
+    "out_dir": "/Users/instinct/Documents/Patent/results/x2/runs/b1_runner/runner",
+    "progress": "<function _runner_adapter.<locals>.<lambda> at 0x11bc107c0>"
+  }
+}

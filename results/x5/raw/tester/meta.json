@@ -1,0 +1,136 @@
+{
+  "backend": "tester",
+  "url": null,
+  "days": 10,
+  "replan_every": 16,
+  "seed": 20250501,
+  "start_date": "2025-05-01",
+  "twin": "params/twin_params_v1.json",
+  "twin_version": "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491",
+  "model_hash": "f91c4a2da5489447cc480fb9552e893200d17640ff203161dd68d978010b10dc",
+  "deploy_s": 1.7352536670077825,
+  "deploy_gas": 2937651,
+  "chain_id": 131277322940537,
+  "gas_summary": {
+    "DecisionRegistry.close": {
+      "count": 60.0,
+      "latency_count": 60.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.49376658276669333,
+      "max_latency_s": 2.212182083996595,
+      "mean_gas": 37364.0,
+      "max_gas": 37365.0,
+      "total_gas": 2241840.0
+    },
+    "DecisionRegistry.commit": {
+      "count": 60.0,
+      "latency_count": 60.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 1.4059538445161404,
+      "max_latency_s": 2.358714082991355,
+      "mean_gas": 224962.2,
+      "max_gas": 241772.0,
+      "total_gas": 13497732.0
+    },
+    "DecisionRegistry.constructor": {
+      "count": 1.0,
+      "latency_count": 1.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.1712261250067968,
+      "max_latency_s": 0.1712261250067968,
+      "mean_gas": 1904054.0,
+      "max_gas": 1904054.0,
+      "total_gas": 1904054.0
+    },
+    "DecisionRegistry.getPlan": {
+      "count": 60.0,
+      "latency_count": 60.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.052504377849497054,
+      "max_latency_s": 0.20622662499954458,
+      "mean_gas": 0.0,
+      "max_gas": 0.0,
+      "total_gas": 0.0
+    },
+    "DecisionRegistry.grantRole": {
+      "count": 4.0,
+      "latency_count": 4.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.2034982189979928,
+      "max_latency_s": 0.4084420839935774,
+      "mean_gas": 51477.0,
+      "max_gas": 51477.0,
+      "total_gas": 205908.0
+    },
+    "DecisionRegistry.hasRole": {
+      "count": 60.0,
+      "latency_count": 60.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.04997872848252882,
+      "max_latency_s": 0.23613941700023133,
+      "mean_gas": 0.0,
+      "max_gas": 0.0,
+      "total_gas": 0.0
+    },
+    "DecisionRegistry.isExecutable": {
+      "count": 1020.0,
+      "latency_count": 1020.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.05558417433360363,
+      "max_latency_s": 0.37653212499571964,
+      "mean_gas": 0.0,
+      "max_gas": 0.0,
+      "total_gas": 0.0
+    },
+    "DecisionRegistry.markExecuting": {
+      "count": 60.0,
+      "latency_count": 60.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.5094402645166459,
+      "max_latency_s": 0.9610830829915358,
+      "mean_gas": 37232.0,
+      "max_gas": 37233.0,
+      "total_gas": 2233920.0
+    },
+    "DecisionRegistry.planStatus": {
+      "count": 60.0,
+      "latency_count": 60.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.048050229850196045,
+      "max_latency_s": 0.26250837500265334,
+      "mean_gas": 0.0,
+      "max_gas": 0.0,
+      "total_gas": 0.0
+    },
+    "DecisionRegistry.verifyStep": {
+      "count": 60.0,
+      "latency_count": 60.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.07655306938225598,
+      "max_latency_s": 0.28605374999460764,
+      "mean_gas": 0.0,
+      "max_gas": 0.0,
+      "total_gas": 0.0
+    },
+    "EvidenceRegistry.attest": {
+      "count": 240.0,
+      "latency_count": 240.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.672091079658215,
+      "max_latency_s": 3.039852208006778,
+      "mean_gas": 89418.8,
+      "max_gas": 102258.0,
+      "total_gas": 21460512.0
+    },
+    "EvidenceRegistry.constructor": {
+      "count": 1.0,
+      "latency_count": 1.0,
+      "pipelined_count": 0.0,
+      "mean_latency_s": 0.20060754199221265,
+      "max_latency_s": 0.20060754199221265,
+      "mean_gas": 827689.0,
+      "max_gas": 827689.0,
+      "total_gas": 827689.0
+    }
+  }
+}

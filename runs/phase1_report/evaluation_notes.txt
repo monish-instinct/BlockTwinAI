@@ -1,0 +1,29 @@
+Evaluation modes (scripts/phase1_report.py, veritwin.twin.calibrate.EVAL_MODES)
+applied_resync: applied echoes, 4 h re-sync (upper bound)
+commanded_measured_open_loop_day: commanded plan, measured context, 24 h open loop
+commanded_forecast_open_loop_day: commanded plan, forecast context, 24 h open loop
+
+Apart from forecast-context error and plant degradation, the twin and the emulator are
+structurally identical: the nominal twin shares the emulator's chiller, PV, space-cooling,
+tank and battery equations, and its power outputs depend only on (actions, context).
+
+Rows with plans = unperturbed (the cited held-out set, also plotted in metrics.png) use the
+rule-based controller's plans as is: constraint-respecting, the closest stand-in for Phase 2+
+plans, with no command overrides by the plant. 'applied_resync' (realised action echoes,
+measured base load) is an upper bound. On the fault-free plant the nominal twin is near the
+noise floor in every mode, apart from the forecast-context error of
+'commanded_forecast_open_loop_day'; these rows are not evidence that calibration matters.
+The evidence is the degraded plant (fouled chillers, derated PV) in
+'commanded_forecast_open_loop_day' (how the optimiser uses the twin). Cite it as a margin,
+not a pass / fail flip: the bias reduction (|NMBE| nominal minus calibrated) and the
+per-signal CV(RMSE) / NMBE of both twins. On the moderate level ('degraded', 12 % / 9 % COP
+loss) the nominal chiller NMBE is under one point above the 10 % limit and grid passes, so
+the flip there depends on the fault size; the severe level ('degraded severe', 15 % COP loss
+on both chillers, 20 % PV derate) breaches the limit clearly. metrics.json
+(degradation_sweep, degraded_plant.g14_margins) has the margins.
+
+Rows with plans = perturbed (CSV only) use randomly perturbed plans, the training
+distribution, as a stress test. The plant's BMS refuses perturbed battery commands at the
+SOC bounds (the twin treats SOC limits as constraints, not clamps) and the chiller staging
+re-stages perturbed levels (cmd_overrides_* columns), so commanded-mode errors there measure
+those overrides, not the twin. Do not cite them as G14 evidence.

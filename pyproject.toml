@@ -1,0 +1,56 @@
+[project]
+name = "veritwin"
+version = "0.1.0"
+description = "Constraint-aware generative digital twin with ledger-verified industrial control (research prototype)"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "scipy>=1.13",
+  "torch>=2.14",
+  "simpy>=4.1",
+  "pydantic>=2.7",
+  "pyyaml>=6.0",
+  "asyncua>=2.1",
+  "httpx>=0.27",
+  "pyarrow>=16",
+  "matplotlib>=3.9",
+  "pyomo>=6.10",
+  "highspy>=1.15",
+  "pymoo>=0.6.2",
+  "cvxpy>=1.9",
+  "web3>=7",
+  "eth-account>=0.13",
+  "eth-tester[py-evm]>=0.12",
+  "py-solc-x>=2.0",
+  "streamlit>=1.40",
+  "fastapi>=0.115",
+  "uvicorn>=0.32",
+]
+
+[project.optional-dependencies]
+fmu = ["fmpy>=0.3.32"]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/veritwin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not network and not slow'"
+asyncio_mode = "auto"
+markers = [
+  "network: needs internet access",
+  "slow: takes more than ~30 s",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

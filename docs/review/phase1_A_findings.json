@@ -1,0 +1,37 @@
+[
+{
+"severity": "high",
+"file": "/Users/instinct/Documents/Patent/src/veritwin/plant/storage.py",
+"issue": "How hard the tank can discharge depends on the step size the caller uses. StratifiedTank.step advects with the caller's dt and only splits it into sub-steps when the Courant number would exceed 1. With small calls, such as the emulator's 60 s sub-steps (c ~ 0.04), first-order upwind adds about 2.5x more numerical diffusion than with 900 s calls (c ~ 0.75). The port flow cap is also exactly the design flow (m_dot_max = max_rate / (cp * 8 K)), so at the rated rate any warming at the outlet cuts the delivered rate straight away. No test checks that results hold when dt changes (the battery has one; the tank does not).",
+"evidence": "Discharge at -600 kW from soc 0.9, return 14 degC. With dt=900 s the first 15-min step below 95 % of the request is at SOC 0.158 (530 kW). With dt=60 s it is at SOC 0.38 (561 kW), and later steps give 480 kW at SOC 0.25 and 425 kW at SOC 0.20, compared with 583-598 kW at the same SOC for dt=900 s. Starting from a full tank at -600 kW, the realised rate first drops below 99 % at SOC 0.58 with 60 s steps and at 0.18 with 900 s steps. The twin (contract E) assumes the full rate down to empty. A peak-hour plan that is feasible at max discharge would therefore show unmet cooling only in the emulator, and only because of the sub-step size.",
+"suggested_fix": "Make advection independent of the caller's dt. Options: plug-flow (Lagrangian) layer shifting with a persistent partial-node accumulator, a fixed internal sub-step at Courant ~ 1, or a flux-limited (TVD) scheme. Consider giving the port flow some headroom above design flow (for example 1.2x) so the rated rate holds until the thermocline actually reaches the outlet. Add a test that runs the same 15-min schedule at dt=60 s and dt=900 s and requires matching realised q_tes and SOC within a tight tolerance."
+},
+{
+"severity": "medium",
+"file": "/Users/instinct/Documents/Patent/src/veritwin/plant/chiller.py",
+"issue": "The ramp limit is applied per call as a rate (ramp * dt / 900 s), measured from the previous call's delivered output. When the emulator calls step every 60 s, as contract F requires, delivered cooling follows a ramp inside each 15-min step. So the step-mean output lags any change that the twin's chiller_ramp constraint (|q_ch[t] - q_ch_prev| <= 250 per step) treats as feasible. The internal ramp reference (the last sub-step's value) also differs from the step-mean q_ch_kw that Measurement and the twin state q_ch_prev_kw carry.",
+"evidence": "ChillerPlant(spec), then 15 calls of step(250, 6.7, 24, dt_s=60): the step-mean delivered is 133.3 kW and the end value is 250 kW. The next step at a command of 500 gives a mean of 383.3 kW instead of 500. Each ramp step leaves about 117 kW_th (~29 kWh_th) of planned chiller cooling undelivered. That shortfall shows up as unplanned tank discharge or unmet load. test_ramp_limit_scales_with_substeps asserts this behaviour but does not compare it with the twin's per-step semantics.",
+"suggested_fix": "Apply the ramp at the planning-step level: once per 15-min step, fix the step target as clip(cmd, q_prev_step_mean +/- ramp) and hold it for all sub-steps, using the previous step-mean as the reference. Alternatively, report the conflict as a contract issue so E's chiller_ramp and F's emulator use the same definition. Add a test that a twin-feasible +250 kW step is delivered as a +250 kW step-mean when called at 60 s sub-steps."
+},
+{
+"severity": "medium",
+"file": "/Users/instinct/Documents/Patent/src/veritwin/plant/storage.py",
+"issue": "The tank keeps discharging after it is 'empty' (soc() == 0) whenever t_return_c > t_discharged_c. It also keeps charging after it is 'full' when t_supply_c < t_charged_c, which can happen because spec t_chws_min_c = 5.5 < t_charged_c = 6.0. In both cases soc() is clipped, so the energy is invisible to the SOC that the twin and estimator use. Water leaving at 13-14 degC is also counted as cooling even though it cannot serve a loop that needs a 5.5-9 degC supply. The contract says the realised rate 'may be limited when the tank is full or empty', and the twin treats any request beyond empty as unmet cooling.",
+"evidence": "StratifiedTank(st, soc=0.0).step(-600, 6.0, 16.0, 30, 900) gives q_tes_kw = -150 kW with t_leave = 14.0 degC, and max_discharge_kw(16) is 149.8 kW while soc() is 0. Forty such steps from soc 0.5 give stored_energy_kwh = -513 kWh (-26 % of capacity) with soc() pinned at 0. Charging at 5.5 degC from soc 0.5 gives soc() = 1.0 while stored energy is 2117 kWh (+5.8 %), and a tank at soc 1.0 still accepts 31 kW. The tests only check full and empty at the design end temperatures (14 / 6 degC).",
+"suggested_fix": "Treat t_discharged_c as the limit for useful discharge: cap the discharge driving difference at min(t_return, t_discharged) - t_out, or stop discharging once the outlet reaches t_discharged. Decide (and report as a contract issue) how charging below t_charged_c should count. Clamp the effective charging inlet to t_charged_c, or extend the SOC definition, so soc() and the stored energy stay consistent. Add tests that a tank with soc() == 0 delivers ~0 kW with a 16 degC return, and that soc() == 1 accepts ~0 kW at 5.5 degC supply."
+},
+{
+"severity": "low",
+"file": "/Users/instinct/Documents/Patent/src/veritwin/plant/battery.py",
+"issue": "Default self-discharge (0.1 %/day) is applied after the power path with no floor. An idle battery at soc_min therefore reports SOC below soc_min. When that measured SOC becomes the twin's x0 (via G's estimator), E's bat_soc_min margin is positive from step 0 for any plan that leaves the battery idle, and the constraint report then marks the plan infeasible.",
+"evidence": "BatteryModel(spec.battery, soc=0.5): 16 x step(-250, 0.25) leaves SOC at 0.09999. After 96 idle steps SOC is 0.099889, which is 1.1e-4 below soc_min = 0.10, so g = soc_min - soc > 0. test_soc_limits_never_crossed_random only covers self_discharge_per_day=0.",
+"suggested_fix": "Floor self-discharge at soc_min (the BMS keeps a reserve) or apply it only above soc_min. Otherwise report the behaviour as a contract issue so E or G tolerate a tiny under-shoot. Add a test of the default model idling at soc_min."
+},
+{
+"severity": "low",
+"file": "/Users/instinct/Documents/Patent/src/veritwin/plant/chiller.py",
+"issue": "The contract text says fouling 'divides COP by 1 - loss * fouling', which read literally would raise COP. The implementation multiplies COP by (1 - loss * f), i.e. divides power by it. That is physically correct and matches the YAML comment 'fractional COP loss'. The contract wording should be corrected so other modules (B's faults, G's calibration and any fouling parameter in the twin) do not apply the opposite sign.",
+"evidence": "chiller.py lines 35-37 and cop_multiplier: compressor_power_kw returns p / (1 - loss * f). test_fouling_reduces_cop_not_capacity asserts cop == ref_cop * (1 - loss * f). PHASE1_DESIGN.md line 48 says 'fouling divides COP by `1 - loss * fouling`'.",
+"suggested_fix": "No code change. Report a contract wording fix: 'fouling multiplies COP by (1 - loss * fouling), equivalently divides compressor power by it'."
+}
+]

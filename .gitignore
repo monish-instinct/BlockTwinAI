@@ -1,0 +1,21 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.wf/
+
+# third-party installs (reinstall with scripts in README)
+contracts/node_modules/
+tools/
+
+# test-only signing keys: never commit
+keys/
+
+# large or regenerable outputs
+runs/tmp*/
+artifacts/*.bin
+*.log
+

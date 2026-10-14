@@ -1,0 +1,343 @@
+{
+  "created_utc": "2026-10-13T05:23:46+00:00",
+  "file": "gen_v1.pt",
+  "format": "veritwin-gen/1",
+  "meta": {
+    "dataset": {
+      "feasibility_filter": "applied",
+      "heldout_dates": [
+        "2025-01-01",
+        "2025-01-09",
+        "2025-01-26",
+        "2025-02-23",
+        "2025-02-25",
+        "2025-04-08",
+        "2025-04-09",
+        "2025-04-26",
+        "2025-05-10",
+        "2025-05-30",
+        "2025-06-07",
+        "2025-06-20",
+        "2025-06-21",
+        "2025-06-23",
+        "2025-07-21",
+        "2025-07-24",
+        "2025-09-12",
+        "2025-09-19",
+        "2025-10-21",
+        "2025-10-28",
+        "2025-11-01",
+        "2025-11-06",
+        "2025-11-22",
+        "2025-12-13",
+        "2025-12-27"
+      ],
+      "n_dropped": 11,
+      "n_feasible": 1189,
+      "n_heldout": 131,
+      "n_heldout_dates": 25,
+      "n_rows_total": 1200,
+      "n_samples_used": 1189,
+      "n_train": 1058,
+      "n_train_dates": 222,
+      "n_used": 1189,
+      "path": "data/expert/dataset_v1.npz",
+      "split_by": "date"
+    },
+    "training": {
+      "best_val_loss": 0.057422243524342775,
+      "device": "mps",
+      "final_loss": 0.04121451950073242,
+      "final_val_loss": 0.06100229686126113,
+      "history": [
+        {
+          "elapsed_s": 143.3,
+          "loss": 0.6381135864257812,
+          "lr": 0.000251,
+          "step": 250,
+          "val_loss": 0.2389298677444458
+        },
+        {
+          "elapsed_s": 202.5,
+          "loss": 0.1330579833984375,
+          "lr": 0.0002996480862549232,
+          "step": 500,
+          "val_loss": 0.09431928023695946
+        },
+        {
+          "elapsed_s": 319.0,
+          "loss": 0.09493121337890625,
+          "lr": 0.00029822158054310604,
+          "step": 750,
+          "val_loss": 0.08025012305006385
+        },
+        {
+          "elapsed_s": 457.5,
+          "loss": 0.0840864486694336,
+          "lr": 0.00029571009698134605,
+          "step": 1000,
+          "val_loss": 0.0736755826510489
+        },
+        {
+          "elapsed_s": 638.0,
+          "loss": 0.07537608337402343,
+          "lr": 0.00029213408949327856,
+          "step": 1250,
+          "val_loss": 0.06929638842120767
+        },
+        {
+          "elapsed_s": 752.5,
+          "loss": 0.0719487533569336,
+          "lr": 0.00028752268165557917,
+          "step": 1500,
+          "val_loss": 0.06611187057569623
+        },
+        {
+          "elapsed_s": 842.0,
+          "loss": 0.0677425765991211,
+          "lr": 0.0002819134295108992,
+          "step": 1750,
+          "val_loss": 0.06346754403784871
+        },
+        {
+          "elapsed_s": 921.5,
+          "loss": 0.06443592834472656,
+          "lr": 0.00027535201570545037,
+          "step": 2000,
+          "val_loss": 0.06161265121772885
+        },
+        {
+          "elapsed_s": 1010.9,
+          "loss": 0.061581607818603515,
+          "lr": 0.0002678918774422309,
+          "step": 2250,
+          "val_loss": 0.05997768975794315
+        },
+        {
+          "elapsed_s": 1073.1,
+          "loss": 0.05934794235229492,
+          "lr": 0.0002595937712799012,
+          "step": 2500,
+          "val_loss": 0.058953425381332636
+        },
+        {
+          "elapsed_s": 1150.9,
+          "loss": 0.05696218490600586,
+          "lr": 0.0002505252783216572,
+          "step": 2750,
+          "val_loss": 0.05802029464393854
+        },
+        {
+          "elapsed_s": 1211.2,
+          "loss": 0.054633113861083986,
+          "lr": 0.0002407602538239216,
+          "step": 3000,
+          "val_loss": 0.057494908571243286
+        },
+        {
+          "elapsed_s": 1269.3,
+          "loss": 0.05266382217407226,
+          "lr": 0.0002303782257073286,
+          "step": 3250,
+          "val_loss": 0.057422243524342775
+        },
+        {
+          "elapsed_s": 1326.0,
+          "loss": 0.050740528106689456,
+          "lr": 0.00021946374686862417,
+          "step": 3500,
+          "val_loss": 0.05734572932124138
+        },
+        {
+          "elapsed_s": 1381.8,
+          "loss": 0.04808883666992188,
+          "lr": 0.00020810570656835728,
+          "step": 3750,
+          "val_loss": 0.05758186662569642
+        },
+        {
+          "elapsed_s": 1440.0,
+          "loss": 0.04762188720703125,
+          "lr": 0.0001963966065025319,
+          "step": 4000,
+          "val_loss": 0.05825575953349471
+        },
+        {
+          "elapsed_s": 1499.2,
+          "loss": 0.044910362243652344,
+          "lr": 0.00018443180745400607,
+          "step": 4250,
+          "val_loss": 0.059003948234021664
+        },
+        {
+          "elapsed_s": 1560.9,
+          "loss": 0.04327547073364258,
+          "lr": 0.00017230875265903138,
+          "step": 4500,
+          "val_loss": 0.05986108025535941
+        },
+        {
+          "elapsed_s": 1622.3,
+          "loss": 0.04121451950073242,
+          "lr": 0.0001601261742139586,
+          "step": 4750,
+          "val_loss": 0.06100229686126113
+        }
+      ],
+      "steps_done": 4750,
+      "stopped_early": true,
+      "wall_s": 1622.3
+    },
+    "twin_feasibility_before_repair": {
+      "evaluation_file": "models/gen_v1_eval.json",
+      "n_days": 20,
+      "n_samples_per_day": 32,
+      "note": "raw_diffusion = denoiser output only; projected = GenerativeProposer default (veritwin.gen.projection.project_plans after denoising); repair = BoundedRepair qp K=3 B=24",
+      "starts": [
+        0,
+        32
+      ],
+      "status": "ok",
+      "summary_by_start_step": {
+        "0": {
+          "expert_feasible_all": true,
+          "expert_roundtrip_feasible_all": true,
+          "n_days": 20,
+          "projected": {
+            "best_vs_expert_max": 0.0551391469633189,
+            "best_vs_expert_mean": 0.03017130981821433,
+            "best_vs_expert_median": 0.030807426717273545,
+            "best_vs_expert_min": 0.006064713616614759,
+            "days_with_a_feasible_sample": 20,
+            "feasibility_rate": 1.0
+          },
+          "projected_then_qp_repair": {
+            "best_vs_expert_max": 0.0551391469633189,
+            "best_vs_expert_mean": 0.03017130981821433,
+            "best_vs_expert_median": 0.030807426717273545,
+            "best_vs_expert_min": 0.006064713616614759,
+            "days_with_a_feasible_sample": 20,
+            "feasibility_rate": 1.0
+          },
+          "raw_diffusion": {
+            "best_vs_expert_max": null,
+            "best_vs_expert_mean": null,
+            "best_vs_expert_median": null,
+            "best_vs_expert_min": null,
+            "days_with_a_feasible_sample": 0,
+            "feasibility_rate": 0.0
+          },
+          "raw_then_qp_repair": {
+            "best_vs_expert_max": null,
+            "best_vs_expert_mean": null,
+            "best_vs_expert_median": null,
+            "best_vs_expert_min": null,
+            "days_with_a_feasible_sample": 0,
+            "feasibility_rate": 0.0
+          },
+          "sample_time_s_per_batch_projected_mean": 2.444527293799183,
+          "sample_time_s_per_batch_raw_mean": 2.4321582395990844
+        },
+        "32": {
+          "expert_feasible_all": true,
+          "expert_roundtrip_feasible_all": true,
+          "n_days": 20,
+          "projected": {
+            "best_vs_expert_max": 0.05283394670207864,
+            "best_vs_expert_mean": 0.028082326795872175,
+            "best_vs_expert_median": 0.028130471356844433,
+            "best_vs_expert_min": -0.0027192714355036562,
+            "days_with_a_feasible_sample": 20,
+            "feasibility_rate": 1.0
+          },
+          "projected_then_qp_repair": {
+            "best_vs_expert_max": 0.05283394670207864,
+            "best_vs_expert_mean": 0.028082326795872175,
+            "best_vs_expert_median": 0.028130471356844433,
+            "best_vs_expert_min": -0.0027192714355036562,
+            "days_with_a_feasible_sample": 20,
+            "feasibility_rate": 1.0
+          },
+          "raw_diffusion": {
+            "best_vs_expert_max": null,
+            "best_vs_expert_mean": null,
+            "best_vs_expert_median": null,
+            "best_vs_expert_min": null,
+            "days_with_a_feasible_sample": 0,
+            "feasibility_rate": 0.0
+          },
+          "raw_then_qp_repair": {
+            "best_vs_expert_max": null,
+            "best_vs_expert_mean": null,
+            "best_vs_expert_median": null,
+            "best_vs_expert_min": null,
+            "days_with_a_feasible_sample": 0,
+            "feasibility_rate": 0.0
+          },
+          "sample_time_s_per_batch_projected_mean": 8.744237327000155,
+          "sample_time_s_per_batch_raw_mean": 8.476687722797942
+        }
+      }
+    }
+  },
+  "model_config": {
+    "cosine_s": 0.008,
+    "denoiser": {
+      "attn_heads": 4,
+      "base_channels": 64,
+      "channel_mults": [
+        1,
+        2,
+        4
+      ],
+      "d_glob": 17,
+      "d_seq": 19,
+      "d_u": 6,
+      "dropout": 0.1,
+      "emb_dim": 128,
+      "res_per_level": 2
+    },
+    "n_train_steps": 100
+  },
+  "n_params": 4520326,
+  "settings": {
+    "allow_infeasible": false,
+    "attn_heads": 4,
+    "base_channels": 64,
+    "batch_size": 64,
+    "channel_mults": "1,2,4",
+    "data": "data/expert/dataset_v1.npz",
+    "device": "auto",
+    "dropout": 0.1,
+    "ema_decay": 0.999,
+    "emb_dim": 128,
+    "eval_days": 20,
+    "eval_samples": 64,
+    "grad_clip": 1.0,
+    "known_weight": 0.1,
+    "log_every": 250,
+    "lr": 0.0003,
+    "max_minutes": 38.0,
+    "min_delta": 0.01,
+    "n_train_steps": 100,
+    "no_eval": true,
+    "out": "models/gen_v1.pt",
+    "patience": 6,
+    "prefix_prob": 0.5,
+    "res_per_level": 2,
+    "sample_steps": 20,
+    "seed": 0,
+    "spec": "/Users/instinct/Documents/Patent/configs/reference_plant.yaml",
+    "steps": 9000,
+    "twin_params": "params/twin_params_v1.json",
+    "val_batches": 8,
+    "val_days": 20,
+    "val_frac": 0.1,
+    "warmup": 300,
+    "weight_decay": 0.0001
+  },
+  "sha256": "d2cd0d963c86950bfe565e02d404ca3d807790705f9d5e6653f4ac61c4c36868",
+  "size_bytes": 18136153,
+  "torch_version": "2.14.1",
+  "training_data_sha256": "b25e299cb8c4e2aae7e4fcf693821fb4cdc0fb80a07af6186818a06a49d1a9ef"
+}

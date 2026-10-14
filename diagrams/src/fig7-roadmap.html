@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fig. 7 Build and filing plan</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+  .g{display:grid;grid-template-columns:230px repeat(20,1fr);margin-top:18px;position:relative}
+  .wk{font-size:10.5px;color:var(--muted);text-align:center;padding-bottom:4px;border-bottom:1.5px solid var(--line)}
+  .mo{font-size:12px;font-weight:700;color:var(--body);padding-bottom:2px}
+  .lab{font-size:13px;font-weight:600;color:var(--ink);padding:9px 8px 9px 0;line-height:1.2;border-bottom:1px solid var(--grid)}
+  .lab small{display:block;font-weight:500;font-size:11px;color:var(--muted)}
+  .cell{border-bottom:1px solid var(--grid);border-left:1px solid #f1f5f9;position:relative}
+  .bar{position:absolute;top:10px;bottom:10px;border-radius:7px;background:var(--cbg);border:1.6px solid var(--c);z-index:2}
+  .ms{position:absolute;width:16px;height:16px;transform:rotate(45deg);background:var(--c);z-index:3;top:calc(50% - 8px)}
+  .mst{position:absolute;font-size:11.5px;font-weight:700;color:var(--c);white-space:nowrap;z-index:3}
+</style></head><body><div class="canvas">
+<div class="fig-title">Fig. 7 · Build and filing plan, Oct 2026 to Feb 2027</div>
+<div class="fig-sub">The provisional application is filed in week 6, before any paper, poster or demo. The prototype then produces the measured results that go into the complete specification.</div>
+<div class="g" id="g"></div>
+<div class="note">Weeks start Monday 12 Oct 2026. After the chart: complete specification and any PCT filing within 12 months of the provisional; request for examination within 31 months of the priority date.</div>
+</div>
+<script>
+const W = 20, g = document.getElementById('g');
+const start = new Date('2026-10-12T00:00:00Z');
+const mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+let html = '<div></div>';
+for (let i = 0; i < W; i++) { const d = new Date(start.getTime() + i * 7 * 864e5); html += `<div class="mo">${d.getUTCDate() <= 7 || i === 0 ? mon[d.getUTCMonth()] : ''}</div>`; }
+html += '<div class="wk" style="text-align:left">Workstream</div>';
+for (let i = 0; i < W; i++) { const d = new Date(start.getTime() + i * 7 * 864e5); html += `<div class="wk">${d.getUTCDate()}</div>`; }
+// [label, sub, theme, startWeek(1-based), endWeek, milestone?]
+const rows = [
+  ['Ownership and disclosure', 'VIT IPR cell, disclosure forms A and B', 'gov', 1, 2],
+  ['Plant emulator and twin', 'M1–M3: Modelica FMU, SimPy line, PyTorch twin', 'data', 1, 4],
+  ['Provisional specification', 'Description, Figs. 1–6, draft claims', 'gov', 2, 6, 'File Indian provisional'],
+  ['Training data and model', 'M15 expert runs, M4 diffusion model', 'gen', 4, 8],
+  ['Attribution and repair', 'M5–M8, first X1 results', 'gen', 7, 10],
+  ['Ledger, gate, evidence', 'M9–M13 on Besu and OpenPLC', 'ledger', 9, 12],
+  ['Dashboard and integration', 'M16, end-to-end runs', 'exec', 11, 13],
+  ['Experiments X1–X6', '60+ simulated days per method', 'exec', 12, 16],
+  ['Write-up', 'Complete specification, then the paper', 'gov', 16, 20, 'Spec before paper'],
+];
+for (const [l, s, th, a, b, ms] of rows) {
+  html += `<div class="lab">${l}<small>${s}</small></div>`;
+  for (let i = 1; i <= W; i++) {
+    let inner = '';
+    if (i === a) inner += `<div class="bar t-${th}" style="left:3px;width:calc(${(b - a + 1) * 100}% - 6px)"></div>`;
+    if (ms && i === b) inner += `<div class="ms t-${th}" style="right:-8px"></div><div class="mst t-${th}" style="right:14px;top:-4px">${ms}</div>`;
+    html += `<div class="cell" style="min-height:46px">${inner}</div>`;
+  }
+}
+g.innerHTML = html;
+const c = document.querySelector('.canvas'), H = Math.ceil(c.getBoundingClientRect().height);
+document.body.setAttribute('data-height', H);
+const st = document.createElement('style'); st.textContent = `@page{size:880px ${H}px;margin:0}`; document.head.appendChild(st);
+</script></body></html>

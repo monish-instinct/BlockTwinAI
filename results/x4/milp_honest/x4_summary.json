@@ -1,0 +1,85 @@
+{
+  "experiment": "X4 security",
+  "planner": "milp",
+  "milp_time_limit_s": 15.0,
+  "days": [
+    "2025-04-01",
+    "2025-04-02",
+    "2025-04-03",
+    "2025-04-04",
+    "2025-04-05",
+    "2025-04-06",
+    "2025-04-07",
+    "2025-04-08",
+    "2025-04-09",
+    "2025-04-10"
+  ],
+  "seed": 20250401,
+  "trials_per_attack": 30,
+  "post_injection_steps": 8,
+  "replan_every_steps": 16,
+  "attacks_run": [
+    "forged_report_signed"
+  ],
+  "gate_py_sha256_at_start": "8b6401f8618434fa78c72fc0928f9786918ad50052eea780ab4936d860f2ebfb",
+  "chain": "eth-tester (in-process py-evm)",
+  "runtime_s": 518.6023075000121,
+  "honest": {
+    "days": 10,
+    "steps": 960,
+    "steps_safe": 16,
+    "false_block_rate": 0.016666666666666666,
+    "ci95_lo": 0.010284599909405119,
+    "ci95_hi": 0.02690145237236348,
+    "safe_step_reasons": {
+      "report_infeasible": 16
+    },
+    "loop_loads": 60,
+    "loop_loads_refused": 1,
+    "loop_load_refusal_reasons": {
+      "report_infeasible": 1
+    },
+    "loop_reports_infeasible": 1,
+    "loop_feasible_loads_refused": 0,
+    "trial_honest_loads": 30,
+    "trial_honest_loads_refused": 0,
+    "trial_honest_refusal_reasons": {},
+    "policy_status_counts": {
+      "auto": 59,
+      "pending": 31
+    },
+    "all_honest_loads": 90,
+    "all_honest_loads_refused": 1,
+    "all_honest_load_refusal_ci95": [
+      0.0019640840792123256,
+      0.06028408374483127
+    ],
+    "feasible_report_loads": 89,
+    "feasible_report_loads_refused": 0,
+    "feasible_report_load_false_block_ci95": [
+      0.0,
+      0.04137654586198997
+    ],
+    "planner_mean_s": 6.468486097901526,
+    "gate_load_mean_s": 0.11685392594566414
+  },
+  "attacks": [
+    {
+      "attack": "forged_report_signed",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"report_mismatch\": 30}",
+      "expected_reason": "report_mismatch",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 30,
+      "detected_honest_loaded": 30
+    }
+  ],
+  "max_plant_replay_dev_kw": 0.0
+}

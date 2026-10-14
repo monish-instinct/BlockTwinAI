@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "model": "models/gen_v1.pt",
+    "n": 8,
+    "seed": 2026,
+    "params": "/Users/instinct/Documents/Patent/params/twin_params_v1.json",
+    "n_inpaint": 8,
+    "regen_batch": 8,
+    "methods": [
+      "qp",
+      "inpaint",
+      "rejection",
+      "regeneration",
+      "global"
+    ],
+    "arm": "raw",
+    "project": false,
+    "code_hash": "fb923629ad131ca4b19dbb1f9ccc357a927cfb97d8659d799da3b226bd8aff23"
+  },
+  "model_hash": "d2cd0d963c86950bfe565e02d404ca3d807790705f9d5e6653f4ac61c4c36868",
+  "device": "mps",
+  "command": "uv run python experiments/x1_repair.py --arm raw --model models/gen_v1.pt --days 20 --n 8 --device mps --aggregate-only --out results/x1/raw_arm --note Reduced design for the raw arm (every raw candidate needs repair, about 4 min per instance at N = 8): N = 8 instead of 32 and only the days that completed all three start steps within the time budget. The start-64-only slice with more days is in results/x1/raw_arm_s64/.",
+  "workers": 2,
+  "total_wall_min": 7.56722166746234e-05,
+  "finished_utc": "2026-10-13T06:29:20+00:00",
+  "planned_dates": [
+    "2025-01-04",
+    "2025-01-11",
+    "2025-01-15",
+    "2025-01-22",
+    "2025-02-20",
+    "2025-03-05",
+    "2025-03-08",
+    "2025-03-10",
+    "2025-04-16",
+    "2025-04-28",
+    "2025-05-01",
+    "2025-05-12",
+    "2025-05-27",
+    "2025-06-14",
+    "2025-08-07",
+    "2025-09-10",
+    "2025-09-30",
+    "2025-11-13",
+    "2025-12-08",
+    "2025-12-18"
+  ],
+  "model_card_heldout_dates": null,
+  "dates": [
+    "2025-01-04",
+    "2025-01-11"
+  ],
+  "n_instances": 6,
+  "starts": [
+    0,
+    32,
+    64
+  ]
+}

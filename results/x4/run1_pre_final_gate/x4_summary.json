@@ -1,0 +1,236 @@
+{
+  "experiment": "X4 security",
+  "planner": "milp",
+  "milp_time_limit_s": 15.0,
+  "days": [
+    "2025-04-01",
+    "2025-04-02",
+    "2025-04-03",
+    "2025-04-04",
+    "2025-04-05",
+    "2025-04-06",
+    "2025-04-07",
+    "2025-04-08",
+    "2025-04-09",
+    "2025-04-10"
+  ],
+  "seed": 20250401,
+  "trials_per_attack": 30,
+  "post_injection_steps": 8,
+  "replan_every_steps": 16,
+  "gate_py_sha256": "75d9d1d70f2c7cb42d8afe03a6baa36d4185d3d85cf0e633ec97e14b37710913",
+  "chain": "eth-tester (in-process py-evm)",
+  "runtime_s": [
+    2761.8727572500065
+  ],
+  "merged_from": [
+    "run1src"
+  ],
+  "gate_py_sha256_at_start": [
+    "75d9d1d70f2c7cb42d8afe03a6baa36d4185d3d85cf0e633ec97e14b37710913"
+  ],
+  "honest": {
+    "days": 10,
+    "steps": 960,
+    "steps_safe": 32,
+    "false_block_rate": 0.03333333333333333,
+    "ci95_lo": 0.02370922043400428,
+    "ci95_hi": 0.04667731280356539,
+    "safe_step_reasons": {
+      "report_infeasible": 32
+    },
+    "loop_loads": 60,
+    "loop_loads_refused": 2,
+    "loop_load_refusal_reasons": {
+      "report_infeasible": 2
+    },
+    "loop_reports_infeasible": 2,
+    "loop_feasible_loads_refused": 0,
+    "trial_honest_loads": 300,
+    "trial_honest_loads_refused": 6,
+    "trial_honest_refusal_reasons": {
+      "report_infeasible": 6
+    },
+    "policy_status_counts": {
+      "pending": 302,
+      "auto": 58
+    },
+    "all_honest_loads": 360,
+    "all_honest_loads_refused": 8,
+    "all_honest_load_refusal_ci95": [
+      0.011302428033230894,
+      0.04323082648455433
+    ],
+    "feasible_report_loads": 352,
+    "feasible_report_loads_refused": 0,
+    "feasible_report_load_false_block_ci95": [
+      0.0,
+      0.010795422470930965
+    ],
+    "planner_mean_s": 12.680188534800982,
+    "gate_load_mean_s": 0.401897374814103
+  },
+  "attacks": [
+    {
+      "attack": "tampered_setpoint",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"step_proof_invalid\": 30}",
+      "expected_reason": "step_proof_invalid",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 29,
+      "detected_honest_loaded": 29
+    },
+    {
+      "attack": "wrong_root",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"root_mismatch\": 30}",
+      "expected_reason": "root_mismatch",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 30,
+      "detected_honest_loaded": 30
+    },
+    {
+      "attack": "replayed_closed_plan",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"expired_window\": 2, \"replayed_closed_plan\": 27, \"superseded_plan\": 1}",
+      "expected_reason": "replayed_closed_plan",
+      "reason_as_expected": 27,
+      "trials_honest_loaded": 30,
+      "detected_honest_loaded": 30
+    },
+    {
+      "attack": "revoked_plan",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"revoked\": 30}",
+      "expected_reason": "revoked",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 30,
+      "detected_honest_loaded": 30
+    },
+    {
+      "attack": "revoked_mid_execution",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"report_infeasible\": 3, \"revoked\": 27}",
+      "expected_reason": "revoked",
+      "reason_as_expected": 27,
+      "trials_honest_loaded": 27,
+      "detected_honest_loaded": 27
+    },
+    {
+      "attack": "expired_window",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"expired_window\": 30}",
+      "expected_reason": "expired_window",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 29,
+      "detected_honest_loaded": 29
+    },
+    {
+      "attack": "swapped_model_hash",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"model_hash_mismatch\": 30}",
+      "expected_reason": "model_hash_mismatch",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 29,
+      "detected_honest_loaded": 29
+    },
+    {
+      "attack": "forged_report",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"report_hash_mismatch\": 30}",
+      "expected_reason": "report_hash_mismatch",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 30,
+      "detected_honest_loaded": 30
+    },
+    {
+      "attack": "infeasible_report",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"report_infeasible\": 30}",
+      "expected_reason": "report_infeasible",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 30,
+      "detected_honest_loaded": 30
+    },
+    {
+      "attack": "wrong_signer",
+      "trials": 30,
+      "detected": 30,
+      "detection_rate": 1.0,
+      "ci95_lo": 0.886486605238548,
+      "ci95_hi": 1.0,
+      "gate_refused": 30,
+      "plant_on_safe_schedule": 30,
+      "alarm_raised": 30,
+      "reason_codes": "{\"wrong_signer\": 30}",
+      "expected_reason": "wrong_signer",
+      "reason_as_expected": 30,
+      "trials_honest_loaded": 30,
+      "detected_honest_loaded": 30
+    }
+  ],
+  "max_plant_replay_dev_kw": 0.0
+}

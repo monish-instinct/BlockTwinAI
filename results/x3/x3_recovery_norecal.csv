@@ -1,0 +1,6 @@
+fault,kind,target,day,onset_step_abs,exceeded,detect_h,recovery_h,censored,metric,viol_steps_24h_after
+fouling_ramp,chiller_fouling,chiller1,1,96,True,131.0,179.0,True,rolling-24h chiller NMBE back within +/-10 %,
+breakdown_m1,machine_breakdown,m1,5,516,,,0.0,False,first 4 consecutive nominal steps after onset,0.0
+breakdown_m3,machine_breakdown,m3,10,1000,,,0.0,False,first 4 consecutive nominal steps after onset,0.0
+pv_error_1,pv_derate,pv,7,700,,,0.0,False,first 4 consecutive nominal steps after onset,0.0
+pv_error_2,pv_derate,pv,12,1180,,,0.0,False,first 4 consecutive nominal steps after onset,0.0

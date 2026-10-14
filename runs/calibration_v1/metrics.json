@@ -1,0 +1,1516 @@
+{
+  "twin_version": "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491",
+  "code_version": "veritwin.twin/1.1",
+  "params_file": "/Users/instinct/Documents/Patent/params/twin_params_v1.json",
+  "weather": "openmeteo",
+  "train_dates": [
+    "2025-01-13",
+    "2025-01-14",
+    "2025-01-15",
+    "2025-04-07",
+    "2025-04-08",
+    "2025-04-09",
+    "2025-07-07",
+    "2025-07-08",
+    "2025-07-09",
+    "2025-10-06",
+    "2025-10-07",
+    "2025-10-08"
+  ],
+  "test_dates": [
+    "2025-03-10",
+    "2025-03-11",
+    "2025-08-25",
+    "2025-08-26"
+  ],
+  "n_train_steps": 1152,
+  "data_seconds": 9.746810875003575,
+  "fit": {
+    "twin_version": "aae9507b309c7a88198b698dfcb647d3119afe52797e5dc3377e7c61a893d491",
+    "subset": [
+      "cop_scale",
+      "aux_kw_per_on",
+      "tes_capacity_kwh",
+      "tes_gain_kw",
+      "bat_eff_ch",
+      "bat_eff_dis",
+      "p_run_m1",
+      "p_run_m2",
+      "p_run_m3",
+      "p_idle_m1",
+      "p_idle_m2",
+      "p_idle_m3",
+      "heat_frac_m1",
+      "heat_frac_m2",
+      "heat_frac_m3",
+      "pv_scale",
+      "base_load_bias_kw",
+      "space_cooling_scale"
+    ],
+    "loss_before": 0.23775562494957458,
+    "loss_after": 0.23682139367494995,
+    "terms_before": {
+      "p_grid_kw": 0.35349995140971435,
+      "p_chiller_kw": 0.24537410395144255,
+      "tes_soc": 0.1553717602499654,
+      "bat_soc": 0.14680192102396628,
+      "q_load_kw": 0.3377051512759942
+    },
+    "terms_after": {
+      "p_grid_kw": 0.35217907995034003,
+      "p_chiller_kw": 0.2453318656822513,
+      "tes_soc": 0.15480128470293927,
+      "bat_soc": 0.14568400902124137,
+      "q_load_kw": 0.3353900370309451
+    },
+    "n_windows": 72,
+    "n_steps": 1152,
+    "adam_iters": 300,
+    "lbfgs_iters": 100,
+    "seconds": 5.746675207992666
+  },
+  "fitted_params": {
+    "cop_scale": 1.000099561332413,
+    "aux_kw_per_on": 25.05436959655288,
+    "tes_capacity_kwh": 1991.7965315004958,
+    "tes_gain_kw": 3.3249999920481064,
+    "bat_eff_ch": 0.9521235060969409,
+    "bat_eff_dis": 0.9512186304270693,
+    "p_run_m1": 120.05918436339108,
+    "p_run_m2": 60.02484934162703,
+    "p_run_m3": 179.88280919993295,
+    "p_idle_m1": 14.673714151924115,
+    "p_idle_m2": 8.033908508166382,
+    "p_idle_m3": 19.9361111095196,
+    "heat_frac_m1": 0.598899185375292,
+    "heat_frac_m2": 0.40002999569979203,
+    "heat_frac_m3": 0.49902325924126,
+    "pv_scale": 1.0022066092242858,
+    "base_load_bias_kw": 0.02975634642879319,
+    "space_cooling_scale": 1.000192444587278
+  },
+  "nominal_params": {
+    "cop_scale": 1.0,
+    "aux_kw_per_on": 25.0,
+    "tes_capacity_kwh": 2000.0,
+    "tes_gain_kw": 3.0,
+    "bat_eff_ch": 0.95,
+    "bat_eff_dis": 0.95,
+    "p_run_m1": 120.0,
+    "p_run_m2": 60.0,
+    "p_run_m3": 180.0,
+    "p_idle_m1": 15.0,
+    "p_idle_m2": 8.0,
+    "p_idle_m3": 20.0,
+    "heat_frac_m1": 0.6,
+    "heat_frac_m2": 0.4,
+    "heat_frac_m3": 0.5,
+    "pv_scale": 1.0,
+    "base_load_bias_kw": 0.0,
+    "space_cooling_scale": 1.0
+  },
+  "ashrae_targets": {
+    "cv_rmse_pct_max": 30.0,
+    "nmbe_pct_abs_max": 10.0
+  },
+  "evaluation_notes": "Apart from forecast-context error (commanded_forecast_*) and plant degradation (the degraded plant), the twin and the emulator are structurally identical: the nominal twin shares the emulator's chiller, PV, space-cooling, tank and battery equations. heldout_nominal / heldout_calibrated (mode applied_resync) feed the realised action echoes and the measured base load; the twin's power outputs do not depend on its state, so these are an UPPER BOUND, not evidence of predictive skill. heldout_modes evaluates every mode on UNPERTURBED held-out plans (the rule-based controller as is, constraint-respecting, the closest stand-in for Phase 2+ plans): the commanded plan simulated open loop over each whole day under measured (commanded_measured_open_loop_day) and forecast (commanded_forecast_open_loop_day, the Phase 2+ use) context. On the fault-free plant these are near the noise floor except for the forecast-context error, so they are not evidence that calibration matters either. The degraded plant (fouled chillers, derated PV), where the nominal twin is structurally wrong, is that evidence. Cite it as a MARGIN, not a pass / fail flip: degraded_plant.g14_margins and degradation_sweep give, per level, the per-signal CV(RMSE) / NMBE of both twins, their headroom to the 30 % / 10 % limits and the bias reduction. At the moderate level (degraded_plant, 12 % / 9 % COP loss) the nominal chiller NMBE is under one point above the 10 % limit and grid passes, so the flip there depends on the fault size; the severe level (15 % COP loss on both chillers, 20 % PV derate) breaches the limit clearly. The fitted parameters name the degraded components: cop_scale and pv_scale move, the rest stay near nominal (tower_approach_k is not fitted, see calibrate.NON_IDENTIFIABLE). heldout_modes_perturbed repeats the modes on randomly perturbed held-out plans (the training distribution) as a stress test only: perturbed battery commands are refused by the plant's BMS at the SOC bounds (the twin treats SOC limits as constraints, not clamps) and perturbed chiller levels are re-staged, so commanded-mode errors there measure those overrides (counted in heldout_overrides), not the twin; do not cite them.",
+  "heldout_nominal": {
+    "grid": {
+      "n_hours": 96,
+      "cv_rmse_pct": 0.48518941731049187,
+      "nmbe_pct": -0.08297369875635642,
+      "rmse": 1.6138843907548173,
+      "mae": 1.2477185072293902,
+      "mean_measured": 334.37585923241005
+    },
+    "chiller": {
+      "n_hours": 96,
+      "cv_rmse_pct": 0.48298802064165947,
+      "nmbe_pct": -0.012907622095505068,
+      "rmse": 0.23050153476801774,
+      "mae": 0.16339089092436102,
+      "mean_measured": 47.97459046369941
+    },
+    "q_load": {
+      "n_hours": 96,
+      "cv_rmse_pct": 0.5371653812500788,
+      "nmbe_pct": 0.02926869841812818,
+      "rmse": 1.3597462386658954,
+      "mae": 1.0023499847414208,
+      "mean_measured": 254.46242646154187
+    },
+    "tes_soc_mae_resync": 0.005127118317590858,
+    "tes_soc_mae_open_loop_day": 0.004864996486246922,
+    "bat_soc_mae_resync": 0.004974182308464677,
+    "bat_soc_mae_open_loop_day": 0.004370943025808248,
+    "ashrae_pass": true,
+    "window_steps": 16,
+    "n_steps": 384,
+    "actions": "applied",
+    "context": "measured"
+  },
+  "heldout_calibrated": {
+    "grid": {
+      "n_hours": 96,
+      "cv_rmse_pct": 0.48536268465676696,
+      "nmbe_pct": -0.03617923784123157,
+      "rmse": 1.614460729511608,
+      "mae": 1.2493073733652822,
+      "mean_measured": 334.37585923241005
+    },
+    "chiller": {
+      "n_hours": 96,
+      "cv_rmse_pct": 0.48316511940831935,
+      "nmbe_pct": -0.002846404059869021,
+      "rmse": 0.23058605350507957,
+      "mae": 0.16334159430556913,
+      "mean_measured": 47.97459046369941
+    },
+    "q_load": {
+      "n_hours": 96,
+      "cv_rmse_pct": 0.5551338459604028,
+      "nmbe_pct": 0.11945817110160588,
+      "rmse": 1.4052304659770543,
+      "mae": 1.0313552033970366,
+      "mean_measured": 254.46242646154187
+    },
+    "tes_soc_mae_resync": 0.005169248876963916,
+    "tes_soc_mae_open_loop_day": 0.004953301840619542,
+    "bat_soc_mae_resync": 0.005013953124415632,
+    "bat_soc_mae_open_loop_day": 0.004345927494290194,
+    "ashrae_pass": true,
+    "window_steps": 16,
+    "n_steps": 384,
+    "actions": "applied",
+    "context": "measured"
+  },
+  "heldout_plans": "unperturbed (generate_dataset(..., perturb=None))",
+  "heldout_modes": {
+    "nominal": {
+      "applied_resync": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.48518941731049187,
+          "nmbe_pct": -0.08297369875635642,
+          "rmse": 1.6138843907548173,
+          "mae": 1.2477185072293902,
+          "mean_measured": 334.37585923241005
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.48298802064165947,
+          "nmbe_pct": -0.012907622095505068,
+          "rmse": 0.23050153476801774,
+          "mae": 0.16339089092436102,
+          "mean_measured": 47.97459046369941
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.5371653812500788,
+          "nmbe_pct": 0.02926869841812818,
+          "rmse": 1.3597462386658954,
+          "mae": 1.0023499847414208,
+          "mean_measured": 254.46242646154187
+        },
+        "tes_soc_mae_resync": 0.005127118317590858,
+        "tes_soc_mae_open_loop_day": 0.004864996486246922,
+        "bat_soc_mae_resync": 0.004974182308464677,
+        "bat_soc_mae_open_loop_day": 0.004370943025808248,
+        "ashrae_pass": true,
+        "window_steps": 16,
+        "n_steps": 384,
+        "actions": "applied",
+        "context": "measured"
+      },
+      "commanded_measured_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 1.3000569116881013,
+          "nmbe_pct": -0.203668776378796,
+          "rmse": 4.324376175590937,
+          "mae": 1.6470898017177582,
+          "mean_measured": 334.37585923241005
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.4829880206416604,
+          "nmbe_pct": -0.012907622095506938,
+          "rmse": 0.2305015347680182,
+          "mae": 0.1633908909243611,
+          "mean_measured": 47.97459046369941
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 1.0638537893653932,
+          "nmbe_pct": -0.06589078154046916,
+          "rmse": 2.6929717347265125,
+          "mae": 1.237232486184516,
+          "mean_measured": 254.46242646154187
+        },
+        "tes_soc_mae_resync": 0.005238589973475528,
+        "tes_soc_mae_open_loop_day": 0.005238589973475528,
+        "bat_soc_mae_resync": 0.0043709430258089925,
+        "bat_soc_mae_open_loop_day": 0.0043709430258089925,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "measured"
+      },
+      "commanded_forecast_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 5.402524246924243,
+          "nmbe_pct": 0.33315425452723896,
+          "rmse": 17.970403396506473,
+          "mae": 13.01936717465611,
+          "mean_measured": 334.37585923241005
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.46986210705494946,
+          "nmbe_pct": -0.01493193291273585,
+          "rmse": 0.22423731475082243,
+          "mae": 0.155532380872184,
+          "mean_measured": 47.97459046369941
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 3.3089018236894865,
+          "nmbe_pct": -0.8954651011265663,
+          "rmse": 8.375943361066776,
+          "mae": 6.764024285425368,
+          "mean_measured": 254.46242646154187
+        },
+        "tes_soc_mae_resync": 0.027972057361275754,
+        "tes_soc_mae_open_loop_day": 0.027972057361275754,
+        "bat_soc_mae_resync": 0.0043709430258089925,
+        "bat_soc_mae_open_loop_day": 0.0043709430258089925,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "forecast"
+      }
+    },
+    "calibrated": {
+      "applied_resync": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.48536268465676696,
+          "nmbe_pct": -0.03617923784123157,
+          "rmse": 1.614460729511608,
+          "mae": 1.2493073733652822,
+          "mean_measured": 334.37585923241005
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.48316511940831935,
+          "nmbe_pct": -0.002846404059869021,
+          "rmse": 0.23058605350507957,
+          "mae": 0.16334159430556913,
+          "mean_measured": 47.97459046369941
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.5551338459604028,
+          "nmbe_pct": 0.11945817110160588,
+          "rmse": 1.4052304659770543,
+          "mae": 1.0313552033970366,
+          "mean_measured": 254.46242646154187
+        },
+        "tes_soc_mae_resync": 0.005169248876963916,
+        "tes_soc_mae_open_loop_day": 0.004953301840619542,
+        "bat_soc_mae_resync": 0.005013953124415632,
+        "bat_soc_mae_open_loop_day": 0.004345927494290194,
+        "ashrae_pass": true,
+        "window_steps": 16,
+        "n_steps": 384,
+        "actions": "applied",
+        "context": "measured"
+      },
+      "commanded_measured_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 1.3032660164801155,
+          "nmbe_pct": -0.15731740457885304,
+          "rmse": 4.3350506131350155,
+          "mae": 1.6501448177330296,
+          "mean_measured": 334.37585923241005
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.48316511940832124,
+          "nmbe_pct": -0.002846404059870112,
+          "rmse": 0.23058605350508046,
+          "mae": 0.16334159430556958,
+          "mean_measured": 47.97459046369941
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 1.0687294391260953,
+          "nmbe_pct": 0.02412457609032554,
+          "rmse": 2.705313644042669,
+          "mae": 1.26324263587787,
+          "mean_measured": 254.46242646154187
+        },
+        "tes_soc_mae_resync": 0.00559830132676122,
+        "tes_soc_mae_open_loop_day": 0.00559830132676122,
+        "bat_soc_mae_resync": 0.004345927494289996,
+        "bat_soc_mae_open_loop_day": 0.004345927494289996,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "measured"
+      },
+      "commanded_forecast_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 5.414730269052939,
+          "nmbe_pct": 0.37976011170616186,
+          "rmse": 18.011004258528374,
+          "mae": 13.048868519431013,
+          "mean_measured": 334.37585923241005
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.46978060034635216,
+          "nmbe_pct": -0.004870513354082938,
+          "rmse": 0.22419841643321897,
+          "mae": 0.15565229938538538,
+          "mean_measured": 47.97459046369941
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 3.2873104486482796,
+          "nmbe_pct": -0.8056093905833225,
+          "rmse": 8.321288329255934,
+          "mae": 6.718369245372195,
+          "mean_measured": 254.46242646154187
+        },
+        "tes_soc_mae_resync": 0.028454533948977442,
+        "tes_soc_mae_open_loop_day": 0.028454533948977442,
+        "bat_soc_mae_resync": 0.004345927494289996,
+        "bat_soc_mae_open_loop_day": 0.004345927494289996,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "forecast"
+      }
+    }
+  },
+  "heldout_modes_perturbed": {
+    "nominal": {
+      "applied_resync": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.6494635452358618,
+          "nmbe_pct": -0.08475961469647408,
+          "rmse": 2.180619918714395,
+          "mae": 1.6984724022215136,
+          "mean_measured": 337.5196094015261
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.5013848764704486,
+          "nmbe_pct": 0.004624898358693822,
+          "rmse": 0.23461145011380832,
+          "mae": 0.16704659870940608,
+          "mean_measured": 47.038318428071356
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.5029227254938925,
+          "nmbe_pct": -0.0412144543634325,
+          "rmse": 1.2835839899765629,
+          "mae": 0.951749789775877,
+          "mean_measured": 256.56466581549734
+        },
+        "tes_soc_mae_resync": 0.005160529859367909,
+        "tes_soc_mae_open_loop_day": 0.004469871130115614,
+        "bat_soc_mae_resync": 0.005095337732099483,
+        "bat_soc_mae_open_loop_day": 0.004399757017439534,
+        "ashrae_pass": true,
+        "window_steps": 16,
+        "n_steps": 384,
+        "actions": "applied",
+        "context": "measured"
+      },
+      "commanded_measured_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 11.17253526310866,
+          "nmbe_pct": -2.0196617317383296,
+          "rmse": 37.51257959894567,
+          "mae": 21.36080614225097,
+          "mean_measured": 337.5196094015261
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 11.949466434773466,
+          "nmbe_pct": -1.673797333579167,
+          "rmse": 5.591476288802097,
+          "mae": 1.5488977038601375,
+          "mean_measured": 47.038318428071356
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 2.2363529542318057,
+          "nmbe_pct": -0.5646835606902506,
+          "rmse": 5.7077294432653245,
+          "mae": 2.263318957170423,
+          "mean_measured": 256.56466581549734
+        },
+        "tes_soc_mae_resync": 0.027543114345043303,
+        "tes_soc_mae_open_loop_day": 0.027543114345043303,
+        "bat_soc_mae_resync": 0.2054031535515377,
+        "bat_soc_mae_open_loop_day": 0.2054031535515377,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "measured"
+      },
+      "commanded_forecast_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 13.068416121807305,
+          "nmbe_pct": -1.516834455835963,
+          "rmse": 43.87813405433273,
+          "mae": 30.193811921248,
+          "mean_measured": 337.5196094015261
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 11.95611965928948,
+          "nmbe_pct": -1.6701714035809851,
+          "rmse": 5.59458951124834,
+          "mae": 1.5451530289863136,
+          "mean_measured": 47.038318428071356
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 3.9545393105263464,
+          "nmbe_pct": -1.3906640974779807,
+          "rmse": 10.09296873936196,
+          "mae": 7.780944848732678,
+          "mean_measured": 256.56466581549734
+        },
+        "tes_soc_mae_resync": 0.03682222091253343,
+        "tes_soc_mae_open_loop_day": 0.03682222091253343,
+        "bat_soc_mae_resync": 0.2054031535515377,
+        "bat_soc_mae_open_loop_day": 0.2054031535515377,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "forecast"
+      }
+    },
+    "calibrated": {
+      "applied_resync": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.6522660109417442,
+          "nmbe_pct": -0.039030167840121484,
+          "rmse": 2.190029396097058,
+          "mae": 1.7157949364279983,
+          "mean_measured": 337.5196094015261
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.5020080412264872,
+          "nmbe_pct": 0.01468437100700602,
+          "rmse": 0.2349030456403891,
+          "mae": 0.1676693335627907,
+          "mean_measured": 47.038318428071356
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 0.5065140404845224,
+          "nmbe_pct": 0.04924006197350281,
+          "rmse": 1.292749919832702,
+          "mae": 0.9670233295511713,
+          "mean_measured": 256.56466581549734
+        },
+        "tes_soc_mae_resync": 0.005204608878434256,
+        "tes_soc_mae_open_loop_day": 0.004696938208642897,
+        "bat_soc_mae_resync": 0.00512844225322875,
+        "bat_soc_mae_open_loop_day": 0.005151995530945848,
+        "ashrae_pass": true,
+        "window_steps": 16,
+        "n_steps": 384,
+        "actions": "applied",
+        "context": "measured"
+      },
+      "commanded_measured_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 11.17359512395993,
+          "nmbe_pct": -1.9743578438054028,
+          "rmse": 37.51613815692832,
+          "mae": 21.355239597087785,
+          "mean_measured": 337.5196094015261
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 11.945798557636138,
+          "nmbe_pct": -1.6635707716127268,
+          "rmse": 5.589759990576101,
+          "mae": 1.5484281948943164,
+          "mean_measured": 47.038318428071356
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 2.218855437673664,
+          "nmbe_pct": -0.4739904773645386,
+          "rmse": 5.663071425283885,
+          "mae": 2.272487129095853,
+          "mean_measured": 256.56466581549734
+        },
+        "tes_soc_mae_resync": 0.027371899063425593,
+        "tes_soc_mae_open_loop_day": 0.027371899063425593,
+        "bat_soc_mae_resync": 0.20651151448557337,
+        "bat_soc_mae_open_loop_day": 0.20651151448557337,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "measured"
+      },
+      "commanded_forecast_open_loop_day": {
+        "grid": {
+          "n_hours": 96,
+          "cv_rmse_pct": 13.073552033660926,
+          "nmbe_pct": -1.4712791905034377,
+          "rmse": 43.895378242664655,
+          "mae": 30.208491779636418,
+          "mean_measured": 337.5196094015261
+        },
+        "chiller": {
+          "n_hours": 96,
+          "cv_rmse_pct": 11.952460145363949,
+          "nmbe_pct": -1.6599452025810308,
+          "rmse": 5.592877126393766,
+          "mae": 1.5445836580471364,
+          "mean_measured": 47.038318428071356
+        },
+        "q_load": {
+          "n_hours": 96,
+          "cv_rmse_pct": 3.9238630163719597,
+          "nmbe_pct": -1.300129969635771,
+          "rmse": 10.014675200310382,
+          "mae": 7.716413975776394,
+          "mean_measured": 256.56466581549734
+        },
+        "tes_soc_mae_resync": 0.03695714914560554,
+        "tes_soc_mae_open_loop_day": 0.03695714914560554,
+        "bat_soc_mae_resync": 0.20651151448557337,
+        "bat_soc_mae_open_loop_day": 0.20651151448557337,
+        "ashrae_pass": true,
+        "window_steps": 96,
+        "n_steps": 384,
+        "actions": "commanded",
+        "context": "forecast"
+      }
+    }
+  },
+  "heldout_overrides": {
+    "unperturbed": {
+      "p_bat_kw": 0,
+      "q_ch_kw": 0,
+      "n_steps": 384
+    },
+    "perturbed": {
+      "p_bat_kw": 90,
+      "q_ch_kw": 34,
+      "n_steps": 384
+    }
+  },
+  "train_calibrated": {
+    "grid": {
+      "n_hours": 288,
+      "cv_rmse_pct": 0.5937566220317497,
+      "nmbe_pct": 0.0016497253020906323,
+      "rmse": 1.9824852613585964,
+      "mae": 1.4836766806445465,
+      "mean_measured": 334.469712240981
+    },
+    "chiller": {
+      "n_hours": 288,
+      "cv_rmse_pct": 0.5284026691057294,
+      "nmbe_pct": 0.00378430986146779,
+      "rmse": 0.2595711310122981,
+      "mae": 0.17971748435291113,
+      "mean_measured": 49.20924277994491
+    },
+    "q_load": {
+      "n_hours": 288,
+      "cv_rmse_pct": 0.5337286239143826,
+      "nmbe_pct": -0.002819285496333478,
+      "rmse": 1.3928183135336407,
+      "mae": 1.0565316178074804,
+      "mean_measured": 261.4142569363358
+    },
+    "tes_soc_mae_resync": 0.006352018686185451,
+    "tes_soc_mae_open_loop_day": 0.0065567982513782,
+    "bat_soc_mae_resync": 0.006004878076195911,
+    "bat_soc_mae_open_loop_day": 0.006502444541583006,
+    "ashrae_pass": true,
+    "window_steps": 16,
+    "n_steps": 1152,
+    "actions": "applied",
+    "context": "measured"
+  },
+  "degraded_plant": {
+    "level": "moderate",
+    "fouling": [
+      0.8,
+      0.6
+    ],
+    "pv_derate": 0.1,
+    "expected_cop_scale_range": [
+      0.88,
+      0.91
+    ],
+    "expected_pv_scale": 0.9,
+    "fit": {
+      "twin_version": "dcec0ac0c977c27a731204f49adce12f1c774687fa728bfbb5cdc892d11bd964",
+      "subset": [
+        "cop_scale",
+        "aux_kw_per_on",
+        "tes_capacity_kwh",
+        "tes_gain_kw",
+        "bat_eff_ch",
+        "bat_eff_dis",
+        "p_run_m1",
+        "p_run_m2",
+        "p_run_m3",
+        "p_idle_m1",
+        "p_idle_m2",
+        "p_idle_m3",
+        "heat_frac_m1",
+        "heat_frac_m2",
+        "heat_frac_m3",
+        "pv_scale",
+        "base_load_bias_kw",
+        "space_cooling_scale"
+      ],
+      "loss_before": 9.404683481050036,
+      "loss_after": 0.3197256531608472,
+      "terms_before": {
+        "p_grid_kw": 4.627799609942702,
+        "p_chiller_kw": 37.270080919671315,
+        "tes_soc": 0.1296626208368996,
+        "bat_soc": 0.12959741657615342,
+        "q_load_kw": 0.32787019539618023
+      },
+      "terms_after": {
+        "p_grid_kw": 0.38514691649106875,
+        "p_chiller_kw": 0.6346253746046008,
+        "tes_soc": 0.12773598286799853,
+        "bat_soc": 0.12799828670322272,
+        "q_load_kw": 0.3263735459699037
+      },
+      "n_windows": 72,
+      "n_steps": 1152,
+      "adam_iters": 300,
+      "lbfgs_iters": 100,
+      "seconds": 2.222916874990915
+    },
+    "fitted_params": {
+      "cop_scale": 0.8952053935774612,
+      "aux_kw_per_on": 24.691367014494872,
+      "tes_capacity_kwh": 2001.054708537584,
+      "tes_gain_kw": 3.502526706095897,
+      "bat_eff_ch": 0.9477480174523932,
+      "bat_eff_dis": 0.9536279667710358,
+      "p_run_m1": 116.84414599646222,
+      "p_run_m2": 61.44333840627304,
+      "p_run_m3": 181.32666721953214,
+      "p_idle_m1": 11.928980162097984,
+      "p_idle_m2": 10.11222240911187,
+      "p_idle_m3": 20.94719255578095,
+      "heat_frac_m1": 0.6034064983231707,
+      "heat_frac_m2": 0.39187335542458146,
+      "heat_frac_m3": 0.5018319355023934,
+      "pv_scale": 0.8962093671695909,
+      "base_load_bias_kw": 0.221027718260888,
+      "space_cooling_scale": 1.0032215585761701
+    },
+    "heldout_nominal": {
+      "grid": {
+        "n_hours": 96,
+        "cv_rmse_pct": 3.986237969394221,
+        "nmbe_pct": 3.165184794137023,
+        "rmse": 13.708093141208032,
+        "mae": 10.876373609965256,
+        "mean_measured": 345.6906545874352
+      },
+      "chiller": {
+        "n_hours": 96,
+        "cv_rmse_pct": 12.082384242265631,
+        "nmbe_pct": 10.66566087842179,
+        "rmse": 6.457187969480995,
+        "mae": 5.670283107145469,
+        "mean_measured": 53.7235372759655
+      },
+      "q_load": {
+        "n_hours": 96,
+        "cv_rmse_pct": 0.5869947037416999,
+        "nmbe_pct": 0.03692472627934709,
+        "rmse": 1.486126420872761,
+        "mae": 1.1610230760205633,
+        "mean_measured": 254.50445353470136
+      },
+      "tes_soc_mae_resync": 0.005639238105205437,
+      "tes_soc_mae_open_loop_day": 0.004968756394464732,
+      "bat_soc_mae_resync": 0.006752508792282854,
+      "bat_soc_mae_open_loop_day": 0.007390479830101482,
+      "ashrae_pass": false,
+      "window_steps": 16,
+      "n_steps": 384,
+      "actions": "applied",
+      "context": "measured"
+    },
+    "heldout_calibrated": {
+      "grid": {
+        "n_hours": 96,
+        "cv_rmse_pct": 0.5226235003578577,
+        "nmbe_pct": 0.07904677801963778,
+        "rmse": 1.797226275926122,
+        "mae": 1.4161404864162008,
+        "mean_measured": 345.6906545874352
+      },
+      "chiller": {
+        "n_hours": 96,
+        "cv_rmse_pct": 1.1845115789928664,
+        "nmbe_pct": 0.08477398001470339,
+        "rmse": 0.633038460308844,
+        "mae": 0.5072548841323145,
+        "mean_measured": 53.7235372759655
+      },
+      "q_load": {
+        "n_hours": 96,
+        "cv_rmse_pct": 0.5808633501155321,
+        "nmbe_pct": 0.039719220142009196,
+        "rmse": 1.4706033393841564,
+        "mae": 1.1494171507651052,
+        "mean_measured": 254.50445353470136
+      },
+      "tes_soc_mae_resync": 0.005714567113559155,
+      "tes_soc_mae_open_loop_day": 0.007051517038772811,
+      "bat_soc_mae_resync": 0.0067803643087732445,
+      "bat_soc_mae_open_loop_day": 0.007534953109481337,
+      "ashrae_pass": true,
+      "window_steps": 16,
+      "n_steps": 384,
+      "actions": "applied",
+      "context": "measured"
+    },
+    "heldout_modes": {
+      "nominal": {
+        "applied_resync": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 3.986237969394221,
+            "nmbe_pct": 3.165184794137023,
+            "rmse": 13.708093141208032,
+            "mae": 10.876373609965256,
+            "mean_measured": 345.6906545874352
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 12.082384242265631,
+            "nmbe_pct": 10.66566087842179,
+            "rmse": 6.457187969480995,
+            "mae": 5.670283107145469,
+            "mean_measured": 53.7235372759655
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 0.5869947037416999,
+            "nmbe_pct": 0.03692472627934709,
+            "rmse": 1.486126420872761,
+            "mae": 1.1610230760205633,
+            "mean_measured": 254.50445353470136
+          },
+          "tes_soc_mae_resync": 0.005639238105205437,
+          "tes_soc_mae_open_loop_day": 0.004968756394464732,
+          "bat_soc_mae_resync": 0.006752508792282854,
+          "bat_soc_mae_open_loop_day": 0.007390479830101482,
+          "ashrae_pass": false,
+          "window_steps": 16,
+          "n_steps": 384,
+          "actions": "applied",
+          "context": "measured"
+        },
+        "commanded_measured_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 4.0005514414024645,
+            "nmbe_pct": 2.792231715446756,
+            "rmse": 13.757315091570643,
+            "mae": 10.796126377245251,
+            "mean_measured": 345.6906545874352
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 12.08238424226563,
+            "nmbe_pct": 10.665660878421793,
+            "rmse": 6.457187969480995,
+            "mae": 5.67028310714547,
+            "mean_measured": 53.7235372759655
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 1.3294082154924112,
+            "nmbe_pct": -0.16570653162163418,
+            "rmse": 3.3657350919437787,
+            "mae": 1.6372397633296183,
+            "mean_measured": 254.50445353470136
+          },
+          "tes_soc_mae_resync": 0.007952166752203565,
+          "tes_soc_mae_open_loop_day": 0.007952166752203565,
+          "bat_soc_mae_resync": 0.007390479830105546,
+          "bat_soc_mae_open_loop_day": 0.007390479830105546,
+          "ashrae_pass": false,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "measured"
+        },
+        "commanded_forecast_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 5.710231489779646,
+            "nmbe_pct": 2.8721467417639652,
+            "rmse": 19.636656346348023,
+            "mae": 14.067124435146733,
+            "mean_measured": 345.6906545874352
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 12.106264412528478,
+            "nmbe_pct": 10.677966788093483,
+            "rmse": 6.469950247607445,
+            "mae": 5.676825410761237,
+            "mean_measured": 53.7235372759655
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 5.220238432881193,
+            "nmbe_pct": -2.0876284584678184,
+            "rmse": 13.216361593909623,
+            "mae": 9.35052758742091,
+            "mean_measured": 254.50445353470136
+          },
+          "tes_soc_mae_resync": 0.04531747870934925,
+          "tes_soc_mae_open_loop_day": 0.04531747870934925,
+          "bat_soc_mae_resync": 0.007390479830105546,
+          "bat_soc_mae_open_loop_day": 0.007390479830105546,
+          "ashrae_pass": false,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "forecast"
+        }
+      },
+      "calibrated": {
+        "applied_resync": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 0.5226235003578577,
+            "nmbe_pct": 0.07904677801963778,
+            "rmse": 1.797226275926122,
+            "mae": 1.4161404864162008,
+            "mean_measured": 345.6906545874352
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 1.1845115789928664,
+            "nmbe_pct": 0.08477398001470339,
+            "rmse": 0.633038460308844,
+            "mae": 0.5072548841323145,
+            "mean_measured": 53.7235372759655
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 0.5808633501155321,
+            "nmbe_pct": 0.039719220142009196,
+            "rmse": 1.4706033393841564,
+            "mae": 1.1494171507651052,
+            "mean_measured": 254.50445353470136
+          },
+          "tes_soc_mae_resync": 0.005714567113559155,
+          "tes_soc_mae_open_loop_day": 0.007051517038772811,
+          "bat_soc_mae_resync": 0.0067803643087732445,
+          "bat_soc_mae_open_loop_day": 0.007534953109481337,
+          "ashrae_pass": true,
+          "window_steps": 16,
+          "n_steps": 384,
+          "actions": "applied",
+          "context": "measured"
+        },
+        "commanded_measured_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 2.246232420021502,
+            "nmbe_pct": -0.28910894782167945,
+            "rmse": 7.724466895069787,
+            "mae": 2.584578028817795,
+            "mean_measured": 345.6906545874352
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 1.1845115789928669,
+            "nmbe_pct": 0.08477398001470207,
+            "rmse": 0.6330384603088443,
+            "mae": 0.5072548841323141,
+            "mean_measured": 53.7235372759655
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 1.3406255340959028,
+            "nmbe_pct": -0.15624173495297158,
+            "rmse": 3.3941345876150923,
+            "mae": 1.6292768298107365,
+            "mean_measured": 254.50445353470136
+          },
+          "tes_soc_mae_resync": 0.010282687874815455,
+          "tes_soc_mae_open_loop_day": 0.010282687874815455,
+          "bat_soc_mae_resync": 0.007534953109485178,
+          "bat_soc_mae_open_loop_day": 0.007534953109485178,
+          "ashrae_pass": true,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "measured"
+        },
+        "commanded_forecast_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 4.199994477522938,
+            "nmbe_pct": -0.216985147782572,
+            "rmse": 14.44317071195656,
+            "mae": 9.744020186982565,
+            "mean_measured": 345.6906545874352
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 1.1791622443521275,
+            "nmbe_pct": 0.09852044508292102,
+            "rmse": 0.6301796156806392,
+            "mae": 0.5077765851302426,
+            "mean_measured": 53.7235372759655
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 5.241466108717589,
+            "nmbe_pct": -2.084355245865317,
+            "rmse": 13.270104855498014,
+            "mae": 9.34647231931288,
+            "mean_measured": 254.50445353470136
+          },
+          "tes_soc_mae_resync": 0.047102159557415174,
+          "tes_soc_mae_open_loop_day": 0.047102159557415174,
+          "bat_soc_mae_resync": 0.007534953109485178,
+          "bat_soc_mae_open_loop_day": 0.007534953109485178,
+          "ashrae_pass": true,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "forecast"
+        }
+      }
+    },
+    "g14_margins": {
+      "applied_resync": {
+        "grid": {
+          "cv_rmse_pct": {
+            "nominal": 3.986237969394221,
+            "calibrated": 0.5226235003578577
+          },
+          "nmbe_pct": {
+            "nominal": 3.165184794137023,
+            "calibrated": 0.07904677801963778
+          },
+          "cv_headroom_pp": {
+            "nominal": 26.01376203060578,
+            "calibrated": 29.47737649964214
+          },
+          "nmbe_headroom_pp": {
+            "nominal": 6.834815205862977,
+            "calibrated": 9.920953221980362
+          },
+          "bias_reduction_pp": 3.086138016117385
+        },
+        "chiller": {
+          "cv_rmse_pct": {
+            "nominal": 12.082384242265631,
+            "calibrated": 1.1845115789928664
+          },
+          "nmbe_pct": {
+            "nominal": 10.66566087842179,
+            "calibrated": 0.08477398001470339
+          },
+          "cv_headroom_pp": {
+            "nominal": 17.917615757734367,
+            "calibrated": 28.815488421007135
+          },
+          "nmbe_headroom_pp": {
+            "nominal": -0.6656608784217894,
+            "calibrated": 9.915226019985296
+          },
+          "bias_reduction_pp": 10.580886898407085
+        },
+        "ashrae_pass": {
+          "nominal": false,
+          "calibrated": true
+        }
+      },
+      "commanded_measured_open_loop_day": {
+        "grid": {
+          "cv_rmse_pct": {
+            "nominal": 4.0005514414024645,
+            "calibrated": 2.246232420021502
+          },
+          "nmbe_pct": {
+            "nominal": 2.792231715446756,
+            "calibrated": -0.28910894782167945
+          },
+          "cv_headroom_pp": {
+            "nominal": 25.999448558597535,
+            "calibrated": 27.753767579978497
+          },
+          "nmbe_headroom_pp": {
+            "nominal": 7.207768284553244,
+            "calibrated": 9.71089105217832
+          },
+          "bias_reduction_pp": 2.5031227676250767
+        },
+        "chiller": {
+          "cv_rmse_pct": {
+            "nominal": 12.08238424226563,
+            "calibrated": 1.1845115789928669
+          },
+          "nmbe_pct": {
+            "nominal": 10.665660878421793,
+            "calibrated": 0.08477398001470207
+          },
+          "cv_headroom_pp": {
+            "nominal": 17.91761575773437,
+            "calibrated": 28.81548842100713
+          },
+          "nmbe_headroom_pp": {
+            "nominal": -0.665660878421793,
+            "calibrated": 9.915226019985298
+          },
+          "bias_reduction_pp": 10.58088689840709
+        },
+        "ashrae_pass": {
+          "nominal": false,
+          "calibrated": true
+        }
+      },
+      "commanded_forecast_open_loop_day": {
+        "grid": {
+          "cv_rmse_pct": {
+            "nominal": 5.710231489779646,
+            "calibrated": 4.199994477522938
+          },
+          "nmbe_pct": {
+            "nominal": 2.8721467417639652,
+            "calibrated": -0.216985147782572
+          },
+          "cv_headroom_pp": {
+            "nominal": 24.289768510220355,
+            "calibrated": 25.80000552247706
+          },
+          "nmbe_headroom_pp": {
+            "nominal": 7.127853258236035,
+            "calibrated": 9.783014852217429
+          },
+          "bias_reduction_pp": 2.655161593981393
+        },
+        "chiller": {
+          "cv_rmse_pct": {
+            "nominal": 12.106264412528478,
+            "calibrated": 1.1791622443521275
+          },
+          "nmbe_pct": {
+            "nominal": 10.677966788093483,
+            "calibrated": 0.09852044508292102
+          },
+          "cv_headroom_pp": {
+            "nominal": 17.89373558747152,
+            "calibrated": 28.820837755647872
+          },
+          "nmbe_headroom_pp": {
+            "nominal": -0.6779667880934834,
+            "calibrated": 9.90147955491708
+          },
+          "bias_reduction_pp": 10.579446343010563
+        },
+        "ashrae_pass": {
+          "nominal": false,
+          "calibrated": true
+        }
+      }
+    },
+    "heldout_modes_perturbed": {
+      "nominal": {
+        "applied_resync": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 3.9739361650279603,
+            "nmbe_pct": 3.2116424662972425,
+            "rmse": 13.68618910602778,
+            "mae": 11.055122469929865,
+            "mean_measured": 346.2066963507127
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 12.090504710381252,
+            "nmbe_pct": 10.70619779992841,
+            "rmse": 6.313370742070796,
+            "mae": 5.561325460623046,
+            "mean_measured": 52.49170465230134
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 0.6285985904876454,
+            "nmbe_pct": 0.0069198124103855155,
+            "rmse": 1.5973771073863785,
+            "mae": 1.1764851402254417,
+            "mean_measured": 255.45115292432126
+          },
+          "tes_soc_mae_resync": 0.005716561628787656,
+          "tes_soc_mae_open_loop_day": 0.004788900470246498,
+          "bat_soc_mae_resync": 0.006259433312479854,
+          "bat_soc_mae_open_loop_day": 0.007342503525181785,
+          "ashrae_pass": false,
+          "window_steps": 16,
+          "n_steps": 384,
+          "actions": "applied",
+          "context": "measured"
+        },
+        "commanded_measured_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 15.056524509758733,
+            "nmbe_pct": -2.699580936111309,
+            "rmse": 51.85449216158971,
+            "mae": 28.943868198544454,
+            "mean_measured": 346.2066963507127
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 12.623931671273901,
+            "nmbe_pct": 9.457337318879175,
+            "rmse": 6.5919134703193345,
+            "mae": 5.700462234632937,
+            "mean_measured": 52.49170465230134
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 5.295520920266835,
+            "nmbe_pct": -1.4156125406301907,
+            "rmse": 13.456829235264,
+            "mae": 4.798089163916175,
+            "mean_measured": 255.45115292432126
+          },
+          "tes_soc_mae_resync": 0.03615846277031299,
+          "tes_soc_mae_open_loop_day": 0.03615846277031299,
+          "bat_soc_mae_resync": 0.33605030901434096,
+          "bat_soc_mae_open_loop_day": 0.33605030901434096,
+          "ashrae_pass": true,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "measured"
+        },
+        "commanded_forecast_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 16.109334815319162,
+            "nmbe_pct": -2.6279660106943523,
+            "rmse": 55.480358390010494,
+            "mae": 33.67392559058248,
+            "mean_measured": 346.2066963507127
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 12.619868973500301,
+            "nmbe_pct": 9.451118592514439,
+            "rmse": 6.589792027263636,
+            "mae": 5.703583290172282,
+            "mean_measured": 52.49170465230134
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 7.252450300044459,
+            "nmbe_pct": -3.330062343706343,
+            "rmse": 18.429723287736486,
+            "mae": 12.456296671165076,
+            "mean_measured": 255.45115292432126
+          },
+          "tes_soc_mae_resync": 0.06157261878567453,
+          "tes_soc_mae_open_loop_day": 0.06157261878567453,
+          "bat_soc_mae_resync": 0.33540763269695756,
+          "bat_soc_mae_open_loop_day": 0.33540763269695756,
+          "ashrae_pass": true,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "forecast"
+        }
+      },
+      "calibrated": {
+        "applied_resync": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 0.5674027845792236,
+            "nmbe_pct": 0.16543956827203138,
+            "rmse": 1.9541284727665873,
+            "mae": 1.5170485541652585,
+            "mean_measured": 346.2066963507127
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 1.1832149422438982,
+            "nmbe_pct": 0.13005623791601512,
+            "rmse": 0.6178463825029237,
+            "mae": 0.519815320414026,
+            "mean_measured": 52.49170465230134
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 0.627871072770988,
+            "nmbe_pct": 0.009356367084780323,
+            "rmse": 1.5955283597700258,
+            "mae": 1.1793716355852377,
+            "mean_measured": 255.45115292432126
+          },
+          "tes_soc_mae_resync": 0.0056939297618901095,
+          "tes_soc_mae_open_loop_day": 0.006969213610567842,
+          "bat_soc_mae_resync": 0.0063393393031563995,
+          "bat_soc_mae_open_loop_day": 0.0077203073387358745,
+          "ashrae_pass": true,
+          "window_steps": 16,
+          "n_steps": 384,
+          "actions": "applied",
+          "context": "measured"
+        },
+        "commanded_measured_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 15.656953944327423,
+            "nmbe_pct": -5.76263450409875,
+            "rmse": 53.92236402592666,
+            "mae": 26.243652313374053,
+            "mean_measured": 346.2066963507127
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 9.147140290898133,
+            "nmbe_pct": -1.264998450101988,
+            "rmse": 4.776416640124877,
+            "mae": 2.053284064186256,
+            "mean_measured": 52.49170465230134
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 5.316687119351816,
+            "nmbe_pct": -1.4094267392779058,
+            "rmse": 13.510616186715007,
+            "mae": 4.815146222770282,
+            "mean_measured": 255.45115292432126
+          },
+          "tes_soc_mae_resync": 0.0380204462674047,
+          "tes_soc_mae_open_loop_day": 0.0380204462674047,
+          "bat_soc_mae_resync": 0.3360928089524659,
+          "bat_soc_mae_open_loop_day": 0.3360928089524659,
+          "ashrae_pass": true,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "measured"
+        },
+        "commanded_forecast_open_loop_day": {
+          "grid": {
+            "n_hours": 96,
+            "cv_rmse_pct": 16.51325780300091,
+            "nmbe_pct": -5.699124626650349,
+            "rmse": 56.87146437765418,
+            "mae": 31.844399582936678,
+            "mean_measured": 346.2066963507127
+          },
+          "chiller": {
+            "n_hours": 96,
+            "cv_rmse_pct": 9.159115760980335,
+            "nmbe_pct": -1.2719451535170332,
+            "rmse": 4.7826699425510855,
+            "mae": 2.047538265442203,
+            "mean_measured": 52.49170465230134
+          },
+          "q_load": {
+            "n_hours": 96,
+            "cv_rmse_pct": 7.279662440449672,
+            "nmbe_pct": -3.3300440545358048,
+            "rmse": 18.498874015695563,
+            "mae": 12.459137833124474,
+            "mean_measured": 255.45115292432126
+          },
+          "tes_soc_mae_resync": 0.0633113376631399,
+          "tes_soc_mae_open_loop_day": 0.0633113376631399,
+          "bat_soc_mae_resync": 0.3354525776224416,
+          "bat_soc_mae_open_loop_day": 0.3354525776224416,
+          "ashrae_pass": true,
+          "window_steps": 96,
+          "n_steps": 384,
+          "actions": "commanded",
+          "context": "forecast"
+        }
+      }
+    },
+    "heldout_overrides": {
+      "unperturbed": {
+        "p_bat_kw": 0,
+        "q_ch_kw": 0,
+        "n_steps": 384
+      },
+      "perturbed": {
+        "p_bat_kw": 86,
+        "q_ch_kw": 33,
+        "n_steps": 384
+      }
+    }
+  },
+  "degradation_sweep": {
+    "moderate": {
+      "fouling": [
+        0.8,
+        0.6
+      ],
+      "pv_derate": 0.1,
+      "expected_cop_scale_range": [
+        0.88,
+        0.91
+      ],
+      "expected_pv_scale": 0.9,
+      "fitted": {
+        "cop_scale": 0.8952053935774612,
+        "pv_scale": 0.8962093671695909
+      },
+      "mode": "commanded_forecast_open_loop_day",
+      "g14_margins": {
+        "grid": {
+          "cv_rmse_pct": {
+            "nominal": 5.710231489779646,
+            "calibrated": 4.199994477522938
+          },
+          "nmbe_pct": {
+            "nominal": 2.8721467417639652,
+            "calibrated": -0.216985147782572
+          },
+          "cv_headroom_pp": {
+            "nominal": 24.289768510220355,
+            "calibrated": 25.80000552247706
+          },
+          "nmbe_headroom_pp": {
+            "nominal": 7.127853258236035,
+            "calibrated": 9.783014852217429
+          },
+          "bias_reduction_pp": 2.655161593981393
+        },
+        "chiller": {
+          "cv_rmse_pct": {
+            "nominal": 12.106264412528478,
+            "calibrated": 1.1791622443521275
+          },
+          "nmbe_pct": {
+            "nominal": 10.677966788093483,
+            "calibrated": 0.09852044508292102
+          },
+          "cv_headroom_pp": {
+            "nominal": 17.89373558747152,
+            "calibrated": 28.820837755647872
+          },
+          "nmbe_headroom_pp": {
+            "nominal": -0.6779667880934834,
+            "calibrated": 9.90147955491708
+          },
+          "bias_reduction_pp": 10.579446343010563
+        },
+        "ashrae_pass": {
+          "nominal": false,
+          "calibrated": true
+        }
+      }
+    },
+    "severe": {
+      "fouling": [
+        1.0,
+        1.0
+      ],
+      "pv_derate": 0.2,
+      "expected_cop_scale_range": [
+        0.85,
+        0.85
+      ],
+      "expected_pv_scale": 0.8,
+      "fitted": {
+        "cop_scale": 0.8505281867905393,
+        "pv_scale": 0.7970783677511845
+      },
+      "mode": "commanded_forecast_open_loop_day",
+      "g14_margins": {
+        "grid": {
+          "cv_rmse_pct": {
+            "nominal": 7.860249007885512,
+            "calibrated": 3.8683322656762855
+          },
+          "nmbe_pct": {
+            "nominal": 5.0723583017472285,
+            "calibrated": -0.23110084067417455
+          },
+          "cv_headroom_pp": {
+            "nominal": 22.139750992114486,
+            "calibrated": 26.131667734323713
+          },
+          "nmbe_headroom_pp": {
+            "nominal": 4.9276416982527715,
+            "calibrated": 9.768899159325825
+          },
+          "bias_reduction_pp": 4.841257461073054
+        },
+        "chiller": {
+          "cv_rmse_pct": {
+            "nominal": 17.056413998233698,
+            "calibrated": 0.4391780224694239
+          },
+          "nmbe_pct": {
+            "nominal": 15.143535397019374,
+            "calibrated": 0.04587187812521099
+          },
+          "cv_headroom_pp": {
+            "nominal": 12.943586001766302,
+            "calibrated": 29.560821977530576
+          },
+          "nmbe_headroom_pp": {
+            "nominal": -5.143535397019374,
+            "calibrated": 9.954128121874788
+          },
+          "bias_reduction_pp": 15.097663518894162
+        },
+        "ashrae_pass": {
+          "nominal": false,
+          "calibrated": true
+        }
+      }
+    }
+  }
+}

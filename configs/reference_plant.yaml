@@ -1,0 +1,136 @@
+# VeriTwin reference plant (Phase 1).
+# One mid-size factory site near Vellore, Tamil Nadu. Equipment sizes are engineering
+# assumptions for a plant of this kind; refine them later with HIPE / UCI load data.
+# Units: kW electric (kW), kW thermal (kW_th), kWh, degC, fractions 0-1, INR.
+
+site:
+  name: VeriTwin reference factory
+  latitude: 12.9165
+  longitude: 79.1325
+  timezone: Asia/Kolkata
+
+time:
+  step_minutes: 15          # planning and control step
+  horizon_steps: 96         # 24 h
+  emulator_substep_seconds: 60
+
+chillers:
+  count: 2
+  capacity_kw_th: 350       # ~100 TR each at reference conditions
+  ref_cop: 5.5              # at t_chws = 6.7 degC, condenser water in = 29.4 degC
+  ref_t_chws_c: 6.7
+  ref_t_cws_c: 29.4
+  min_plr: 0.30             # part-load ratio below which a running chiller surges/cycles
+  min_on_minutes: 30
+  min_off_minutes: 15
+  ramp_kw_th_per_step: 250  # max change of total chiller output between steps
+  t_chws_min_c: 5.5
+  t_chws_max_c: 9.0
+  tower_approach_k: 4.0     # condenser water in = wet bulb + approach
+  aux_kw_per_chiller_on: 25 # chilled/condenser pumps + tower fan per running chiller
+
+storage:                    # stratified chilled-water tank
+  capacity_kwh_th: 2000     # usable, between charged and discharged temperatures
+  t_charged_c: 6.0
+  t_discharged_c: 14.0
+  nodes: 10
+  ua_w_per_k: 150           # standby heat gain from ambient
+  max_charge_kw_th: 500
+  max_discharge_kw_th: 600
+  soc_min: 0.20             # operating floor checked by the twin
+  soc_max: 0.95
+  soc_initial: 0.50
+
+battery:
+  capacity_kwh: 500
+  p_max_kw: 250
+  eff_charge: 0.95
+  eff_discharge: 0.95
+  soc_min: 0.10
+  soc_max: 0.90
+  soc_initial: 0.50
+
+pv:
+  capacity_kwp: 300
+  temp_coeff_per_k: -0.0037
+  noct_c: 45
+  inverter_eff: 0.96
+  system_derate: 0.90
+
+machines:
+  - id: m1
+    name: Injection moulding line
+    p_run_kw: 120
+    p_idle_kw: 15
+    units_per_hour: 60
+    heat_to_chw_frac: 0.60   # share of electric power rejected to chilled water
+    daily_quota_units: 900
+    deadline_hour: 22
+    allowed_hours: [0, 24]
+    mtbf_hours: 120
+    mttr_hours: 1.5
+  - id: m2
+    name: CNC machining cell
+    p_run_kw: 60
+    p_idle_kw: 8
+    units_per_hour: 25
+    heat_to_chw_frac: 0.40
+    daily_quota_units: 300
+    deadline_hour: 22
+    allowed_hours: [6, 22]
+    mtbf_hours: 200
+    mttr_hours: 2.0
+  - id: m3
+    name: Induction heat-treatment line
+    p_run_kw: 180
+    p_idle_kw: 20
+    units_per_hour: 40
+    heat_to_chw_frac: 0.50
+    daily_quota_units: 400
+    deadline_hour: 22
+    allowed_hours: [6, 22]
+    mtbf_hours: 150
+    mttr_hours: 1.0
+
+space_cooling:              # offices, control rooms, clean areas on the chilled-water loop
+  base_kw_th: 60
+  occupied_extra_kw_th: 80
+  occupied_hours: [6, 22]
+  temp_sensitivity_kw_th_per_k: 8   # per degC of outdoor temperature above balance point
+  balance_point_c: 24
+
+base_load:                  # non-controllable electric load (lighting, compressors, IT)
+  night_kw: 60
+  day_kw: 110
+  day_hours: [6, 22]
+  noise_std_kw: 5
+
+grid:
+  contracted_demand_kva: 700
+  power_factor: 0.95
+  export_allowed: false     # surplus PV is curtailed
+
+tariff:                     # TNERC HT-I industrial, FY2025-26 (verify against the current order)
+  name: TNERC HT-I FY2025-26
+  energy_inr_per_kwh: 7.50
+  demand_inr_per_kva_month: 608
+  days_per_month: 30
+  periods:                  # [start_hour, end_hour, multiplier on energy charge]
+    - [6, 10, 1.25]         # peak
+    - [18, 22, 1.25]        # peak
+    - [22, 24, 0.95]        # night rebate
+    - [0, 5, 0.95]          # night rebate
+  solar_hours: null         # Rule 8A scenario: e.g. [9, 17, 0.80]
+
+emissions:
+  grid_kg_co2_per_kwh: 0.71 # approximate; set from the latest CEA CO2 Baseline Database
+
+faults:                     # defaults used by the scenario generator
+  chiller_fouling_cop_loss: 0.15     # fractional COP loss reached at full fouling
+  chiller_fouling_days: 14
+  sensor_noise:
+    temperature_c: 0.1
+    power_frac: 0.01
+    soc_abs: 0.005
+  pv_forecast_error_std_frac: 0.15
+  load_forecast_error_std_frac: 0.08
